@@ -1,0 +1,604 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <control>
+      <description>Holiday / Season Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>162</posY>
+      <width>780</width>
+      <label>#WorldWeather.TranslationHoliday / #WorldWeather.TranslationSeason</label>
+      <font>mediastream16tc</font>
+      <align>center</align>
+      <textcolor>white</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>NewYear label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>208</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationNewYear</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>NewYear</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>208</posY>
+      <label>#WorldWeather.CalendarNewYear</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>247</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Epiphany label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>255</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationEpiphany</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Epiphany</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>255</posY>
+      <label>#WorldWeather.CalendarEpiphany</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>294</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>HolyThursday label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>301</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationHolyThursday</label>HolyThursday
+      <font>mediastream11c</font><textcolor>ff909090</textcolor><visible>string.equals(#WorldWeather.View,Calendar)</visible><animation effect="fade" time="250">WindowClose</animation><animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation></control>
+    <control>
+      <description>HolyThursday</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>301</posY>
+      <label>#WorldWeather.CalendarHolyThursday</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>339</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>GoodFriday label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>348</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationGoodFriday</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>GoodFriday</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>348</posY>
+      <label>#WorldWeather.CalendarGoodFriday</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>385</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>EasterSunday label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>394</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationEasterSunday</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>EasterSunday</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>394</posY>
+      <label>#WorldWeather.CalendarEasterSunday</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>432</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AscensionDay label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>441</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationAscensionDay</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AscensionDay</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>441</posY>
+      <label>#WorldWeather.CalendarAscensionDay</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>478</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>WhitSunday label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>486</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationWhitSunday</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>WhitSunday</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>486</posY>
+      <label>#WorldWeather.CalendarWhitSunday</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>523</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>CorpusChristi label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>531</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationCorpusChristi</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>CorpusChristi</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>531</posY>
+      <label>#WorldWeather.CalendarCorpusChristi</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>568</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AssumptionDay label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>576</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationAssumptionDay</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AssumptionDay</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>576</posY>
+      <label>#WorldWeather.CalendarAssumptionDay</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>615</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>ReformationDay label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>621</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationReformationDay</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>ReformationDay</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>621</posY>
+      <label>#WorldWeather.CalendarReformationDay</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>660</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AllSaintsDay label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>666</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationAllSaintsDay</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AllSaintsDay</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>666</posY>
+      <label>#WorldWeather.CalendarAllSaintsDay</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>705</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>SpringSeason label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>727</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationSpringSeason</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>SpringSeason</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>727</posY>
+      <label>#WorldWeather.CalendarSpringSeason</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>765</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>SummerSeason label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>772</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationSummerSeason</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>SummerSeason</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>772</posY>
+      <label>#WorldWeather.CalendarSummerSeason</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>810</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AutumnSeason label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>817</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationAutumnSeason</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>AutumnSeason</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>817</posY>
+      <label>#WorldWeather.CalendarAutumnSeason</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>divider horizontal</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>855</posY>
+      <width>780</width>
+      <height>0</height>
+      <texture>seperator.png</texture>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>WinterSeason label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1080</posX>
+      <posY>862</posY>
+      <width>450</width>
+      <label>#WorldWeather.TranslationWinterSeason</label>
+      <font>mediastream11c</font>
+      <textcolor>ff909090</textcolor>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+    <control>
+      <description>WinterSeason</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1687</posX>
+      <posY>862</posY>
+      <label>#WorldWeather.CalendarWinterSeason</label>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <visible>string.equals(#WorldWeather.View,Calendar)</visible>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" delay="20" tween="back" easing="out" start="55,55" end="100,100" center="640,310" time="550">WindowOpen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:5e4c778e585f0ce6c5e12ed5a2ee969c-->

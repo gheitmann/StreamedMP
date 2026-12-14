@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>510</id>
+  <defaultcontrol>5101</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#useRandomMusicFanart:Yes</define>
+  <define>#usePlayFanart:Yes</define>
+  <controls>
+    <import>mymusic.autofanart.xml</import>
+    <import>music.nowplaying.default.common.xml</import>
+    <!-- VU Meter: NONE/FAKE -->
+    <control>
+      <type>multiimage</type>
+      <id>9990</id>
+      <posX>1057</posX>
+      <posY>915</posY>
+      <width>195</width>
+      <height>75</height>
+      <imagepath>Play</imagepath>
+      <timeperimage>50</timeperimage>
+      <fadetime>10</fadetime>
+      <loop>yes</loop>
+      <randomize>yes</randomize>
+      <visible>[Control.HasFocus(5101) | Control.HasFocus(5104)| Control.HasFocus(20) | Control.HasFocus(5105)]+string.equals(#StreamedMP.showEqGraphic,true)+Player.HasAudio + Player.playing</visible>
+      <animation effect="Fade" time="800">WindowOpen</animation>
+      <animation effect="Fade" time="300">WindowClose</animation>
+    </control>
+    <import>common.time.xml</import>
+  </controls>
+</window>
+<!--Checksum:e9c80e6f6f16af5b2b233b467ab1cc88-->

@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Progress Bar ID</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>1921</posX>
+      <posY>1081</posY>
+      <width>1377</width>
+      <label>-</label>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Start Time Info ID</description>
+      <type>label</type>
+      <id>101</id>
+      <posX>1921</posX>
+      <posY>1081</posY>
+      <label>-</label>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>End Time Info ID</description>
+      <type>label</type>
+      <id>102</id>
+      <posX>1921</posX>
+      <posY>1081</posY>
+      <label>-</label>
+      <visible>no</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>105</id>
+      <posX>295</posX>
+      <posY>1024</posY>
+      <width>1344</width>
+      <height>18</height>
+      <texture>osdprogressback.png</texture>
+      <visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|control.isvisible(10)|player.seeking</visible>
+    </control>
+    <control>
+      <description>Progress Bar</description>
+      <type>progress</type>
+      <id>1</id>
+      <posX>288</posX>
+      <posY>1018</posY>
+      <width>1358</width>
+      <label>#percentage</label>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|control.isvisible(10)|player.seeking</visible>
+    </control>
+    <control>
+      <description>Progress Bar</description>
+      <type>tvprogress</type>
+      <id>105</id>
+      <posX>305</posX>
+      <posY>1029</posY>
+      <width>1322</width>
+      <toptexture>osd_progress_indicatorTV.png</toptexture>
+      <TextureOffsetY>16</TextureOffsetY>
+      <bottomtexture>-</bottomtexture>
+      <texturetick>-</texturetick>
+      <midtexture>-</midtexture>
+      <righttexture>-</righttexture>
+      <logotexture>-</logotexture>
+      <fillbackgroundtexture>-</fillbackgroundtexture>
+      <fillbgxoff>-3</fillbgxoff>
+      <fillbgyoff>0</fillbgyoff>
+      <markertexture>osdprogressmid_sepia.jpg</markertexture>
+      <fillheight>6</fillheight>
+      <label>#percentage</label>
+      <label1>#percent2</label1>
+      <label2>#percent3</label2>
+      <labelmarkerstarts>#jumppoints</labelmarkerstarts>
+      <labelmarkerends>#chapters</labelmarkerends>
+      <visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|control.isvisible(10)|player.seeking</visible>
+    </control>
+    <control>
+      <description>Start Time Info</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>1042</posY>
+      <label>#currentplaytime</label>
+      <align>left</align>
+      <font>mediastream12tc</font>
+      <textcolor>ff888888</textcolor>
+      <visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|control.isvisible(10)|player.seeking</visible>
+    </control>
+    <control>
+      <description>End Time Info</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1639</posX>
+      <posY>1042</posY>
+      <label>#currentremaining</label>
+      <align>right</align>
+      <font>mediastream12tc</font>
+      <textcolor>ff888888</textcolor>
+      <visible>window.isosdvisible|window.ispauseosdvisible|player.rewinding|player.forwarding|control.isvisible(10)|player.seeking</visible>
+    </control>
+  </controls>
+</window>
+<!--Checksum:a3e8d630a0586a5c34230a51c12e85e0-->

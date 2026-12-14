@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>9003</id>
+  <defaultcontrol>30</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:109003</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:30</define>
+  <define>#defaultcontrol.onright:10001</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <description>buttons</description>
+      <type>group</type>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>324</posX>
+      <posY>225</posY>
+      <width>892</width>
+      <height>750</height>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <control Style="settingsmaincheckbutton">
+        <description>Volume Display</description>
+        <type>checkbutton</type>
+        <id>30</id>
+        <label>9121</label>
+        <onup>17</onup>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Progress display</description>
+        <type>checkbutton</type>
+        <id>31</id>
+        <label>9122</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Disk Icon</description>
+        <type>checkbutton</type>
+        <id>32</id>
+        <label>9123</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Media Status</description>
+        <type>checkbutton</type>
+        <id>33</id>
+        <label>9124</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>CD/DVD Status</description>
+        <type>checkbutton</type>
+        <id>34</id>
+        <label>9125</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Use Custom Font</description>
+        <type>checkbutton</type>
+        <id>35</id>
+        <label>9126</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Use Large Icons</description>
+        <type>checkbutton</type>
+        <id>36</id>
+        <label>9127</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Use Custom Large Icons</description>
+        <type>checkbutton</type>
+        <id>37</id>
+        <label>9128</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Invert Large Icons</description>
+        <type>checkbutton</type>
+        <id>38</id>
+        <label>9129</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>Font Editor</description>
+        <type>button</type>
+        <id>39</id>
+        <label>9130</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>Icon Editor</description>
+        <type>button</type>
+        <id>40</id>
+        <label>9131</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:416fb6fb8dd5ba517fbf551d93c3da4a-->

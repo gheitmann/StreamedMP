@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7984</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Update Control</define>
+  <define>#header.hover:hover_UpdateControl.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <controls>
+    <import>common.window.default.xml</import>
+    <import>common.time.xml</import>
+    <import>common.overlays.xml</import>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>399</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+    </control>
+    <import>UpdateControl.Menu.xml</import>
+    <import>UpdateControl.Info.xml</import>
+    <import>UpdateControl.List.xml</import>
+    <control>
+      <description>Update Action</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>450</posX>
+      <posY>1026</posY>
+      <width>900</width>
+      <label>#UpdateControl.Action</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>true</visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <!-- need a IsDownloading and IsInstalling property, both default to zero -->
+    <control>
+      <description>Update Action [Downloading]</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>450</posX>
+      <posY>1026</posY>
+      <width>900</width>
+      <label>#UpdateControl.Action [#UpdateControl.DownloadOverallProgress%]</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>!string.equals(#UpdateControl.DownloadOverallProgress,100)+[!string.equals(#UpdateControl.DownloadOverallProgress,0)|!string.equals(#UpdateControl.DownloadProgress,0)]</visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+    <control>
+      <description>Update Action [Installing]</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>450</posX>
+      <posY>1026</posY>
+      <width>900</width>
+      <label>#UpdateControl.Action [#UpdateControl.InstallOverallProgress%]</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>string.equals(#UpdateControl.DownloadOverallProgress,100)</visible>
+      <animation effect="fade" time="500">WindowOpen</animation>
+      <animation effect="fade" time="500">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:d8d7a5906a859930163e7e58163f9400-->

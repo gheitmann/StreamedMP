@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>31</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#(L(5))-&gt;#(L(101021))-&gt;#(L(131))-&gt;#(L(673))</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9993</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control Style="settingsmaintexturefo">
+      <description>Scroll Speed horizontal</description>
+      <type>image</type>
+      <posY>225</posY>
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <description>Scroll Speed horizontal</description>
+      <type>image</type>
+      <posY>225</posY>
+      <visible>!control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <description>Scroll Speed vertical</description>
+      <type>image</type>
+      <posY>288</posY>
+      <visible>control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <description>Scroll Speed vertical</description>
+      <type>image</type>
+      <posY>288</posY>
+      <visible>!control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <description>List Loop</description>
+      <type>image</type>
+      <posY>351</posY>
+      <visible>control.hasfocus(5)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <description>List Loop</description>
+      <type>image</type>
+      <posY>351</posY>
+      <visible>!control.hasfocus(5)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <description>Maximum FPS</description>
+      <type>image</type>
+      <posY>414</posY>
+      <visible>control.hasfocus(3)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <description>Maximum FPS</description>
+      <type>image</type>
+      <posY>414</posY>
+      <visible>!control.hasfocus(3)</visible>
+    </control>
+    <control>
+      <description>Scroll Speed label horizontal</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>376</posX>
+      <posY>238</posY>
+      <label>1442</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Speedselect Horizontal</description>
+      <type>spincontrol</type>
+      <id>2</id>
+      <posX>1131</posX>
+      <posY>246</posY>
+      <onup>3</onup>
+      <ondown>4</ondown>
+      <onleft>2</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>mediastream12c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Scroll Speed label vertical</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>376</posX>
+      <posY>301</posY>
+      <label>1443</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Speedselect Vertical</description>
+      <type>spincontrol</type>
+      <id>4</id>
+      <posX>1131</posX>
+      <posY>309</posY>
+      <onup>2</onup>
+      <ondown>5</ondown>
+      <onleft>4</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>mediastream12c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>List Loop Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>376</posX>
+      <posY>364</posY>
+      <label>300136</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>List Loop</description>
+      <type>spincontrol</type>
+      <id>5</id>
+      <posX>1131</posX>
+      <posY>372</posY>
+      <onup>4</onup>
+      <ondown>3</ondown>
+      <onleft>5</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>mediastream12c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>FPS label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>376</posX>
+      <posY>427</posY>
+      <label>973</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>FPS select</description>
+      <type>spincontrol</type>
+      <id>3</id>
+      <posX>1131</posX>
+      <posY>435</posY>
+      <onup>5</onup>
+      <ondown>2</ondown>
+      <onleft>3</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <font>mediastream12c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>currentFPS count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1176</posX>
+      <posY>550</posY>
+      <label>(#fps)</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Example Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>376</posX>
+      <posY>550</posY>
+      <width>799</width>
+      <label>#(string.rtrim(L(675),':'))</label>
+      <font>mediastream12tc</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Example Horizontal</description>
+      <type>fadelabel</type>
+      <id>25</id>
+      <posX>376</posX>
+      <posY>606</posY>
+      <width>802</width>
+      <label>-</label>
+      <wrapString>
+      </wrapString>
+      <font>mediastream12c</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Example Vertical</description>
+      <type>textboxscrollup</type>
+      <id>26</id>
+      <posX>376</posX>
+      <posY>676</posY>
+      <width>802</width>
+      <height>270</height>
+      <label>-</label>
+      <font>mediastream11</font>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:f06e6958aef8ef81458199715d4589e8-->

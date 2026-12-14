@@ -1,0 +1,396 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>6622</id>
+  <defaultcontrol>110</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.hover:hover_my lyrics.png</define>
+  <controls>
+    <import>common.time.xml</import>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>6</id>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.hover</texture>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>overlay image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Top Title</description>
+      <id>0</id>
+      <posX>739</posX>
+      <posY>19</posY>
+      <width>525</width>
+      <font>mediastream12c</font>
+      <align>right</align>
+      <visible>yes</visible>
+      <label>MUISCTRIVIA</label>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Top Title Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>655</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Time Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>9</posX>
+      <posY>15</posY>
+      <width>198</width>
+      <height>48</height>
+      <texture>clockbackground.png</texture>
+    </control>
+    <!--<control>
+      <description>header</description>
+      <type>image</type>
+      <id>30</id>
+      <posX>112</posX>
+      <posY>67</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">musictrivia.png</texture>
+   </control>-->
+    <control>
+      <description>Start Button</description>
+      <type>button</type>
+      <id>110</id>
+      <posX>90</posX>
+      <posY>340</posY>
+      <label>Start</label>
+      <font>mediastream11tc</font>
+      <onleft>110</onleft>
+      <onright>9</onright>
+      <onup>1</onup>
+      <ondown>2</ondown>
+    </control>
+    <control>
+      <description>Stop</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>90</posX>
+      <posY>397</posY>
+      <label>Stop</label>
+      <font>mediastream11tc</font>
+      <onleft>2</onleft>
+      <onright>9</onright>
+      <onup>110</onup>
+      <ondown>4</ondown>
+    </control>
+    <control>
+      <description>time</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>90</posX>
+      <posY>513</posY>
+      <label>Time: 15</label>
+      <font>mediastream11tc</font>
+      <onleft>3</onleft>
+      <onright>9</onright>
+      <onup>4</onup>
+      <ondown>3</ondown>
+    </control>
+    <control>
+      <description>tries</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>90</posX>
+      <posY>454</posY>
+      <label>Tries: 2</label>
+      <font>mediastream11tc</font>
+      <onleft>4</onleft>
+      <onright>9</onright>
+      <onup>2</onup>
+      <ondown>3</ondown>
+    </control>
+    <control>
+      <type>label</type>
+      <id>10</id>
+      <posX>570</posX>
+      <posY>528</posY>
+      <label>:00</label>
+      <font>mediastream11c</font>
+      <align>left</align>
+      <textcolor>ff006698</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>11</id>
+      <posX>667</posX>
+      <posY>877</posY>
+      <label>Points</label>
+      <font>font18</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>12</id>
+      <posX>592</posX>
+      <posY>877</posY>
+      <label>
+      </label>
+      <font>font18</font>
+      <align>left</align>
+      <textcolor>ff006698</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Player 1 label</description>
+      <id>100</id>
+      <posX>112</posX>
+      <posY>577</posY>
+      <label>Player 1</label>
+      <font>font18</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>p1 correct: label</description>
+      <id>13</id>
+      <posX>112</posX>
+      <posY>667</posY>
+      <label>Correct:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>14</id>
+      <description>p1 number of correct label</description>
+      <posX>232</posX>
+      <posY>667</posY>
+      <label>
+      </label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>15</id>
+      <description>p1 wrong: label</description>
+      <posX>112</posX>
+      <posY>727</posY>
+      <label>Wrong:</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>16</id>
+      <description>p1 number wrong label</description>
+      <posX>232</posX>
+      <posY>727</posY>
+      <label>
+      </label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>17</id>
+      <description>p1 score: label</description>
+      <posX>112</posX>
+      <posY>787</posY>
+      <label>Score:</label>
+      <font>font18</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>18</id>
+      <description>p1 number score label</description>
+      <posX>300</posX>
+      <posY>793</posY>
+      <label>
+      </label>
+      <font>font18</font>
+      <align>left</align>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Player 2 label</description>
+      <id>20</id>
+      <posX>112</posX>
+      <posY>742</posY>
+      <label>Player 2</label>
+      <font>font18</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>p2 correct: label</description>
+      <id>23</id>
+      <posX>112</posX>
+      <posY>832</posY>
+      <label>Correct:</label>
+      <font>font12</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>24</id>
+      <description>p2 number of correct label</description>
+      <posX>232</posX>
+      <posY>832</posY>
+      <label>
+      </label>
+      <font>font12</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>25</id>
+      <description>p2 wrong: label</description>
+      <posX>112</posX>
+      <posY>892</posY>
+      <label>Wrong:</label>
+      <font>font12</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>26</id>
+      <description>p2 number wrong label</description>
+      <posX>232</posX>
+      <posY>892</posY>
+      <label>
+      </label>
+      <font>font12</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>27</id>
+      <description>p2 score: label</description>
+      <posX>112</posX>
+      <posY>952</posY>
+      <label>Score:</label>
+      <font>font18</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>28</id>
+      <description>p2 number score label</description>
+      <posX>300</posX>
+      <posY>957</posY>
+      <label>
+      </label>
+      <font>font18</font>
+      <align>left</align>
+      <visible>false</visible>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="200">WindowOpen</animation>
+      <animation effect="fade" time="200">WindowClose</animation>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>answers</description>
+      <id>9</id>
+      <posX>900</posX>
+      <posY>315</posY>
+      <height>900</height>
+      <width>1125</width>
+      <onleft>2</onleft>
+      <onright>9</onright>
+      <onup>9</onup>
+      <ondown>9</ondown>
+      <font>mediastream16c</font>
+      <font2>font12</font2>
+      <font3>mediastream11tc</font3>
+      <textXOff>40</textXOff>
+      <textXOff2>1170</textXOff2>
+      <textXOff3>258</textXOff3>
+      <textYOff>18</textYOff>
+      <textYOff2>132</textYOff2>
+      <textYOff3>72</textYOff3>
+      <IconXOff>33</IconXOff>
+      <IconYOff>24</IconYOff>
+      <!--<textcolor2>ffa9d0f7</textcolor2>-->
+      <!--<textcolor3>ff006698</textcolor3>-->
+      <font>mediastream12tc</font>
+      <itemHeight>120</itemHeight>
+      <itemWidth>199</itemWidth>
+      <textureHeight>199</textureHeight>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+  </controls>
+</window>
+<!--Checksum:b4956e66bd80f0552fc56d42fa329ba5-->

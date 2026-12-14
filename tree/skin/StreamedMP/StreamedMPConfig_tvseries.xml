@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>196205</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#StreamedMP.SkinSettings - TVSeries</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9999</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>376</posX>
+      <posY>238</posY>
+      <width>885</width>
+      <height>750</height>
+      <layout>StackLayout</layout>
+      <control Style="settingsmaincheckbutton">
+        <description>TVSeries Default/Fanart Style</description>
+        <type>checkbutton</type>
+        <id>2</id>
+        <onleft>2</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>3</onup>
+        <ondown>3</ondown>
+        <width>885</width>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>TVSeries WideBanner Mod</description>
+        <type>button</type>
+        <id>3</id>
+        <onleft>2</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>2</onup>
+        <ondown>2</ondown>
+        <width>885</width>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:5b94155440614f5ee31ff11536d115b2-->

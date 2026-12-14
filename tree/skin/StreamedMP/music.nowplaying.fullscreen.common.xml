@@ -1,0 +1,621 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the details view
+-->
+<window>
+  <controls>
+    <control>
+      <description>Current Track Star Rating</description>
+      <type>imagelist</type>
+      <id>1337</id>
+      <posX>225</posX>
+      <posY>1027</posY>
+      <textureWidth>48</textureWidth>
+      <textureHeight>48</textureHeight>
+      <subitems>
+        <subitem>white-star-outline.png</subitem>
+        <subitem>white-star-filled.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Play.Current.Rating</percentage>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Artist label</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>873</posY>
+      <width>525</width>
+      <height>38</height>
+      <label>#Play.Current.Artist</label>
+      <font>mediastream14tc</font>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Title label</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>915</posY>
+      <width>525</width>
+      <height>38</height>
+      <label>#Play.Current.Title</label>
+      <font>mediastream12tc</font>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>album label</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>949</posY>
+      <width>525</width>
+      <height>38</height>
+      <label>#Play.Current.Album</label>
+      <font>mediastream11</font>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Track / Year</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>990</posY>
+      <width>750</width>
+      <height>38</height>
+      <label>#StreamedMP.Track #Play.Current.Track | #StreamedMP.Year #Play.Current.Year</label>
+      <font>mediastream10c</font>
+      <visible>!string.equals(#Play.Current.Track,)+!string.equals(#Play.Current.Year,)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Track Only</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>990</posY>
+      <width>750</width>
+      <height>38</height>
+      <label>#StreamedMP.Track #Play.Current.Track</label>
+      <font>mediastream10c</font>
+      <visible>!string.equals(#Play.Current.Track,)+string.equals(#Play.Current.Year,)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Year Only</description>
+      <id>0</id>
+      <posX>225</posX>
+      <posY>990</posY>
+      <width>750</width>
+      <height>38</height>
+      <label>#StreamedMP.Year #Play.Current.Year</label>
+      <font>mediastream10c</font>
+      <visible>string.equals(#Play.Current.Track,)+!string.equals(#Play.Current.Year,)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>117</id>
+      <posX>840</posX>
+      <posY>1035</posY>
+      <width>750</width>
+      <height>18</height>
+      <texture>osd_progress_background_medium.png</texture>
+      <visible>Player.HasMedia</visible>
+    </control>
+    <control>
+      <description>progressbar background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>699</posX>
+      <posY>1035</posY>
+      <width>741</width>
+      <height>42</height>
+      <texture>osdprogressbackv.png</texture>
+      <colordiffuse>ffFFFFFF</colordiffuse>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>track progress</description>
+      <id>118</id>
+      <posX>696</posX>
+      <posY>1041</posY>
+      <width>726</width>
+      <height>34</height>
+      <label>#percentage</label>
+      <texturebg>-</texturebg>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <visible>player.hasmedia</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>track progress label</description>
+      <id>0</id>
+      <posX>690</posX>
+      <posY>1038</posY>
+      <align>right</align>
+      <label>[#currentplaytime]</label>
+      <font>mediastream12c</font>
+      <visible>Player.HasMedia</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>track progress label</description>
+      <id>0</id>
+      <posX>1437</posX>
+      <posY>1038</posY>
+      <align>left</align>
+      <label>[#duration]</label>
+      <font>mediastream12c</font>
+      <visible>Player.HasMedia</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <description>up next label</description>
+      <id>20</id>
+      <posX>1905</posX>
+      <posY>873</posY>
+      <label>4541</label>
+      <font>mediastream11tc</font>
+      <align>right</align>
+      <textcolor>ff006699</textcolor>
+      <visible>!string.equals(#Play.Next.Title,)</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>1905</posX>
+      <posY>900</posY>
+      <width>600</width>
+      <label>#Play.Next.Title</label>
+      <font>mediastream12</font>
+      <align>right</align>
+      <textcolor>ffb0b0b0</textcolor>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>next artist label</description>
+      <id>123</id>
+      <posX>1905</posX>
+      <posY>933</posY>
+      <width>600</width>
+      <label>#Play.Next.Artist</label>
+      <font>mediastream12</font>
+      <align>right</align>
+      <textcolor>ffb0b0b0</textcolor>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1815</posX>
+      <posY>975</posY>
+      <width>99</width>
+      <height>97</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>missing_coverart.png</texture>
+      <visible>!string.equals(#Play.Next.Title,)</visible>
+    </control>
+    <control>
+      <description>music logo</description>
+      <type>image</type>
+      <id>600</id>
+      <posX>1815</posX>
+      <posY>975</posY>
+      <width>99</width>
+      <height>97</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#Play.Next.Thumb</texture>
+    </control>
+    <!-- BOTTOM PART -->
+    <control>
+      <type>fadelabel</type>
+      <description>best album tracks label</description>
+      <id>29</id>
+      <posX>60</posX>
+      <posY>-780</posY>
+      <width>768</width>
+      <label>33030</label>
+      <font>mediastream16c</font>
+      <visible>no</visible>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>list of best album tracks</description>
+      <id>166</id>
+      <onup>1141</onup>
+      <onright>155</onright>
+      <ondown>155</ondown>
+      <posX>60</posX>
+      <posY>855</posY>
+      <width>675</width>
+      <height>315</height>
+      <textXOff>12</textXOff>
+      <IconXOff>15</IconXOff>
+      <spinColor>-</spinColor>
+      <image>-</image>
+      <visible>no</visible>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>best tag tracks label</description>
+      <id>28</id>
+      <posX>1005</posX>
+      <posY>-780</posY>
+      <width>918</width>
+      <label>Best Tracks For Tag</label>
+      <font>mediastream16c</font>
+      <visible>no</visible>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>list of best tag tracks</description>
+      <id>155</id>
+      <onup>1141</onup>
+      <onleft>166</onleft>
+      <onright>166</onright>
+      <posX>1005</posX>
+      <posY>855</posY>
+      <width>675</width>
+      <height>315</height>
+      <textXOff>12</textXOff>
+      <IconXOff>15</IconXOff>
+      <spinColor>-</spinColor>
+      <image>-</image>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>unknown rating1</description>
+      <type>imagelist</type>
+      <id>77</id>
+      <posX>-762</posX>
+      <posY>870</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>unknown rating2</description>
+      <type>imagelist</type>
+      <id>78</id>
+      <posX>-762</posX>
+      <posY>933</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>unknown rating3</description>
+      <type>imagelist</type>
+      <id>79</id>
+      <posX>-762</posX>
+      <posY>996</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>existent rating1</description>
+      <type>imagelist</type>
+      <id>80</id>
+      <posX>-762</posX>
+      <posY>870</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>existent rating2</description>
+      <type>imagelist</type>
+      <id>81</id>
+      <posX>-762</posX>
+      <posY>933</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>existent rating3</description>
+      <type>imagelist</type>
+      <id>82</id>
+      <posX>-762</posX>
+      <posY>996</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>known rating1</description>
+      <type>imagelist</type>
+      <id>83</id>
+      <posX>-762</posX>
+      <posY>870</posY>
+      <width>195</width>
+      <height>48</height>2
+      <textureWidth>34</textureWidth><textureHeight>33</textureHeight><subitems><subitem>-.png</subitem><subitem>starwhite.png</subitem></subitems><orientation>horizontal</orientation><align>left</align><imagesToDraw>5</imagesToDraw><percentage>#Lastfm.Rating.AlbumTrack1</percentage><visible>no</visible></control>
+    <control>
+      <description>known rating2</description>
+      <type>imagelist</type>
+      <id>84</id>
+      <posX>-762</posX>
+      <posY>933</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>known rating3</description>
+      <type>imagelist</type>
+      <id>85</id>
+      <posX>-762</posX>
+      <posY>996</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>famous rating1</description>
+      <type>imagelist</type>
+      <id>87</id>
+      <posX>-762</posX>
+      <posY>870</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack1</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>famous rating2</description>
+      <type>imagelist</type>
+      <id>88</id>
+      <posX>-762</posX>
+      <posY>933</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack2</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>famous rating3</description>
+      <type>imagelist</type>
+      <id>89</id>
+      <posX>-762</posX>
+      <posY>996</posY>
+      <width>195</width>
+      <height>48</height>
+      <textureWidth>34</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>-.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#Lastfm.Rating.AlbumTrack3</percentage>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Personal Star Rating Image (debug)</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>850</posX>
+      <posY>600</posY>
+      <width>255</width>
+      <height>48</height>
+      <label>#Play.Current.Rating</label>
+      <visible>no</visible>
+    </control>
+    <control>
+      <id>1701</id>
+      <description>dummy button</description>
+      <label>Dummy</label>
+      <type>button</type>
+      <posX>30</posX>
+      <posY>-150</posY>
+      <width>90</width>
+      <height>36</height>
+      <onright>1141</onright>
+      <onleft>1701</onleft>
+      <onup>1701</onup>
+      <ondown>1701</ondown>
+      <visible allowhiddenfocus="true">![Control.HasFocus(1141)|Control.HasFocus(1142)|Control.HasFocus(1143)|Control.HasFocus(1144)]</visible>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>1141</defaultcontrol>
+      <onexit>1701</onexit>
+      <buttonX>1848</buttonX>
+      <buttonY>75</buttonY>
+      <buttonwidth>72</buttonwidth>
+      <buttonheight>216</buttonheight>
+      <textureFocus>#StreamedMP.ActionMenu.Image</textureFocus>
+      <textureNoFocus>#StreamedMP.ActionMenu.Image</textureNoFocus>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <id>0</id>
+        <type>image</type>
+        <posX>1533</posX>
+        <posY>0</posY>
+        <width>387</width>
+        <height>1080</height>
+        <texture>hiddenmenu_right.png</texture>
+        <visible>!Control.HasFocus(1701)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <label>JUMP TO</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1575</posX>
+        <posY>45</posY>
+        <visible>!Control.HasFocus(1701)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!Control.HasFocus(1701)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+        <posX>1575</posX>
+        <posY>90</posY>
+        <width>330</width>
+        <height>1080</height>
+        <layout>StackLayout</layout>
+        <control>
+          <description>Playlist Button</description>
+          <type>button</type>
+          <id>1141</id>
+          <label>4555</label>
+          <onup>17</onup>
+          <ondown>1142</ondown>
+          <onleft>1701</onleft>
+          <onright>1141</onright>
+          <hyperlink>500</hyperlink>
+        </control>
+        <control>
+          <description>Browse Music</description>
+          <type>button</type>
+          <id>1142</id>
+          <label>Browse Music</label>
+          <onup>17</onup>
+          <ondown>1143</ondown>
+          <onup>1141</onup>
+          <onleft>1701</onleft>
+          <onright>1142</onright>
+          <hyperlink>504</hyperlink>
+          <visible>plugin.isenabled(My Lyrics)</visible>
+        </control>
+        <control>
+          <description>Music Search Button</description>
+          <type>button</type>
+          <id>1143</id>
+          <onup>1142</onup>
+          <ondown>1144</ondown>
+          <onleft>1701</onleft>
+          <onright>1143</onright>
+          <label>137</label>
+          <hyperlink>30885</hyperlink>
+          <visible>plugin.isenabled(Search music)</visible>
+        </control>
+        <control>
+          <description>Lyrics Button</description>
+          <type>button</type>
+          <id>1144</id>
+          <label>Lyrics</label>
+          <onup>1143</onup>
+          <ondown>1141</ondown>
+          <onleft>1701</onleft>
+          <onright>1144</onright>
+          <hyperlink>90478</hyperlink>
+          <visible>plugin.isenabled(My Lyrics)</visible>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:204e09569bc6860a84648b0d2cee5964-->

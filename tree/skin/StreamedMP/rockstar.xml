@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>47286</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:136</define>
+  <define>#header.hover:hover_my music.png</define>
+  <define>#useRandomMusicFanart:Yes</define>
+  <define>#usePlayFanart:Yes</define>
+  <controls>
+    <import>rockstar.autofanart.xml</import>
+    <control>
+      <id>0</id>
+      <description>music overlay image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>mainoverlay.png</texture>
+    </control>
+    <control>
+      <id>10</id>
+      <type>image</type>
+      <visible>[Control.HasFocus(200)|Control.HasFocus(300)]</visible>
+      <posX>75</posX>
+      <posY>376</posY>
+      <width>480</width>
+      <height>480</height>
+      <texture>albumnocover.png</texture>
+      <animation effect="fade" reversible="false" time="250">visiblechange</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Media Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1597</posX>
+      <posY>19</posY>
+      <width>303</width>
+      <height>42</height>
+      <texture>mediacountbackground.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#(L(507))</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1617</posX>
+      <posY>24</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#itemcount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <textcolor>ff006698</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Top Title Extension Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>421</posX>
+      <posY>16</posY>
+      <width>729</width>
+      <height>52</height>
+      <texture>tvtitlebgshort.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Current View/Category Label</description>
+      <type>fadelabel</type>
+      <label>#Rockstar.CurrentModule</label>
+      <id>0</id>
+      <posX>1108</posX>
+      <posY>21</posY>
+      <width>480</width>
+      <align>right</align>
+      <font>mediastream12c</font>
+      <scrollStartDelaySec>30</scrollStartDelaySec>
+      <wrapString> |  </wrapString>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Title Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>505</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Series Name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>589</posX>
+      <posY>21</posY>
+      <width>450</width>
+      <font>mediastream12c</font>
+      <label>#Rockstar.PluginName</label>
+      <align>right</align>
+      <wrapString> |  </wrapString>
+      <scrollStartDelaySec>30</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <import>common.time.xml</import>
+    <control>
+      <description>action menu</description>
+      <type>actiongroup</type>
+      <dimColor>00ffffff</dimColor>
+      <width>330</width>
+      <height>210</height>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>159</buttonwidth>
+      <buttonheight>1080</buttonheight>
+      <onexit>50</onexit>
+      <defaultcontrol>2</defaultcontrol>
+      <textureFocus>Action_focus.png</textureFocus>
+      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <control>
+          <description>button group</description>
+          <type>group</type>
+          <posX>45</posX>
+          <posY>360</posY>
+          <layout>StackLayout</layout>
+          <animation effect="fade" reversible="false" time="150">visiblechange</animation>
+          <animation effect="fade" time="250" delay="0">WindowClose</animation>
+          <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+          <control Style="skinbutton">
+            <id>2</id>
+            <description>Search Music</description>
+            <type>button</type>
+            <onright>200</onright>
+            <ondown>3</ondown>
+            <label>#(L(137))</label>
+          </control>
+          <control Style="skinbutton">
+            <id>3</id>
+            <description>Default Playlist</description>
+            <type>button</type>
+            <onright>200</onright>
+            <onup>2</onup>
+            <ondown>4</ondown>
+            <label>Default Playlist</label>
+          </control>
+          <control Style="skinbutton">
+            <id>4</id>
+            <description>Playlists</description>
+            <type>button</type>
+            <onright>200</onright>
+            <onup>3</onup>
+            <ondown>20</ondown>
+            <label>Playlists</label>
+          </control>
+          <control Style="skinbutton">
+            <id>20</id>
+            <description>Popular Songs</description>
+            <type>button</type>
+            <onright>200</onright>
+            <onup>4</onup>
+            <ondown>40</ondown>
+            <label>Popular Songs</label>
+          </control>
+          <control Style="skinbutton">
+            <id>40</id>
+            <description>Settings</description>
+            <type>button</type>
+            <onright>200</onright>
+            <onup>20</onup>
+            <ondown>32</ondown>
+            <label>#(L(5))</label>
+          </control>
+          <control Style="skincheckbutton">
+            <id>32</id>
+            <description>Shuffle on/off button</description>
+            <type>checkbutton</type>
+            <onright>200</onright>
+            <onup>40</onup>
+            <ondown>30</ondown>
+            <label>#(L(191))</label>
+          </control>
+          <control Style="skincheckbutton">
+            <id>30</id>
+            <description>Repeat on/off button</description>
+            <type>checkbutton</type>
+            <onright>200</onright>
+            <onup>32</onup>
+            <label>#(L(486))</label>
+          </control>
+        </control>
+      </control>
+    </control>
+    <control>
+      <description>Selected Item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>#selecteditem</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>300</id>
+      <type>playlistcontrol</type>
+      <onleft>2</onleft>
+      <posX>720</posX>
+      <posY>360</posY>
+      <width>1215</width>
+      <height>708</height>
+      <upBtnXOffset>1048</upBtnXOffset>
+      <downBtnXOffset>1075</downBtnXOffset>
+      <deleteBtnXOffset>1102</deleteBtnXOffset>
+      <textXOff2>1005</textXOff2>
+      <itemWidth>48</itemWidth>
+      <itemHeight>48</itemHeight>
+      <IconXOff>-53</IconXOff>
+      <IconYOff>7</IconYOff>
+      <!-- Spin Controls -->
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <spinPosX>1762</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <animation effect="fade" reversible="false" time="150">visiblechange</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>200</id>
+      <description>Track listing</description>
+      <type>listcontrol</type>
+      <onleft>2</onleft>
+      <posX>720</posX>
+      <posY>360</posY>
+      <width>1215</width>
+      <height>708</height>
+      <textXOff2>1140</textXOff2>
+      <itemWidth>48</itemWidth>
+      <itemHeight>48</itemHeight>
+      <IconXOff>-53</IconXOff>
+      <IconYOff>7</IconYOff>
+      <!-- Spin Controls -->
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <spinPosX>1762</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <animation effect="fade" reversible="false" time="150">visiblechange</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Name</description>
+      <type>fadelabel</type>
+      <visible>[Control.HasFocus(200)|Control.HasFocus(300)]</visible>
+      <posX>75</posX>
+      <posY>877</posY>
+      <width>520</width>
+      <label>#Rockstar.SelectedTrack.AlbumName</label>
+      <animation effect="fade" reversible="false" time="150">visiblechange</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <id>0</id>
+      <description>Album Year</description>
+      <type>fadelabel</type>
+      <visible>[Control.HasFocus(200)|Control.HasFocus(300)]</visible>
+      <posX>75</posX>
+      <posY>907</posY>
+      <width>520</width>
+      <textcolor>ff909090</textcolor>
+      <label>#Rockstar.SelectedTrack.AlbumYear</label>
+      <animation effect="fade" reversible="false" time="150">visiblechange</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <import>common.overlays.xml</import>
+  </controls>
+</window>
+<!--Checksum:5af611180349970cb3654c46b98d24c1-->

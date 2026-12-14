@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- MediaInfo Logos (List and Filmstrip View) -->
+<window>
+  <controls>
+    <!-- Video Resolutions / Aspect Ratio -->
+    <control>
+      <description>720p, 1080i, 1080p</description>
+      <type>image</type>
+      <id>97891</id>
+      <posX>1005</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Video\#MovingPictures.LocalMedia.videoresolution.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>SD/HD Fullscreen/Widescreen</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1005</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Video\#MovingPictures.LocalMedia.videoresolution #MovingPictures.LocalMedia.videoaspectratio.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip+!Control.HasThumb(97891)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Video Codecs -->
+    <control>
+      <description>Video Codecs</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1155</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Video\#MovingPictures.LocalMedia.videocodec.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Audio Channels / Codecs-->
+    <control>
+      <description>Audio Channels / Codecs</description>
+      <type>image</type>
+      <id>98001</id>
+      <posX>1305</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Audio\#MovingPictures.LocalMedia.audiocodec #MovingPictures.LocalMedia.audiochannels.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio Codecs - Unknown number of channels</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1305</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Audio\#MovingPictures.LocalMedia.audiocodec.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip+!Control.HasThumb(98001)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Subtitles -->
+    <control>
+      <description>Subtitles</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1455</posX>
+      <posY>15</posY>
+      <width>150</width>
+      <height>48</height>
+      <texture>Logos\MediaInfo\#StreamedMP.MediaInfo.Type\Misc\#MovingPictures.LocalMedia.Subtitles.png</texture>
+      <visible>control.isvisible(50)+facadeview.filmstrip</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:afd5234f180ffc9448e198479b475f50-->

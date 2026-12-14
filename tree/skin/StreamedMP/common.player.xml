@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>OSD Seek Frame Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1642</posX>
+      <posY>910</posY>
+      <width>166</width>
+      <height>79</height>
+      <visible>player.forwarding|player.rewinding</visible>
+      <texture>osdseekframe.png</texture>
+    </control>
+    <control>
+      <description>FastForward Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1800</posX>
+      <posY>913</posY>
+      <width>24</width>
+      <height>75</height>
+      <visible>player.forwarding</visible>
+      <animation effect="fade" start="20" time="100" condition="true" pulse="true">Conditional</animation>
+      <texture>osdseekforward.png</texture>
+    </control>
+    <control>
+      <description>Rewind Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1627</posX>
+      <posY>913</posY>
+      <width>24</width>
+      <height>75</height>
+      <visible>player.rewinding</visible>
+      <animation effect="fade" start="20" time="100" condition="true" pulse="true">Conditional</animation>
+      <texture>osdseekrewind.png</texture>
+    </control>
+    <control>
+      <description>2x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1707</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.forwarding2x</visible>
+      <texture>osd2x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>4x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1714</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.forwarding4x</visible>
+      <texture>osd4x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>8x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1722</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.forwarding8x</visible>
+      <texture>osd8x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>16x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1729</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.forwarding16x</visible>
+      <texture>osd16x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>32x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1737</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.forwarding32x</visible>
+      <texture>osd32x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <!--***************** rewinding **************-->
+    <control>
+      <description>-32x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1650</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.rewinding32x</visible>
+      <texture>osd32x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>-16x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1657</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.rewinding16x</visible>
+      <texture>osd16x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>-8x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1665</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.rewinding8x</visible>
+      <texture>osd8x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>-4x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1672</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.rewinding4x</visible>
+      <texture>osd4x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>-2x image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1680</posX>
+      <posY>919</posY>
+      <width>63</width>
+      <height>63</height>
+      <visible>player.rewinding2x</visible>
+      <texture>osd2x.png</texture>
+      <colordiffuse>ff888888</colordiffuse>
+    </control>
+    <control>
+      <description>pause label</description>
+      <type>label</type>
+      <id>16</id>
+      <posX>0</posX>
+      <posY>1042</posY>
+      <width>1920</width>
+      <height>37</height>
+      <align>center</align>
+      <visible>no</visible>
+      <label>19011</label>
+      <font>mediastream12tc</font>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>4</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <colordiffuse>White</colordiffuse>
+      <visible>window.ispauseosdvisible+!control.isvisible(10)</visible>
+    </control>
+  </controls>
+</window>
+<!--Checksum:5c5ac341c7863b6951159de983ab4e71-->

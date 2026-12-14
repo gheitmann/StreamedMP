@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- Title / Genre will be set using Facade Properties -->
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>874</posX>
+      <posY>1012</posY>
+      <width>172</width>
+      <height>33</height>
+      <texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+      <visible>facadeview.coverflow+control.isvisible(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:2f41c52081be2476203975a3b517ea78-->

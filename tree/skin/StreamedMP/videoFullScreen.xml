@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2005</id>
+  <defaultcontrol>13</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>dummy to fix images disappearing on more than 2x seeking (MP BUG)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>3000</posX>
+      <posY>3000</posY>
+      <width>15</width>
+      <height>15</height>
+      <texture>-</texture>
+      <visible>player.forwarding|player.rewinding</visible>
+    </control>
+    <control>
+      <description>TVSeries ClearArt (Full VideoOSD)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>630</posY>
+      <width>375</width>
+      <height>189</height>
+      <texture>#TVSeries.Play.ClearArt</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (default)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>786</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>TVSeries ClearArt (Small VideoOSD)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>820</posY>
+      <width>375</width>
+      <height>189</height>
+      <texture>#TVSeries.Play.ClearArt</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+!string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>975</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+!string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>919</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[control.isvisible(10)|control.isvisible(11)|control.isvisible(12)]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>975</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[control.isvisible(10)|control.isvisible(11)|control.isvisible(12)]+!string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>502</id>
+      <posX>1650</posX>
+      <posY>18</posY>
+      <width>121</width>
+      <height>45</height>
+      <texture>video.action.forbidden.png</texture>
+      <colordiffuse>White</colordiffuse>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>DVD Cover</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>#Play.Current.Thumb</texture>
+      <posX>24</posX>
+      <posY>831</posY>
+      <width>240</width>
+      <height>240</height>
+      <align>left</align>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>[window.ispauseosdvisible|player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>mvCentral Artist Name</description>
+      <id>0</id>
+      <type>fadelabel</type>
+      <width>1050</width>
+      <posX>292</posX>
+      <posY>832</posY>
+      <font>mediastream14tc</font>
+      <label>#Play.Current.mvArtist</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)+string.equals(#mvCentral.isPlaying,true)</visible>
+    </control>
+    <control>
+      <description>mvCentral Artist Name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>832</posY>
+      <width>720</width>
+      <font>mediastream14tc</font>
+      <label>#Play.Current.mvArtist </label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>window.ispauseosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)+string.equals(#mvCentral.isPlaying,true)</visible>
+    </control>
+    <control>
+      <description>Movie Name</description>
+      <id>0</id>
+      <type>fadelabel</type>
+      <width>1050</width>
+      <posX>292</posX>
+      <posY>877</posY>
+      <font>mediastream12tc</font>
+      <label>#Play.Current.Title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Movie Name</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>877</posY>
+      <width>720</width>
+      <font>mediastream12tc</font>
+      <label>#Play.Current.Title </label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>window.ispauseosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Movie Year</description>
+      <id>0</id>
+      <type>fadelabel</type>
+      <width>1050</width>
+      <posX>292</posX>
+      <posY>912</posY>
+      <font>mediastream11tc</font>
+      <label>#Play.Current.Year </label>
+      <textcolor>ff909090</textcolor>
+      <visible>[window.ispauseosdvisible|player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Album Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>922</posY>
+      <width>450</width>
+      <width>141</width>
+      <height>27</height>
+      <texture>star#Play.Current.Rating.png</texture>
+      <visible>[player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)+string.equals(#mvCentral.isPlaying,true)</visible>
+    </control>
+    <control>
+      <description>Album Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>922</posY>
+      <width>450</width>
+      <width>141</width>
+      <height>27</height>
+      <texture>star#Play.Current.Rating.png</texture>
+      <visible>window.ispauseosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)+string.equals(#mvCentral.isPlaying,true)</visible>
+    </control>
+    <control>
+      <description>Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1035</posX>
+      <posY>835</posY>
+      <width>825</width>
+      <height>144</height>
+      <seperator>------------------------------------</seperator>
+      <label>#Play.Current.Plot</label>
+      <font>mediastream11</font>
+      <visible>[window.ispauseosdvisible+!window.isosdvisible]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <import>mvCentral.PlayStart.xml</import>
+    <import>common.player.xml</import>
+    <import>common.play.fullscreen.xml</import>
+    <import>common.progressbar.xml</import>
+  </controls>
+</window>
+<!--Checksum:81fd61549761c9bc9aef9e39cfa9e80f-->

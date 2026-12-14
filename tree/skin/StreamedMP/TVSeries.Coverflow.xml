@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- Title / Genre will be set using Facade Properties -->
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>874</posX>
+      <posY>1012</posY>
+      <width>172</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarPath</texture>
+      <visible>facadeview.coverflow+control.isvisible(1237)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>874</posX>
+      <posY>1012</posY>
+      <width>172</width>
+      <height>33</height>
+      <texture>#TVSeries.Season.FiveStarPath</texture>
+      <visible>facadeview.coverflow+control.isvisible(1238)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:5e9f18172e89f3b29de8c6c56750f25f-->

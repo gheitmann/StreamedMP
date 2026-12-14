@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>Time</description>
+      <type>label</type>
+      <id>201</id>
+      <posX>67</posX>
+      <posY>18</posY>
+      <textcolor>FF025984</textcolor>
+      <font>mediastream12tc</font>
+      <label>#time</label>
+      <align>left</align>
+      <animation effect="slide" start="-600,0" end="0,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowOpen</animation>
+      <animation effect="slide" end="-600,0" tween="quadratic" easing="in" time=" 400" delay="200">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:9ab22a986c0b12ca5d220856f8340701-->

@@ -1,0 +1,251 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- *** TopStock 0 *** -->
+    <control>
+      <description>TopStock Indicator 0</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1485</posX>
+      <posY>360</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>#Stocks.TopStock0Indicator</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Name 0</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>375</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock0Name</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Last 0</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>420</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock0Last</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <!-- *** TopStock 1 *** -->
+    <control>
+      <description>TopStock Indicator 1</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1485</posX>
+      <posY>540</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>#Stocks.TopStock1Indicator</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Name 1</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>555</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock1Name</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Last 1</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>600</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock1Last</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <!-- *** TopStock 2 *** -->
+    <control>
+      <description>TopStock Indicator 2</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1485</posX>
+      <posY>720</posY>
+      <width>112</width>
+      <height>112</height>
+      <texture>#Stocks.TopStock2Indicator</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Name 2</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>735</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock2Name</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>TopStock Last 2</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1605</posX>
+      <posY>780</posY>
+      <width>300</width>
+      <height>22</height>
+      <label>#Stocks.TopStock2Last</label>
+      <font>mediastream10tc</font>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <!-- *** Stock Item List *** -->
+    <control>
+      <description>listcontrol</description>
+      <type>listcontrol</type>
+      <id>60</id>
+      <posX>465</posX>
+      <posY>405</posY>
+      <width>1005</width>
+      <height>525</height>
+      <onleft>2</onleft>
+      <font>font12</font>
+      <textXOff>0</textXOff>
+      <itemWidth>37</itemWidth>
+      <itemHeight>37</itemHeight>
+      <IconXOff>0</IconXOff>
+      <IconYOff>12</IconYOff>
+      <spinPosX>1762</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <!-- *** Stock Item Separator *** -->
+    <control>
+      <description>Separator</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>880</posY>
+      <width>1800</width>
+      <label>____________________________________________________________________________________________________________</label>
+      <textcolor>ff808080</textcolor>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <!-- *** Stock Item Properties *** -->
+    <control>
+      <description>Stock Item Name</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>870</posY>
+      <width>1245</width>
+      <label>#Stocks.ListItemName</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stocks Item Date/Time</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>1905</posX>
+      <posY>885</posY>
+      <label>#Stocks.ListItemDate #Stocks.ListItemTime</label>
+      <align>right</align>
+      <visible>string.equals(#Stocks.StocksListSelectable,true)+string.equals(#Stocks.Type,Stock)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stock Item Last</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>915</posY>
+      <width>1245</width>
+      <label>Current Value: #Stocks.ListItemLast</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)+!string.equals(#Stocks.ListItemLast,)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stock Item Change</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>945</posY>
+      <width>1245</width>
+      <label>Change: #Stocks.ListItemChange (#Stocks.ListItemPercentChange)</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)+!string.equals(#Stocks.ListItemChange,)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stock Item Open</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>975</posY>
+      <width>1245</width>
+      <label>Close Value: #Stocks.ListItemClose, Open Value: #Stocks.ListItemOpen</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)+!string.equals(#Stocks.ListItemOpen,)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stock Item Low/High</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>1005</posY>
+      <width>1245</width>
+      <label>Lowest/Highest Value: #Stocks.ListItemLow/#Stocks.ListItemHigh</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)+!string.equals(#Stocks.ListItemLow,)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <description>Stock Item Market</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>420</posX>
+      <posY>1035</posY>
+      <width>1245</width>
+      <label>Market Capital: #Stocks.ListItemCapital (Volume: #Stocks.ListItemVolume, Ratio: #Stocks.ListItemRatio)</label>
+      <visible>string.equals(#Stocks.StockListSelectable,true)+string.equals(#Stocks.Type,Stock)+!string.equals(#Stocks.ListItemCapital,)</visible>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:effd33cbc7a011bafdbd746706d9a88c-->

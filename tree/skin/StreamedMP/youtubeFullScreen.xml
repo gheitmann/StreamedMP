@@ -1,0 +1,246 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>29054</id>
+  <defaultcontrol>13</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>false</disabletopbar>
+  <controls>
+    <control>
+      <description>Movie/File Status group</description>
+      <type>group</type>
+      <dimColor>ffffffff</dimColor>
+      <visible>string.equals(#Youtube.fm.FullScreen.ShowTitle,true)</visible>
+      <animation effect="fade" time="300" delay="300">VisibleChange</animation>
+      <animation effect="slide" start="900,0" end="0,0" tween="quadratic" time="500" delay="100">VisibleChange</animation>
+      <control>
+        <description>background</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1147</posX>
+        <posY>810</posY>
+        <width>778</width>
+        <height>228</height>
+        <texture>dialogprogressbg.png</texture>
+      </control>
+      <control>
+        <description>music logo</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1174</posX>
+        <posY>837</posY>
+        <width>171</width>
+        <height>171</height>
+        <keepaspectratio>yes</keepaspectratio>
+        <centered>yes</centered>
+        <zoom>no</zoom>
+        <texture>defaultAudioBig.png</texture>
+      </control>
+      <control>
+        <description>Artist Thumb</description>
+        <type>image</type>
+        <id>0</id>
+        <posX>1174</posX>
+        <posY>837</posY>
+        <width>171</width>
+        <height>171</height>
+        <keepaspectratio>no</keepaspectratio>
+        <centered>yes</centered>
+        <zoom>yes</zoom>
+        <texture>#Youtube.fm.NowPlaying.Artist.Image</texture>
+      </control>
+      <control>
+        <description>Artist Name</description>
+        <id>0</id>
+        <type>fadelabel</type>
+        <width>510</width>
+        <height>60</height>
+        <posX>1362</posX>
+        <posY>844</posY>
+        <textcolor>FFFFFFFF</textcolor>
+        <font>mediastream12tc</font>
+        <scrollStartDelaySec>2</scrollStartDelaySec>
+        <wrapString> | </wrapString>
+        <label>#Youtube.fm.NowPlaying.Artist.Name</label>
+      </control>
+      <control>
+        <description>Track Name</description>
+        <id>0</id>
+        <type>fadelabel</type>
+        <width>510</width>
+        <height>60</height>
+        <posX>1362</posX>
+        <posY>876</posY>
+        <textcolor>FFFFFFFF</textcolor>
+        <font>mediastream10tc</font>
+        <scrollStartDelaySec>2</scrollStartDelaySec>
+        <wrapString> | </wrapString>
+        <label>#Youtube.fm.NowPlaying.Video.Title</label>
+      </control>
+      <control>
+        <description>play time / duration label</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <width>510</width>
+        <height>60</height>
+        <posX>1362</posX>
+        <posY>931</posY>
+        <align>left</align>
+        <label>#currentplaytime / #duration</label>
+        <textcolor>FFFFFFFF</textcolor>
+        <font>mediastream10c</font>
+      </control>
+      <control>
+        <description>next song label</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <width>63</width>
+        <height>60</height>
+        <posX>1362</posX>
+        <posY>970</posY>
+        <label>Next</label>
+        <textcolor>FF025984</textcolor>
+        <font>mediastream10</font>
+        <align>left</align>
+        <visible>!string.equals(#Youtube.fm.Next.Video.Title,)</visible>
+      </control>
+      <control>
+        <description>next song info label</description>
+        <type>fadelabel</type>
+        <id>0</id>
+        <posX>1417</posX>
+        <posY>970</posY>
+        <width>450</width>
+        <height>60</height>
+        <label>: #Youtube.fm.Next.Video.Title by #Youtube.fm.Next.Artist.Name</label>
+        <textcolor>white</textcolor>
+        <align>left</align>
+        <font>mediastream10</font>
+        <scrollStartDelaySec>2</scrollStartDelaySec>
+        <wrapString> | </wrapString>
+        <visible>!string.equals(#Youtube.fm.Next.Video.Title,)</visible>
+      </control>
+    </control>
+    <control>
+      <description>dummy to fix images disappearing on more than 2x seeking (MP BUG)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>3000</posX>
+      <posY>3000</posY>
+      <width>15</width>
+      <height>15</height>
+      <texture>-</texture>
+      <visible>player.forwarding|player.rewinding</visible>
+    </control>
+    <control>
+      <description>background (default)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>784</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>975</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[window.ispauseosdvisible|player.forwarding|player.rewinding]+!window.isosdvisible+!string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>919</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[control.isvisible(10)|control.isvisible(11)|control.isvisible(12)]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>background (small)</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>975</posY>
+      <width>1920</width>
+      <height>295</height>
+      <texture>osdbackground.png</texture>
+      <visible>[control.isvisible(10)|control.isvisible(11)|control.isvisible(12)]+!string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>502</id>
+      <posX>1650</posX>
+      <posY>18</posY>
+      <width>121</width>
+      <height>45</height>
+      <texture>video.action.forbidden.png</texture>
+      <colordiffuse>White</colordiffuse>
+      <visible>no</visible>
+    </control>
+    <control>
+      <description>Image</description>
+      <type>image</type>
+      <id>0</id>
+      <texture>#Youtube.fm.NowPlaying.Artist.Image</texture>
+      <posX>24</posX>
+      <posY>831</posY>
+      <width>240</width>
+      <height>240</height>
+      <align>left</align>
+      <centered>yes</centered>
+      <zoom>no</zoom>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>[window.ispauseosdvisible|player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Title</description>
+      <id>0</id>
+      <type>fadelabel</type>
+      <width>1050</width>
+      <posX>292</posX>
+      <posY>877</posY>
+      <font>mediastream12tc</font>
+      <label>#Play.Current.Title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[player.rewinding|player.forwarding]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>292</posX>
+      <posY>877</posY>
+      <width>720</width>
+      <font>mediastream12tc</font>
+      <label>#Play.Current.Title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>window.ispauseosdvisible+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <control>
+      <description>Plot</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>1035</posX>
+      <posY>835</posY>
+      <width>825</width>
+      <height>144</height>
+      <seperator>------------------------------------</seperator>
+      <label>#Play.Current.Plot</label>
+      <font>mediastream11</font>
+      <visible>[window.ispauseosdvisible+!window.isosdvisible]+string.equals(#StreamedMP.fullVideoOSD,true)</visible>
+    </control>
+    <import>common.player.xml</import>
+    <import>common.play.fullscreen.xml</import>
+    <import>common.progressbar.xml</import>
+  </controls>
+</window>
+<!--Checksum:e71d7fd4b4f7992b27c44adc73f89776-->

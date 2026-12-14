@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Details View</description>
+      <type>listcontrol</type>
+      <id>51</id>
+      <onright>51</onright>
+      <onleft>97258</onleft>
+      <posX>1060</posX>
+      <width>860</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <itemWidth>85</itemWidth>
+      <itemHeight>48</itemHeight>
+      <IconXOff>18</IconXOff>
+      <IconYOff>6</IconYOff>
+      <textXOff>37</textXOff>
+      <textYOff>7</textYOff>
+      <textXOff2>0</textXOff2>
+      <textYOff2>7</textYOff2>
+      <textXOff3>112</textXOff3>
+      <textYOff3>15</textYOff3>
+      <font>mediastream12c</font>
+      <font2>mediastream10c</font2>
+      <font3>mediastream12tc</font3>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <spinPosX>1758</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <visible>string.equals(#OnlineVideos.state,details)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Add to Trakt Movie Watch List</description>
+      <type>button</type>
+      <id>97258</id>
+      <label>#Trakt.Translation.AddToWatchList.Label</label>
+      <onup>51</onup>
+      <ondown>51</ondown>
+      <onright>51</onright>
+      <onleft>51</onleft>
+      <posX>30</posX>
+      <posY>960</posY>
+      <width>405</width>
+      <height>48</height>
+      <textcolor>ffffffff</textcolor>
+      <font>mediastream10tc</font>
+      <textYOff>0</textYOff>
+      <textXOff>60</textXOff>
+      <textalign>left</textalign>
+      <textvalign>middle</textvalign>
+      <scrollStartDelaySec>1</scrollStartDelaySec>
+      <scrollWrapString>|</scrollWrapString>
+      <textcolorNoFocus>bfffffff</textcolorNoFocus>
+      <textureFocus>tv_button_focus.png</textureFocus>
+      <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+      <visible>string.equals(#OnlineVideos.state,details)+[string.equals(#OnlineVideos.selectedSiteUtil,IMDB)|string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)]+plugin.isenabled(Trakt)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:7eeb105b42b10bf0152d8f287cf0c8ff-->

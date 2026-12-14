@@ -1,0 +1,581 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87280</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.hover:hover_trakt.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <controls>
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.hover</texture>
+      <colordiffuse>#header.BG.colordiffuse</colordiffuse>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#Trakt.Shout.Fanart</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>#header.BG.overlay</texture>
+    </control>
+    <control>
+      <description>Top Title Extension Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>571</posX>
+      <posY>16</posY>
+      <width>729</width>
+      <height>52</height>
+      <texture>tvtitlebgshort.png</texture>
+      <animation effect="fade" time="100" delay="0">visiblechange</animation>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current Item</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>1243</posX>
+      <posY>19</posY>
+      <width>480</width>
+      <font>mediastream12c</font>
+      <label>#Trakt.Shout.CurrentItem</label>
+      <align>right</align>
+      <animation effect="fade" time="100" delay="0">visiblechange</animation>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Title Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>655</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Current View</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>739</posX>
+      <posY>19</posY>
+      <width>525</width>
+      <font>mediastream12c</font>
+      <label>#Trakt.Translation.Comments.Label</label>
+      <align>right</align>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <!-- Facade Item Counts -->
+    <control>
+      <description>Item Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>19</posY>
+      <width>333</width>
+      <height>42</height>
+      <texture>mediacountbg.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>#Trakt.Translation.Shouts.Label</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1585</posX>
+      <posY>25</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#itemcount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>22</posY>
+      <font>mediastream11c</font>
+      <textcolor>ff006698</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedTypes)</visible>
+    </control>
+    <control>
+      <description>Page Count Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.View.Level,WatchedTypes)</visible>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>37</posX>
+      <posY>1026</posY>
+      <width>1425</width>
+      <font>mediastream16tc</font>
+      <label>#selecteditem</label>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1800,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1800,0">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>990</posX>
+          <posY>360</posY>
+          <height>720</height>
+          <width>930</width>
+          <onleft>3</onleft>
+          <onright>3</onright>
+          <scrollOffset>3</scrollOffset>
+          <itemWidth>133</itemWidth>
+          <itemHeight>75</itemHeight>
+          <textureHeight>90</textureHeight>
+          <IconXOff>37</IconXOff>
+          <IconYOff>6</IconYOff>
+          <textXOff>0</textXOff>
+          <textYOff>7</textYOff>
+          <textXOff2>0</textXOff2>
+          <textYOff2>7</textYOff2>
+          <textXOff3>112</textXOff3>
+          <textYOff3>15</textYOff3>
+          <font>mediastream12c</font>
+          <font2>mediastream10c</font2>
+          <font3>mediastream12tc</font3>
+          <keepaspectratio>yes</keepaspectratio>
+          <spinPosX>1762</spinPosX>
+          <spinPosY>1021</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <textureUp>arrow_round_up_nofocus.png</textureUp>
+          <textureDown>arrow_round_down_nofocus.png</textureDown>
+          <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+          <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+          <spinWidth>75</spinWidth>
+          <spinHeight>55</spinHeight>
+          <suffix>|</suffix>
+        </control>
+      </control>
+    </control>
+    <!-- Hidden Menu -->
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>1848</posX>
+      <posY>75</posY>
+      <width>72</width>
+      <height>216</height>
+      <texture>#StreamedMP.ActionMenu.Image</texture>
+      <visible>control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>3</defaultcontrol>
+      <onexit>50</onexit>
+      <dimColor>00ffffff</dimColor>
+      <buttonX>1846</buttonX>
+      <buttonY>82</buttonY>
+      <buttonwidth>73</buttonwidth>
+      <buttonheight>379</buttonheight>
+      <control>
+        <type>image</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <texture>hiddenmenu_right.png</texture>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>Dummy Button (for Mouse)</description>
+        <label>-</label>
+        <type>button</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>MENU</description>
+        <label>924</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>334</posY>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+        <posX>1560</posX>
+        <posY>367</posY>
+        <width>330</width>
+        <height>1080</height>
+        <layout>StackLayout</layout>
+        <control>
+          <description>Next Episode</description>
+          <id>3</id>
+          <type>button</type>
+          <label>209</label>
+          <onleft>50</onleft>
+          <onup>17</onup>
+          <onright>4</onright>
+          <ondown>4</ondown>
+        </control>
+        <control>
+          <description>Previous Episode</description>
+          <id>4</id>
+          <type>button</type>
+          <label>210</label>
+          <onleft>50</onleft>
+          <onup>3</onup>
+          <onright>2</onright>
+          <ondown>2</ondown>
+        </control>
+        <control>
+          <description>Toggle Hide Spoilers</description>
+          <type>checkbutton</type>
+          <id>2</id>
+          <width>330</width>
+          <height>42</height>
+          <textXOff>16</textXOff>
+          <textYOff>7</textYOff>
+          <label>-</label>
+          <markWidth>40</markWidth>
+          <markHeight>40</markHeight>
+          <markXOff>22</markXOff>
+          <markalign>right</markalign>
+          <markvalign>middle</markvalign>
+          <textureFocus>hiddenmenu_button_fo.png</textureFocus>
+          <textureNoFocus>-</textureNoFocus>
+          <textureCheckmark>ledon.png</textureCheckmark>
+          <textureCheckmarkNoFocus>ledoff.png</textureCheckmarkNoFocus>
+          <font>mediastream10c</font>
+          <textcolor>ffffffff</textcolor>
+          <colordiffuse>ffffffff</colordiffuse>
+          <disabledcolor>30ffffff</disabledcolor>
+          <textcolorNoFocus>ff909090</textcolorNoFocus>
+          <dimColor>ff000000</dimColor>
+          <textalign>left</textalign>
+          <textvalign>middle</textvalign>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <onup>4</onup>
+          <ondown>3</ondown>
+        </control>
+      </control>
+    </control>
+    <control>
+      <description>Avatar</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>27</posX>
+      <posY>360</posY>
+      <height>207</height>
+      <width>207</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture>#selectedthumb</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Likes Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <width>52</width>
+      <height>48</height>
+      <posX>27</posX>
+      <posY>585</posY>
+      <texture>love.png</texture>
+      <visible>!string.equals(#Trakt.Shout.Likes,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#Trakt.Shout.Likes #Trakt.Translation.Likes.Label</label>
+      <id>0</id>
+      <posX>87</posX>
+      <posY>589</posY>
+      <width>187</width>
+      <font>mediastream10tc</font>
+      <textcolor>ffffffff</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.Shout.Likes,)</visible>
+    </control>
+    <control>
+      <description>Replies Icon</description>
+      <type>image</type>
+      <id>1</id>
+      <width>52</width>
+      <height>48</height>
+      <posX>288</posX>
+      <posY>585</posY>
+      <texture>traktActivityShout.png</texture>
+      <visible>!string.equals(#Trakt.Shout.Replies,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#Trakt.Shout.Replies #Trakt.Translation.Replies.Label</label>
+      <id>0</id>
+      <posX>345</posX>
+      <posY>589</posY>
+      <width>450</width>
+      <font>mediastream10tc</font>
+      <textcolor>ffffffff</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.Shout.Replies,)</visible>
+    </control>
+    <control>
+      <description>VIP</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>249</posX>
+      <posY>433</posY>
+      <height>50</height>
+      <width>106</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>string.equals(#Trakt.User.VIP,True)+!string.equals(#Trakt.User.Protected,True)</visible>
+      <texture>traktVIP.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>PRIVATE</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>249</posX>
+      <posY>433</posY>
+      <height>50</height>
+      <width>106</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>string.equals(#Trakt.User.Protected,True)+!string.equals(#Trakt.User.VIP,True)</visible>
+      <texture>traktPrivate.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>VIP+PRIVATE</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>249</posX>
+      <posY>433</posY>
+      <height>50</height>
+      <width>212</width>
+      <keepaspectratio>yes</keepaspectratio>
+      <visible>string.equals(#Trakt.User.Protected,True)+string.equals(#Trakt.User.VIP,True)</visible>
+      <texture>traktVIPPrivate.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <label>#Trakt.User.Username</label>
+      <id>0</id>
+      <posX>247</posX>
+      <posY>360</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>4</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>textbox</type>
+      <label>#Trakt.User.FullName</label>
+      <id>0</id>
+      <posX>247</posX>
+      <posY>387</posY>
+      <width>690</width>
+      <height>90</height>
+      <font>mediastream14tc</font>
+      <textcolor>ffffffff</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <description>Join Date</description>
+      <id>0</id>
+      <label>#Trakt.Translation.JoinDate.Label</label>
+      <type>label</type>
+      <posX>247</posX>
+      <posY>483</posY>
+      <width>225</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.JoinDate,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>JoinDate Value</description>
+      <id>0</id>
+      <label>#Trakt.User.JoinDate</label>
+      <type>label</type>
+      <posX>480</posX>
+      <posY>484</posY>
+      <width>480</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <description>Age Label</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Age.Label</label>
+      <type>label</type>
+      <posX>247</posX>
+      <posY>513</posY>
+      <width>225</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Age,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>Age Value</description>
+      <id>0</id>
+      <label>#Trakt.User.Age</label>
+      <type>label</type>
+      <posX>480</posX>
+      <posY>514</posY>
+      <width>480</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <description>Location Label</description>
+      <id>0</id>
+      <label>#Trakt.Translation.Location.Label</label>
+      <type>label</type>
+      <posX>247</posX>
+      <posY>543</posY>
+      <width>225</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <visible>!string.equals(#Trakt.User.Location,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>Location Value</description>
+      <id>0</id>
+      <label>#Trakt.User.Location</label>
+      <type>label</type>
+      <posX>480</posX>
+      <posY>544</posY>
+      <width>480</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Shout</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>27</posX>
+      <posY>660</posY>
+      <width>930</width>
+      <height>330</height>
+      <font>mediastream11</font>
+      <label>#Trakt.Shout.Text</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+    </control>
+    <import>common.overlays.xml</import>
+    <import>common.time.xml</import>
+  </controls>
+</window>
+<!--Checksum:81d6033ed3ac017e0bf3ad4258613614-->

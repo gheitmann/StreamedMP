@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4755</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.Extension.label:#OnlineVideos.HeaderLabel</define>
+  <define>#header.label:Online Videos</define>
+  <define>#header.hover:hover_onlinevideos.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <controls>
+    <import>common.window.default.xml</import>
+    <control>
+      <description>Top Title Extension Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>571</posX>
+      <posY>16</posY>
+      <width>819</width>
+      <height>54</height>
+      <texture>tvtitlebg.png</texture>
+      <visible>!string.equals(#OnlineVideos.state,sites)</visible>
+      <animation effect="fade" time="300" delay="300">WindowOpen</animation>
+      <animation effect="fade" time="300" delay="0">WindowClose</animation>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="300">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-771,0" tween="quadratic" time="600" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Top Title Background</description>
+      <type>image</type>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>655</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <visible>!string.equals(#OnlineVideos.state,sites)</visible>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="150">WindowClose</animation>
+    </control>
+    <control>
+      <description>Extension label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1348</posX>
+      <posY>19</posY>
+      <width>570</width>
+      <align>right</align>
+      <label>#header.Extension.label</label>
+      <font>mediastream12c</font>
+      <align>right</align>
+      <scrollStartDelaySec>3600</scrollStartDelaySec>
+      <visible>!string.equals(#OnlineVideos.state,sites)</visible>
+      <animation effect="fade" time="300" delay="300">WindowOpen</animation>
+      <animation effect="fade" time="230" delay="0">WindowClose</animation>
+      <animation effect="slide" start="-771,0" end="0,0" tween="bounce" time="700" delay="300">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-771,0" tween="quadratic" time="600" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Category Logo (Root Site Menu)</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>42</posX>
+      <posY>372</posY>
+      <width>375</width>
+      <height>124</height>
+      <texture>#OnlineVideos.HeaderImage</texture>
+      <visible>facadeview.list+!control.isvisible(51)+string.equals(#selectedthumb,)+string.equals(#OnlineVideos.state,videos)+![string.equals(#OnlineVideos.selectedSiteUtil,ITMovieTrailers)|string.equals(#OnlineVideos.selectedSiteUtil,IMDb)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <import>myonlinevideos.itunestrailers.xml</import>
+    <import>myonlinevideos.imdb.xml</import>
+    <import>myonlinevideos.details.common.xml</import>
+    <import>myonlinevideos.genericsite.xml</import>
+    <import>myonlinevideos.youtube.xml</import>
+    <import>myonlinevideos.hiddenmenu.xml</import>
+    <import>common.overlays.xml</import>
+    <import>myonlinevideos.facade.xml</import>
+    <import>common.time.xml</import>
+  </controls>
+</window>
+<!--Checksum:9040f4c96130299346ed714d4eefdb88-->

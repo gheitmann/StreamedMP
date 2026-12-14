@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1018</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#(L(100008))-&gt;#(L(300080))</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9992</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>324</posX>
+      <posY>225</posY>
+      <width>892</width>
+      <height>750</height>
+      <dimColor>ffFFFFFF</dimColor>
+      <layout>StackLayout</layout>
+      <control Style="settingsmainbutton">
+        <description>Log</description>
+        <type>button</type>
+        <id>2</id>
+        <label>300090</label>
+        <textXOff>52</textXOff>
+        <onup>6</onup>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmainbutton">
+        <description>Process priority</description>
+        <type>button</type>
+        <id>3</id>
+        <label>300091</label>
+        <textXOff>52</textXOff>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Watchdog</description>
+        <type>checkbutton</type>
+        <id>4</id>
+        <label>300092</label>
+        <textXOff>52</textXOff>
+        <onleft>4</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Autorestart</description>
+        <type>checkbutton</type>
+        <id>5</id>
+        <label>300093</label>
+        <textXOff>52</textXOff>
+        <onleft>5</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <ondown>6</ondown>
+      </control>
+    </control>
+    <control>
+      <description>Seconds label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>487</posY>
+      <width>600</width>
+      <height>63</height>
+      <label>#(L(300094))</label>
+      <font>mediastream12c</font>
+      <visible>control.isvisible(6)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <id>0</id>
+      <type>image</type>
+      <posY>478</posY>
+      <visible>control.hasfocus(6)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <id>0</id>
+      <type>image</type>
+      <posY>478</posY>
+      <visible>!control.hasfocus(6)</visible>
+    </control>
+    <control>
+      <description>Seconds</description>
+      <type>spincontrol</type>
+      <id>6</id>
+      <posX>1135</posX>
+      <posY>495</posY>
+      <onup>5</onup>
+      <onleft>6</onleft>
+      <ondown>2</ondown>
+      <buddycontrolid>100</buddycontrolid>
+      <font>mediastream12c</font>
+      <onright>#defaultcontrol.onright</onright>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:7e032ca01ed7f0007e0f7072838ccc9d-->

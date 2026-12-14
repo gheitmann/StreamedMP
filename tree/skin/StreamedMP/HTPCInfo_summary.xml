@@ -1,0 +1,547 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- *** PROGRESSBARS *** -->
+    <!-- *** Processor *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>427</posX>
+      <posY>360</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>409</posX>
+      <posY>363</posY>
+      <width>337</width>
+      <label>#HTPCInfo.ProcessorUsage</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.starts(#HTPCInfo.ProcessorUsage,#)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>360</posY>
+      <label>#HTPCInfo.TranslationProcessor</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>390</posY>
+      <width>285</width>
+      <label>#HTPCInfo.TranslationProcessorUsage</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>427</posX>
+      <posY>390</posY>
+      <label>#HTPCInfo.ProcessorUsage%</label>
+      <font>mediastream10</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Core Count Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>420</posY>
+      <width>285</width>
+      <label>#HTPCInfo.TranslationProcessorCore</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>427</posX>
+      <posY>420</posY>
+      <label>#HTPCInfo.ProcessorCoresx #HTPCInfo.ProcessorManufacturer</label>
+      <font>mediastream10</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Usage Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>450</posY>
+      <label>Type</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Processor Core Count</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>427</posX>
+      <posY>450</posY>
+      <label>#HTPCInfo.ProcessorDescription</label>
+      <font>mediastream10</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <!-- *** Memory *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1282</posX>
+      <posY>360</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>1264</posX>
+      <posY>363</posY>
+      <width>337</width>
+      <label>#HTPCInfo.MemoryPercentUsed</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Memory Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>997</posX>
+      <posY>360</posY>
+      <width>180</width>
+      <label>#HTPCInfo.TranslationMemory</label>
+      <width>270</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Memory Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>997</posX>
+      <posY>390</posY>
+      <width>270</width>
+      <label>#HTPCInfo.TranslationMemoryUsage</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Memory Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1282</posX>
+      <posY>390</posY>
+      <font>mediastream10</font>
+      <label>#HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>997</posX>
+      <posY>420</posY>
+      <label>#HTPCInfo.TranslationMemoryPagefileUsage</label>
+      <width>270</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Pagefile Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1282</posX>
+      <posY>420</posY>
+      <font>mediastream10</font>
+      <label>#HTPCInfo.PagefileUsed%</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Memory Size Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>997</posX>
+      <posY>450</posY>
+      <label>#HTPCInfo.TranslationMemorySize</label>
+      <width>270</width>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Memory Size</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1282</posX>
+      <posY>450</posY>
+      <font>mediastream10</font>
+      <label>#HTPCInfo.MemoryPhysical</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <!-- *** HD progressbars *** -->
+    <control>
+      <description>Drives Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>510</posY>
+      <label>#HTPCInfo.TranslationDrive</label>
+      <font>mediastream14tc</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <!-- *** Drive 1 *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>93</posX>
+      <posY>619</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>622</posY>
+      <width>337</width>
+      <label>#HTPCInfo.Drive1PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>562</posY>
+      <label>#HTPCInfo.Drive1Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 1 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>592</posY>
+      <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <font>mediastream10</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <!-- *** Drive 2 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>675</posX>
+      <posY>619</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>657</posX>
+      <posY>622</posY>
+      <width>337</width>
+      <label>#HTPCInfo.Drive2PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>562</posY>
+      <label>#HTPCInfo.Drive2Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>592</posY>
+      <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+    <!-- *** Share progressbars *** -->
+    <control>
+      <description>Drives Gauge Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>675</posY>
+      <label>#HTPCInfo.TranslationNetwork</label>
+      <font>mediastream14tc</font>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <!-- *** SharedDrive 1 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>93</posX>
+      <posY>784</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>787</posY>
+      <width>337</width>
+      <label>#HTPCInfo.SharedDrive1PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive 1 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>727</posY>
+      <label>#HTPCInfo.SharedDrive1Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive1 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>757</posY>
+      <label>#HTPCInfo.SharedDrive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive1FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive1Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+    <!-- *** SharedDrive 2 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>675</posX>
+      <posY>784</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>657</posX>
+      <posY>787</posY>
+      <width>337</width>
+      <label>#HTPCInfo.SharedDrive2PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>727</posY>
+      <label>#HTPCInfo.SharedDrive2Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 2 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>757</posY>
+      <label>#HTPCInfo.SharedDrive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive2FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive2Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+    <!-- *** SharedDrive 3 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>1282</posX>
+      <posY>784</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive3Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>123</id>
+      <posX>1264</posX>
+      <posY>787</posY>
+      <width>337</width>
+      <label>#HTPCInfo.SharedDrive3PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive3Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive3 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1282</posX>
+      <posY>727</posY>
+      <label>#HTPCInfo.SharedDrive3Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive3 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1282</posX>
+      <posY>757</posY>
+      <label>#HTPCInfo.SharedDrive3PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive3FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive3Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+    <!-- *** SharedDrive 4 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>93</posX>
+      <posY>934</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive4Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>75</posX>
+      <posY>937</posY>
+      <width>337</width>
+      <label>#HTPCInfo.SharedDrive4PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive4Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive 4 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>877</posY>
+      <label>#HTPCInfo.SharedDrive4Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>SharedDrive4 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>97</posX>
+      <posY>907</posY>
+      <label>#HTPCInfo.SharedDrive4PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive4FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive4Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+    <!-- *** SharedDrive 5 Usage *** -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>675</posX>
+      <posY>934</posY>
+      <width>307</width>
+      <height>30</height>
+      <texture>osdprogressbackv.png</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive5Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>progress</description>
+      <id>1</id>
+      <posX>657</posX>
+      <posY>937</posY>
+      <width>337</width>
+      <label>#HTPCInfo.SharedDrive5PercentUsedSpace</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive5Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 5 Usage Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>877</posY>
+      <label>#HTPCInfo.SharedDrive5Name</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+    </control>
+    <control>
+      <description>Drive 5 Usage</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>675</posX>
+      <posY>907</posY>
+      <label>#HTPCInfo.SharedDrive5PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.SharedDrive5FreeSpace #HTPCInfo.TranslationFree)</label>
+      <visible>string.equals(#HTPCInfo.SectionView, Summary)+!string.equals(#HTPCInfo.SharedDrive5Name,)</visible>
+      <animation effect="fade" time="500">visiblechange</animation>
+      <font>mediastream10</font>
+    </control>
+  </controls>
+</window>
+<!--Checksum:d7816c209e3ccaad227a3dd9e48d77af-->

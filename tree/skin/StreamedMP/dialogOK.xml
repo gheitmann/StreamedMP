@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>2002</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <import>common.dialog.xml</import>
+    <control>
+      <description>OK button</description>
+      <type>button</type>
+      <id>10</id>
+      <font>mediastream11tc</font>
+      <textureFocus>dialogbigbuttonfo.png</textureFocus>
+      <textureNoFocus>dialogbigbuttonnf.png</textureNoFocus>
+      <width>192</width>
+      <posX>861</posX>
+      <posY>585</posY>
+      <textXOff>1</textXOff>
+      <textYOff>1</textYOff>
+      <textalign>center</textalign>
+      <label>186</label>
+      <onleft>10</onleft>
+      <onright>10</onright>
+      <onup>10</onup>
+      <ondown>10</ondown>
+      <animation effect="fade" time="200">windowopen</animation>
+      <animation effect="fade" time="200">windowclose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:bf9c214f9a6804c14cc69dc949ddaf92-->

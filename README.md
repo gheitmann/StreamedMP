@@ -1,0 +1,88 @@
+# StreamedMP for MediaPortal 1.39
+
+Unofficial port of the **StreamedMP** skin (upstream `damienhaynes/streamedmp`
+master, next after release 3.2.2.0 of January 2020) to MediaPortal 1.39, x86 and
+x64.
+
+StreamedMP is the MediaPortal port of the XBMC *MediaStream* design: 1920x1080,
+fanart home layouts, animated weather, channel logos and views for the popular
+MediaPortal plugins.
+
+## Status
+
+| Item | Value |
+|---|---|
+| Version | 3.2.3 (port of the upstream master, last commit 2026-05-17) |
+| Package | `StreamedMP-3.2.3-MP139.mpe1`, 252.5 MB, 5,121 files |
+| Resolution | 1920x1080 layout (`references.xml`), 4,222 images, none above 1920 px |
+| Architecture | AnyCPU (skin only - no plugin DLLs) |
+| Verified in | MediaPortal 1.39 x86 and x64 (`Skin is StreamedMP using theme Skin default`) |
+
+## What the port changes
+
+- **Fonts:** `font10`, `font11`, `font13`, `font16` were referenced by the skin
+  (Trakt fallback skins, `musicFullScreen.xml`, `musictrivia.xml`,
+  `myextensions2slideshow.xml`, `Argus_RecordedRadio2.xml`) but never defined.
+  They now point at the mediastream family: `mediastream10`, `mediastream11`,
+  `mediastream13`, `mediastream16c`.
+- **Core textures** now use StreamedMP's own artwork instead of missing files:
+  scroll arrows in `references.xml` (`page_up/down_*` -> `arrow_round_up/down_*`),
+  `DialogFile.xml` (`dialog_background` -> `dialoginfobg`, progress background ->
+  `osdprogressback`, buttons -> `dialogbigbuttonfo/nf`), the shutdown buttons in
+  `DialogMenuBottomRight.xml`, and `osdviznf no_focus.png` -> `osdviznf.png`.
+- `now_playing_progress_left/mid/right.png` added from MediaPortal 1.39;
+  one oversized fanart (`FanartHandlerConfig/.../tv/default2.jpg`, 2219x1277)
+  scaled to 1920x1105.
+- **No plugin DLLs and no dependency DLLs.** The upstream installer bundle
+  (Moving Pictures, MP-TVSeries, Trakt, GlobalSearch, InfoService, FanartHandler,
+  LatestMediaHandler, Cornerstone, Micropolis, TraktAPI, LyricsEngine, ...) is
+  not shipped - those are 2014-2020 builds, x86 or unverified on 1.39. Install
+  the current plugin versions separately.
+- **Fonts:** `Default.ttf`, `DefaultCaps.ttf`, `TitleCaps.ttf` install to `%Fonts%`
+  (required - without them the mediastream font is missing).
+
+## Plugin dependencies
+
+The skin ships windows for plugins; without a plugin the window simply never
+opens. The skin core (Basic Home, clock, fanart, music, videos, pictures, TV,
+settings, dialogs) works **without any plugin** - verified with all third-party
+plugins disabled.
+
+| Plugin | 1.39 status | What the skin uses it for |
+|---|---|---|
+| Fanart Handler | ported (4.0.5.999) | fanart in home and facade views |
+| Latest Media Handler | ported (2.5.0.2026) | "latest" row / recently added |
+| OnlineVideos | ported | online video views and OSD |
+| HTPCInfo | ported | system gauges |
+| MyLyrics | ported | lyrics window |
+| ShowTimes | ported | cinema view |
+| SubCentral | compiles | subtitles dialog |
+| InfoService | compiles | RSS / feeds |
+| Moving Pictures | not ported | movie views |
+| MP-TVSeries | not ported | series views |
+| Trakt | not ported | Trakt windows (fallback skins in `DefaultSkins\Trakt\DefaultWide`) |
+| Global Search | not ported | global search window |
+| My Films, Argus, Media Slayer, myRSS, Emulators 2, WorldWeather | blocked or replaced | their windows are carried unchanged |
+
+Basic Home entries that point at a plugin without the plugin installed are dead
+ends; they can be changed with the Basic Home editor.
+
+## Install
+
+MediaPortal Configuration -> Extensions -> **File -> Install package** ->
+`StreamedMP-3.2.3-MP139.mpe1`, then select *StreamedMP* in the skin section (and
+restart MediaPortal once so the font cache is rebuilt).
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Static audit against 1.39 | 0 parse errors, 0 images > 1920 px, no undefined fonts, no missing includes outside the Trakt fallback skins |
+| x64 client, no third-party plugins | `Main: Skin is StreamedMP`, Basic Home complete, 0 `SKIN: Missing`, 0 `[Error]` |
+| x64 client with plugins | same; only the known test-client plugin constructors fail (MyMenu/MySleepTimer/MultiShortcut) |
+| x86 client | `Main: Skin is StreamedMP`, Basic Home complete, 0 `SKIN: Missing` |
+| Known warnings | `musicOverlay/videoOverlay` missing control ids (skin uses its own overlays), `Texture ... too large to be cached` (textures above the 1024x1024 packer cache limit - rendered normally, just uncached) |
+
+Credits: StreamedMP by **Damien Haynes (ltfearme)** and the StreamedMP team;
+port, fixes and packaging by gheitmann. MediaPortal is a trademark of its
+respective owners; not affiliated with the MediaPortal team.

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.hover</texture>
+      <animation effect="fade" time="200">windowopen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>313</posX>
+      <posY>0</posY>
+      <width>946</width>
+      <height>1080</height>
+      <texture>settingsbg.png</texture>
+      <animation effect="slide" time="200" start="-1260,0">windowopen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>-930</posX>
+      <posY>0</posY>
+      <width>1269</width>
+      <height>1080</height>
+      <texture>homebladeleft.png</texture>
+      <animation effect="slide" time="100" start="-1269,0">windowopen</animation>
+    </control>
+    <control>
+      <description>right overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1567</posX>
+      <posY>0</posY>
+      <width>352</width>
+      <height>1080</height>
+      <texture>homerightoverlay.png</texture>
+    </control>
+    <control>
+      <description>Alarm Title Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>375</posX>
+      <posY>37</posY>
+      <label>#header.label</label>
+      <font>mediastream16c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:5dedee8d581d2073761831dee2764c1c-->

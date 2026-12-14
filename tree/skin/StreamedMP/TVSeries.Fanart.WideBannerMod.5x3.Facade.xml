@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- ClearArt -->
+    <control>
+      <description>ClearArt</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>445</posY>
+      <width>375</width>
+      <height>189</height>
+      <texture>#TVSeries.Play.ClearArt</texture>
+      <visible>facadeview.list</visible>
+    </control>
+    <control>
+      <description>ClearArt</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1500</posX>
+      <posY>432</posY>
+      <width>375</width>
+      <height>189</height>
+      <texture>#TVSeries.Play.ClearArt</texture>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <!--
+		::::::::::::::
+		:: OVERLAYS ::
+		::::::::::::::
+		-->
+    <control>
+      <description>Top Bar Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>76</height>
+      <texture>overlay_topbar.png</texture>
+    </control>
+    <control>
+      <description>FanArt Overlay - List View</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>fanartoverlaylist.png</texture>
+      <visible>facadeview.list</visible>
+    </control>
+    <control>
+      <description>Bottom Filmstrip Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>600</posY>
+      <width>1920</width>
+      <height>480</height>
+      <texture>filmstrip_overlay.png</texture>
+      <visible>facadeview.filmstrip+[control.isvisible(1237)|control.isvisible(1238)]</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <description>hidebackground</description>
+      <id>0</id>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>black.png</texture>
+      <animation effect="fade" time="400" delay="0">WindowOpen</animation>
+      <visible>facadeview.largeicons</visible>
+    </control>
+    <control>
+      <description>Black Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>748</posY>
+      <width>1920</width>
+      <height>331</height>
+      <texture>black.png</texture>
+      <visible>facadeview.largeicons</visible>
+    </control>
+    <control>
+      <description>Wide Banner Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>-18</posY>
+      <width>1920</width>
+      <height>1098</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <texture>movieviewbg.png</texture>
+      <visible>facadeview.largeicons</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <visible>control.isvisible(1240)|control.isvisible(1239)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!--
+		::::::::::::::::::
+		:: MEDIA COUNTS ::
+		::::::::::::::::::
+		-->
+    <control>
+      <description>Media Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1597</posX>
+      <posY>19</posY>
+      <width>303</width>
+      <height>42</height>
+      <texture>mediacountbackground.png</texture>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Episode Count Label</description>
+      <type>label</type>
+      <label>#TVSeries.Translation.Episodes.Label</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1617</posX>
+      <posY>24</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>[control.isvisible(1239)|control.isvisible(1238)]</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Episode Count</description>
+      <type>label</type>
+      <label>#TVSeries.Series.EpisodeCount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <textcolor>ff006698</textcolor>
+      <visible>control.isvisible(1238)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Filtered Episode Count</description>
+      <type>label</type>
+      <id>0</id>
+      <label>#TVSeries.FilteredEpisodeCount</label>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <textcolor>ff006698</textcolor>
+      <visible>control.isvisible(1239)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Count Label</description>
+      <type>label</type>
+      <label>#TVSeries.Translation.Series_Plural.Label</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1617</posX>
+      <posY>24</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(1237)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Count</description>
+      <type>label</type>
+      <label>#TVSeries.SeriesCount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <textcolor>ff006698</textcolor>
+      <visible>control.isvisible(1237)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Group Count Label</description>
+      <type>label</type>
+      <label>#TVSeries.Translation.Groups.Label</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1617</posX>
+      <posY>24</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(1240)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Group Count</description>
+      <type>label</type>
+      <label>#TVSeries.GroupCount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <align>right</align>
+      <textcolor>ff006698</textcolor>
+      <visible>control.isvisible(1240)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!--
+		:::::::::::::::::
+		:: PAGE COUNTS ::
+		:::::::::::::::::
+		-->
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>!facadeview.largeicons+!facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>!facadeview.largeicons+!facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1455</posX>
+      <posY>758</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1470</posX>
+      <posY>765</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <id>28</id>
+      <layout>StackLayout</layout>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="slide" time="250" end="1500,0">WindowClose</animation>
+      <control>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <type>listcontrol</type>
+          <subtype>album</subtype>
+          <id>50</id>
+        </control>
+        <control>
+          <description>Wide Banners (5x3) View</description>
+          <type>thumbnailpanel</type>
+          <id>50</id>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <posX>45</posX>
+          <posY>99</posY>
+          <width>1905</width>
+          <height>705</height>
+          <imageFolder>-</imageFolder>
+          <imageFolderFocus>widebannerborder.png</imageFolderFocus>
+          <keepaspectratio>no</keepaspectratio>
+          <enableFocusZoom>no</enableFocusZoom>
+          <scrollOffset>1</scrollOffset>
+          <dimColor>30ffffff</dimColor>
+          <font>mediastream11c</font>
+          <!-- margin -->
+          <itemWidthBig>610</itemWidthBig>
+          <itemHeightBig>127</itemHeightBig>
+          <!-- frame texture -->
+          <textureWidthBig>607</textureWidthBig>
+          <textureHeightBig>127</textureHeightBig>
+          <!-- wide banners -->
+          <thumbWidthBig>585</thumbWidthBig>
+          <thumbHeightBig>111</thumbHeightBig>
+          <thumbPosXBig>10</thumbPosXBig>
+          <thumbPosYBig>7</thumbPosYBig>
+          <thumbZoom>no</thumbZoom>
+          <!-- text (when there is no banner) -->
+          <textXOff>90</textXOff>
+          <textYOff>37</textYOff>
+          <!-- Spin Controls -->
+          <spinCanFocus>no</spinCanFocus>
+          <spinWidth>75</spinWidth>
+          <spinHeight>55</spinHeight>
+          <spinPosX>1698</spinPosX>
+          <spinPosY>754</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <textureUp>arrow_round_up_nofocus.png</textureUp>
+          <textureDown>arrow_round_down_nofocus.png</textureDown>
+          <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+          <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <id>50</id>
+          <posX>60</posX>
+          <posY>697</posY>
+          <onup>2</onup>
+          <width>1050</width>
+          <scrollOffset>3</scrollOffset>
+          <itemWidth>217</itemWidth>
+          <itemHeight>307</itemHeight>
+          <textureWidth>217</textureWidth>
+          <textureHeight>310</textureHeight>
+          <thumbWidth>198</thumbWidth>
+          <thumbHeight>300</thumbHeight>
+          <thumbPosX>3</thumbPosX>
+          <thumbPosY>3</thumbPosY>
+          <thumbs flipY="true" diffuse="diffusemirrorwide.png">
+          </thumbs>
+          <InfoImage flipY="true" diffuse="diffusemirrorwide.png">
+          </InfoImage>
+          <imageFolderFocus>-</imageFolderFocus>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <background>Coverbig.png</background>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <thumbAnimation effect="zoom" start="100,100" end="140,140" time="100">focus</thumbAnimation>
+          <!-- Spin Controls -->
+          <spinWidth>75</spinWidth>
+          <spinHeight>55</spinHeight>
+          <spinPosX>1762</spinPosX>
+          <spinPosY>1021</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <textureUp>arrow_round_up_nofocus.png</textureUp>
+          <textureDown>arrow_round_down_nofocus.png</textureDown>
+          <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+          <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+        </control>
+        <control>
+          <description>List View</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <posX>1140</posX>
+          <posY>630</posY>
+          <onleft>2</onleft>
+          <onright>2</onright>
+          <height>450</height>
+          <textXOff>-113</textXOff>
+          <textYOff>15</textYOff>
+          <textXOff2>570</textXOff2>
+          <textYOff2>15</textYOff2>
+          <textXOff3>622</textXOff3>
+          <textYOff3>18</textYOff3>
+          <font>mediastream11c</font>
+          <font2>mediastream9c</font2>
+          <font3>mediastream9c</font3>
+          <textureFocus>listbg_detail_fo.png</textureFocus>
+          <IconXOff>583</IconXOff>
+          <IconYOff>18</IconYOff>
+          <itemHeight>27</itemHeight>
+          <itemWidth>108</itemWidth>
+          <dimColor>50ffffff</dimColor>
+          <selectedColor>ffff3333</selectedColor>
+          <selectedColor2>ffff3333</selectedColor2>
+          <selectedColor3>ffff3333</selectedColor3>
+          <!-- Spin Controls -->
+          <spinCanFocus>no</spinCanFocus>
+          <spinWidth>75</spinWidth>
+          <spinHeight>55</spinHeight>
+          <spinPosX>1762</spinPosX>
+          <spinPosY>1021</spinPosY>
+          <spinAlign>Right</spinAlign>
+          <spinColor>ff006698</spinColor>
+          <textureUp>arrow_round_up_nofocus.png</textureUp>
+          <textureDown>arrow_round_down_nofocus.png</textureDown>
+          <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+          <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+        </control>
+        <control>
+          <description>Cover Flow view</description>
+          <type>coverflow</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>0</posX>
+          <posY>360</posY>
+          <width>1920</width>
+          <height>1080</height>
+          <onup>2</onup>
+          <onright>50</onright>
+          <selectedCard>0</selectedCard>
+          <cardWidth>382</cardWidth>
+          <cardHeight>562</cardHeight>
+          <angle>45</angle>
+          <sideShift>330</sideShift>
+          <sideGap>150</sideGap>
+          <sideDepth>375</sideDepth>
+          <offsetY>0</offsetY>
+          <selectedOffsetY>0</selectedOffsetY>
+          <speed>4</speed>
+          <backgroundHeight>375</backgroundHeight>
+          <backgroundWidth>1920</backgroundWidth>
+          <backgroundX>0</backgroundX>
+          <backgroundY>705</backgroundY>
+          <backgroundDiffuse>FF000000</backgroundDiffuse>
+          <background>filmstrip_overlay.png</background>
+          <showBackground>yes</showBackground>
+          <foregroundHeight>1086</foregroundHeight>
+          <foregroundWidth>1926</foregroundWidth>
+          <foregroundX>-3</foregroundX>
+          <foregroundY>-3</foregroundY>
+          <foregroundDiffuse>FF000000</foregroundDiffuse>
+          <foreground>-</foreground>
+          <showForeground>no</showForeground>
+          <showFrame>yes</showFrame>
+          <frame>-</frame>
+          <frameFocus>-</frameFocus>
+          <frameWidth>382</frameWidth>
+          <frameHeight>562</frameHeight>
+          <spinSpeed>8</spinSpeed>
+          <unfocusedAlpha>FF</unfocusedAlpha>
+          <folderPrefix>[</folderPrefix>
+          <folderSuffix>]</folderSuffix>
+          <font1>mediastream14tc</font1>
+          <font2>mediastream12tc</font2>
+          <label1>#TVSeries.Title</label1>
+          <label2>#TVSeries.Series.Genre</label2>
+          <textColor>FFFFFFFF</textColor>
+          <remoteColor>FFFFFFFF</remoteColor>
+          <playedColor>FFFFFFFF</playedColor>
+          <downloadColor>FFFFFFFF</downloadColor>
+          <selectedColor>FFFFFFFF</selectedColor>
+          <shadowAngle>45</shadowAngle>
+          <shadowDistance>3</shadowDistance>
+          <shadowColor>FF222222</shadowColor>
+          <label1YOff>592</label1YOff>
+          <label2YOff>630</label2YOff>
+          <pageSize>5</pageSize>
+          <scrollbarBackground>bar_hor.png</scrollbarBackground>
+          <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+          <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+          <scrollbarYOff>693</scrollbarYOff>
+          <showScrollbar>no</showScrollbar>
+          <cards flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_square_mask.png" />
+          <subitems>
+            <subitem><![CDATA[
+              <controls>
+                <control>
+                  <description>background</description>
+                  <type>image</type>
+                  <posX>0</posX>
+                  <posY>0</posY>
+                  <width>375</width>
+                  <height>540</height>
+                  <texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_square_mask.png">black.png</texture>
+                </control>
+                <control>
+                  <description>Movie Details</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>15</posY>
+                  <width>315</width>
+                  <label>Movie Details</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>genre</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>45</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.Genre</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>year</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>75</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.FirstAired</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>runtime</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>105</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.DataPanelLine3Value</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>rating</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>135</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine44Value</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                  <visible>!string.equals(#rating,0)</visible>
+                </control>                 
+                <control>
+                  <description>Series Network Label</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>172</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.DataPanelLine5Key</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>Series Network</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>198</posY>
+                  <width>315</width>
+                  <label>#TVSeries.Series.DataPanelLine5Value</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>Plot Label</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>232</posY>
+                  <width>315</width>
+                  <label>#(string.rtrim(L(203),':'))</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>plot</description>
+                  <type>textboxscrollup</type>
+                  <posX>30</posX>
+                  <posY>259</posY>
+                  <width>330</width>
+                  <height>260</height>
+                  <label>#TVSeries.Series.Summary</label>
+                  <font>mediastream10</font>
+                  <lineSpacing>2.5</lineSpacing>
+                  <textcolor>FFFFFFFF</textcolor>
+                  <scrollStartDelaySec>15</scrollStartDelaySec>
+                </control>
+              </controls>]]></subitem>
+          </subitems>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:7ac962081eb9a033e7ebbaa7dded3338-->

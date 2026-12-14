@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>splashscreen background</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>background.png</texture>
+    </control>
+    <control>
+      <description>splashscreen background</description>
+      <type>image</type>
+      <id>1</id>
+      <height>1080</height>
+      <width>1920</width>
+      <posY>0</posY>
+      <posX>0</posX>
+      <texture>splashscreen.png</texture>
+    </control>
+    <control>
+      <description>splashscreen text</description>
+      <type>label</type>
+      <id>2</id>
+      <textsize>24</textsize>
+      <textcolor>#909090</textcolor>
+    </control>
+  </controls>
+</window>
+<!--Checksum:f856c2eea7af5fdc7f4b0d0e0659cc2a-->

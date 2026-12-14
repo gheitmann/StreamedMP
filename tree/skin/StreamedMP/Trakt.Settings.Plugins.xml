@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>87273</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#Trakt.Translation.Plugins.Label</define>
+  <define>#header.hover:hover_trakt.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9997</define>
+  <controls>
+    <import>Trakt.Common.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>331</posX>
+      <posY>225</posY>
+      <width>892</width>
+      <height>750</height>
+      <layout>StackLayout</layout>
+      <control Style="settingsmaincheckbutton">
+        <description>MP-TVSeries</description>
+        <type>checkbutton</type>
+        <id>2</id>
+        <label>MP-TVSeries</label>
+        <textXOff>37</textXOff>
+        <onleft>2</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>13</onup>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>MovingPictures</description>
+        <type>checkbutton</type>
+        <id>3</id>
+        <label>MovingPictures</label>
+        <textXOff>37</textXOff>
+        <onleft>3</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>My Videos</description>
+        <type>checkbutton</type>
+        <id>4</id>
+        <label>My Videos</label>
+        <textXOff>37</textXOff>
+        <onleft>4</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>My Films</description>
+        <type>checkbutton</type>
+        <id>5</id>
+        <label>My Films</label>
+        <textXOff>37</textXOff>
+        <onleft>5</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Online Videos</description>
+        <type>checkbutton</type>
+        <id>6</id>
+        <label>Online Videos</label>
+        <textXOff>37</textXOff>
+        <onleft>6</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>My TV Recordings</description>
+        <type>checkbutton</type>
+        <id>8</id>
+        <label>My TV Recordings</label>
+        <textXOff>37</textXOff>
+        <onleft>8</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Argus TV Recordings</description>
+        <type>checkbutton</type>
+        <id>12</id>
+        <label>Argus Recordings</label>
+        <textXOff>37</textXOff>
+        <onleft>10</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>My TV Live</description>
+        <type>checkbutton</type>
+        <id>10</id>
+        <label>My TV Live</label>
+        <textXOff>37</textXOff>
+        <onleft>10</onleft>
+        <onright>#defaultcontrol.onright</onright>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Argus TV Live</description>
+        <type>checkbutton</type>
+        <id>13</id>
+        <label>Argus TV Live</label>
+        <textXOff>37</textXOff>
+        <onleft>11</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <ondown>2</ondown>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:14648c2a4ec210032818ed9bfc8e52f6-->

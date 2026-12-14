@@ -1,0 +1,447 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>804</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:14001</define>
+  <define>#header.hover:hover_extensions.png</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <controls>
+    <control>
+      <id>1</id>
+      <description>Background Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>#header.hover</texture>
+      <colordiffuse>#header.BG.colordiffuse</colordiffuse>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Overlay Image</description>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1921</width>
+      <height>1080</height>
+      <texture>#header.BG.overlay</texture>
+    </control>
+    <control>
+      <id>1</id>
+      <description>Top Title Background</description>
+      <type>image</type>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>655</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-771,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+      <animation effect="fade" time="150">WindowClose</animation>
+    </control>
+    <control>
+      <id>1</id>
+      <type>fadelabel</type>
+      <description>Top Title</description>
+      <posX>739</posX>
+      <posY>19</posY>
+      <width>525</width>
+      <font>mediastream12c</font>
+      <align>right</align>
+      <visible>yes</visible>
+      <label>#header.label</label>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+      <animation effect="slide" start="0,0" end="-771,0" tween="quadratic" time="300" delay="0">WindowClose</animation>
+      <animation effect="fade" time="150">WindowClose</animation>
+    </control>
+    <import>common.time.xml</import>
+    <!-- GUI Buttons -->
+    <control>
+      <description>Action Buttons</description>
+      <type>group</type>
+      <posX>45</posX>
+      <posY>375</posY>
+      <layout>StackLayout(0, Vertical, true)</layout>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <control>
+        <description>Install Button</description>
+        <type>button</type>
+        <id>2</id>
+        <label>#MPEI.Translation.Install.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>17</onup>
+        <ondown>3</ondown>
+        <onright>2</onright>
+        <onleft>2</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>!string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>UnInstall Button</description>
+        <type>button</type>
+        <id>3</id>
+        <label>#MPEI.Translation.Uninstall.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <onright>3</onright>
+        <onleft>3</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>Update Button</description>
+        <type>button</type>
+        <id>4</id>
+        <label>#MPEI.Translation.Update.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <onright>4</onright>
+        <onleft>4</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.haveupdate,true)+string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>Disable Button</description>
+        <type>button</type>
+        <id>5</id>
+        <label>#MPEI.Translation.Disable.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>4</onup>
+        <ondown>6</ondown>
+        <onright>5</onright>
+        <onleft>5</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.IsEnabled,true)+string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>Enable Button</description>
+        <type>button</type>
+        <id>6</id>
+        <label>#MPEI.Translation.Enable.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>5</onup>
+        <ondown>7</ondown>
+        <onright>6</onright>
+        <onleft>6</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.IsDisabled,true)+string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>Settings Button</description>
+        <type>button</type>
+        <id>7</id>
+        <label>#MPEI.Translation.Settings.Label</label>
+        <width>360</width>
+        <height>60</height>
+        <onup>6</onup>
+        <ondown>8</ondown>
+        <onright>7</onright>
+        <onleft>7</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.HaveSettings,true)+string.equals(#MPE.Selected.isinstalled,true)</visible>
+      </control>
+      <control>
+        <description>Change Log Button</description>
+        <type>button</type>
+        <id>8</id>
+        <label>#MPEI.Translation.ChangeLog.Label</label>
+        <onup>7</onup>
+        <ondown>9</ondown>
+        <onright>8</onright>
+        <onleft>8</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>360</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>!string.equals(#MPE.View.Name,#MPEI.Translation.MPOnlineExtensions.Label)</visible>
+      </control>
+      <control>
+        <description>Change Log Button</description>
+        <type>button</type>
+        <id>9</id>
+        <label>#MPEI.Translation.Screenshots.Label</label>
+        <onup>8</onup>
+        <ondown>2</ondown>
+        <onright>9</onright>
+        <onleft>9</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>360</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <visible>string.equals(#MPE.Selected.HaveScreenShots,true)</visible>
+      </control>
+    </control>
+    <!-- Details -->
+    <control>
+      <description>Plugin Icon</description>
+      <type>image</type>
+      <posX>1620</posX>
+      <posY>375</posY>
+      <width>225</width>
+      <height>225</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture>#MPE.Selected.Icon</texture>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>375</posY>
+      <width>373</width>
+      <label>#MPEI.Translation.Version.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <type>label</type>
+      <posX>750</posX>
+      <posY>376</posY>
+      <width>639</width>
+      <label>#MPE.Selected.Version</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>414</posY>
+      <width>373</width>
+      <label>#MPEI.Translation.Author.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <type>label</type>
+      <posX>750</posX>
+      <posY>415</posY>
+      <width>642</width>
+      <label>#MPE.Selected.Author</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>453</posY>
+      <width>372</width>
+      <label>#MPEI.Translation.ReleaseDate.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <type>fadelabel</type>
+      <posX>750</posX>
+      <posY>454</posY>
+      <width>642</width>
+      <label>#MPE.Selected.ReleaseDate</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>492</posY>
+      <width>372</width>
+      <label>#MPEI.Translation.Status.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <type>fadelabel</type>
+      <posX>750</posX>
+      <posY>493</posY>
+      <width>642</width>
+      <label>#MPE.Selected.Status</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>534</posY>
+      <width>372</width>
+      <label>#MPEI.Translation.Downloads.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Hits,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <id>101</id>
+      <type>fadelabel</type>
+      <posX>750</posX>
+      <posY>535</posY>
+      <width>642</width>
+      <!-- Show Downloads and Hits -->
+      <label>#(string.format('{0:#,0} ({1:#,0} #MPEI.Translation.Hits.Label)',cint(#MPE.Selected.Downloads),cint(#MPE.Selected.Hits)))</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Hits,)+!string.equals(#MPE.Selected.Downloads,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <type>fadelabel</type>
+      <posX>750</posX>
+      <posY>535</posY>
+      <width>642</width>
+      <!-- Show Hits Only (avoid skin expression error) -->
+      <label>#(string.format('{0:#,0} #MPEI.Translation.Hits.Label',cint(#MPE.Selected.Hits)))</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Hits,)+!control.hastext(101)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>573</posY>
+      <width>372</width>
+      <label>#MPEI.Translation.Compatibility.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.CompatibleVersions,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <type>fadelabel</type>
+      <posX>750</posX>
+      <posY>574</posY>
+      <width>642</width>
+      <label>MediaPortal #(iif(eq(#MPE.Selected.CompatibleVersions,' '),'N/A','#MPE.Selected.CompatibleVersions'))</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.CompatibleVersions,)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <type>label</type>
+      <posX>465</posX>
+      <posY>612</posY>
+      <width>372</width>
+      <label>#MPEI.Translation.Rating.Label</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Votes,)</visible>
+    </control>
+    <control>
+      <type>imagelist</type>
+      <description>-</description>
+      <id>0</id>
+      <posX>750</posX>
+      <posY>607</posY>
+      <width>195</width>
+      <height>36</height>
+      <colordiffuse>ffffffff</colordiffuse>
+      <percentage>#MPE.Selected.Rating</percentage>
+      <textureHeight>33</textureHeight>
+      <orientation>horizontal</orientation>
+      <textureWidth>33</textureWidth>
+      <subitems>
+        <subitem>starwhitehollow.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Votes,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <type>fadelabel</type>
+      <posX>930</posX>
+      <posY>612</posY>
+      <width>642</width>
+      <label>#(div(cint(#MPE.Selected.Rating), cflt(2))) #(string.format('({0:#,0} #MPEI.Translation.Votes.Label)',cint(#MPE.Selected.Votes)))</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+      <visible>!string.equals(#MPE.Selected.Votes,)</visible>
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <posX>465</posX>
+      <posY>690</posY>
+      <width>1366</width>
+      <height>240</height>
+      <font>mediastream11</font>
+      <label>#MPE.Selected.Description</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1800</width>
+      <label>#MPE.Selected.Name</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="100">WindowClose</animation>
+    </control>
+    <import>common.overlays2.xml</import>
+  </controls>
+</window>
+<!--Checksum:bedf19fa66b372091f5d668417cd223e-->

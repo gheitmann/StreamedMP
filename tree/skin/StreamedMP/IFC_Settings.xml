@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>240782</id>
+  <defaultcontrol>18</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:Intelligent Frame Correction</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:18</define>
+  <define>#defaultcontrol.onright:10000</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>225</posY>
+      <visible>control.hasfocus(18)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>225</posY>
+      <visible>!control.hasfocus(18)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>288</posY>
+      <visible>control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>288</posY>
+      <visible>!control.hasfocus(2)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>351</posY>
+      <visible>control.hasfocus(3)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>351</posY>
+      <visible>!control.hasfocus(3)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>414</posY>
+      <visible>control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>414</posY>
+      <visible>!control.hasfocus(4)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>477</posY>
+      <visible>control.hasfocus(5)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>477</posY>
+      <visible>!control.hasfocus(5)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>540</posY>
+      <visible>control.hasfocus(6)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>540</posY>
+      <visible>!control.hasfocus(6)</visible>
+    </control>
+    <control Style="settingsmaintexturefo">
+      <type>image</type>
+      <posY>603</posY>
+      <visible>control.hasfocus(7)</visible>
+    </control>
+    <control Style="settingsmaintexturenf">
+      <type>image</type>
+      <posY>603</posY>
+      <visible>!control.hasfocus(7)</visible>
+    </control>
+    <control>
+      <id>11</id>
+      <description>Scan Interval Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>238</posY>
+      <label>Scan Interval</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>18</id>
+      <description>Scan Interval</description>
+      <type>spincontrol</type>
+      <onleft>18</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <align>right</align>
+      <onup>9</onup>
+      <ondown>2</ondown>
+      <visible />
+      <posX>1131</posX>
+      <posY>246</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>12</id>
+      <description>Detection Counter Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>301</posY>
+      <label>Detection Counter</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>2</id>
+      <description>Detection Counter</description>
+      <type>spincontrol</type>
+      <onleft>2</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>18</onup>
+      <ondown>3</ondown>
+      <posX>1131</posX>
+      <posY>309</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>13</id>
+      <description>Min Brightness Threshold Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>364</posY>
+      <label>Min Brightness Threshold</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>3</id>
+      <description>Min Brightness Treshold</description>
+      <type>spincontrol</type>
+      <onleft>3</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>2</onup>
+      <ondown>4</ondown>
+      <posX>1131</posX>
+      <posY>372</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>14</id>
+      <description>Max Brightness Threshold Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>427</posY>
+      <label>Max Brightness Threshold</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>4</id>
+      <description>Max Brightness Treshold</description>
+      <type>spincontrol</type>
+      <onleft>4</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>3</onup>
+      <ondown>5</ondown>
+      <posX>1131</posX>
+      <posY>435</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>15</id>
+      <description>Stabilizer Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>490</posY>
+      <label>Stabilizer</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>5</id>
+      <description>Stabilizer</description>
+      <type>spincontrol</type>
+      <onleft>5</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>4</onup>
+      <ondown>6</ondown>
+      <posX>1131</posX>
+      <posY>498</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>16</id>
+      <description>Single Black Bar Height Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>553</posY>
+      <label>Single Black Bar Height</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>6</id>
+      <description>Single Black Bar Height</description>
+      <type>spincontrol</type>
+      <onleft>6</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>5</onup>
+      <ondown>7</ondown>
+      <posX>1131</posX>
+      <posY>561</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>17</id>
+      <description>Double Black Bar Height Label</description>
+      <type>label</type>
+      <posX>376</posX>
+      <posY>616</posY>
+      <label>Double Black Bar Height</label>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <id>7</id>
+      <description>Double Black Bar Height</description>
+      <type>spincontrol</type>
+      <onleft>7</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>6</onup>
+      <ondown>8</ondown>
+      <posX>1131</posX>
+      <posY>623</posY>
+      <font>mediastream12c</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <digits>2</digits>
+      <spintype>INT</spintype>
+      <showrange>NO</showrange>
+      <align>RIGHT</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control Style="settingsmaincheckbutton">
+      <id>8</id>
+      <description>Verbose Logging</description>
+      <type>checkbutton</type>
+      <onright>#defaultcontrol.onright</onright>
+      <onleft>8</onleft>
+      <onup>7</onup>
+      <ondown>18</ondown>
+      <posX>376</posX>
+      <posY>666</posY>
+      <width>832</width>
+      <label>Verbose Logging</label>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:697f6fe7f7d86816498e71e4ad23f9f6-->

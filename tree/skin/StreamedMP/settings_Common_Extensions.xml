@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>1001</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#(L(5))-&gt;#(L(300162))</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:3</define>
+  <define>#defaultcontrol.onright:9995</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>352</posX>
+      <posY>142</posY>
+      <height>750</height>
+      <dimColor>ffFFFFFF</dimColor>
+      <layout>StackLayout</layout>
+      <control Style="skinbutton">
+        <description>Add</description>
+        <type>button</type>
+        <id>3</id>
+        <label>300063</label>
+        <width>375</width>
+        <onright>2</onright>
+        <onup>5</onup>
+        <font>mediastream10tc</font>
+      </control>
+      <control Style="skinbutton">
+        <description>Remove</description>
+        <type>button</type>
+        <id>4</id>
+        <label>300064</label>
+        <width>375</width>
+        <onright>2</onright>
+        <font>mediastream10tc</font>
+      </control>
+      <control Style="skinbutton">
+        <description>Default</description>
+        <type>button</type>
+        <id>5</id>
+        <label>886</label>
+        <width>375</width>
+        <onright>2</onright>
+        <ondown>3</ondown>
+        <font>mediastream10tc</font>
+      </control>
+    </control>
+    <control>
+      <description>Share folders list</description>
+      <type>listcontrol</type>
+      <id>2</id>
+      <posX>750</posX>
+      <posY>150</posY>
+      <height>900</height>
+      <width>405</width>
+      <onleft>3</onleft>
+      <font>mediastream12c</font>
+      <textXOff>150</textXOff>
+      <textXOff2>525</textXOff2>
+      <textYOff>0</textYOff>
+      <textYOff2>0</textYOff2>
+      <spinPosX>3750</spinPosX>
+      <textureHeight>45</textureHeight>
+      <onright>#defaultcontrol.onright</onright>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:bffe5f644b0489fb839f0b9275fcbd58-->

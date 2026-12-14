@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Selected Category Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>#selecteditem #TVSeries.Translation.Series_Plural.Label</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>control.isvisible(1240)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Shows in this Group</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>105</posX>
+      <posY>675</posY>
+      <width>810</width>
+      <height>300</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffffffff</textcolor>
+      <font>mediastream11</font>
+      <visible>control.isvisible(1240)</visible>
+      <label>#TVSeries.Description</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:14561130e543b87d8c39e5a68861abdf-->

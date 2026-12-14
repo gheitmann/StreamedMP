@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>TV Show Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>45</posX>
+      <posY>514</posY>
+      <width>1275</width>
+      <font>mediastream16tc</font>
+      <label>#TVSeries.Series.Pretty_Name</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>facadeview.largeicons+control.isvisible(1237)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesTitle">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine2Key</label>
+      <type>label</type>
+      <posX>33</posX>
+      <posY>975</posY>
+      <width>202</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesLabel">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine2Value</label>
+      <type>label</type>
+      <posX>262</posX>
+      <posY>975</posY>
+      <width>367</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesTitle">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine1Key</label>
+      <type>label</type>
+      <posX>660</posX>
+      <posY>975</posY>
+      <width>202</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesLabel">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine1Value</label>
+      <type>label</type>
+      <posX>889</posX>
+      <posY>975</posY>
+      <width>930</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesTitle">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine5Key</label>
+      <type>label</type>
+      <posX>33</posX>
+      <posY>1012</posY>
+      <width>202</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesLabel">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine5Value</label>
+      <type>label</type>
+      <posX>262</posX>
+      <posY>1012</posY>
+      <width>367</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesTitle">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine4Key</label>
+      <description>Rating Label</description>
+      <type>label</type>
+      <posX>660</posX>
+      <posY>1012</posY>
+      <width>202</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>TVDB Series Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>889</posX>
+      <posY>1008</posY>
+      <width>172</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarPath</texture>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine42Value</label>
+      <posX>1077</posX>
+      <posY>1009</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+facadeview.largeicons+control.isvisible(5555)+control.isvisible(5556)+!control.isvisible(5560)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine40Value #TVSeries.Series.DataPanelLine43Value</label>
+      <posX>1077</posX>
+      <posY>1009</posY>
+      <font>mediastream11c</font>
+      <width>435</width>
+      <visible>control.isvisible(1237)+facadeview.largeicons+control.isvisible(5555)+control.isvisible(5556)+control.isvisible(5560)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine41Value #TVSeries.Series.DataPanelLine44Value</label>
+      <posX>1077</posX>
+      <posY>1009</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+facadeview.largeicons+control.isvisible(5555)+!control.isvisible(5556)+control.isvisible(5560)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine41Value</label>
+      <posX>1077</posX>
+      <posY>1009</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+facadeview.largeicons+control.isvisible(5555)+!control.isvisible(5556)+!control.isvisible(5560)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>1077</posX>
+      <posY>1009</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+facadeview.largeicons+!control.isvisible(5555)+!control.isvisible(5556)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:0c3878873bc7e3ca4535db9bef502996-->

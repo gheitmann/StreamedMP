@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>196204</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:StreamedMP - #StreamedMP.SkinUpdate</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:3</define>
+  <define>#defaultcontrol.onright:9999</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>840</posX>
+      <posY>903</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="250" delay="0">windowopen</animation>
+    </control>
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>825</posX>
+      <posY>897</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>330</posX>
+      <posY>90</posY>
+      <width>915</width>
+      <height>885</height>
+      <texture>changelogbg.png</texture>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Changelog Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>790</posX>
+      <posY>129</posY>
+      <textcolor>ff102020</textcolor>
+      <font>mediastream14tc</font>
+      <label>#StreamedMP.UpdateAvailableHeading</label>
+      <align>center</align>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>ChangeLog Header</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>790</posX>
+      <posY>126</posY>
+      <textcolor>ff006699</textcolor>
+      <font>mediastream14tc</font>
+      <label>#StreamedMP.UpdateAvailableHeading</label>
+      <align>center</align>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>List of Revsions/Patches Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>790</posX>
+      <posY>174</posY>
+      <textcolor>ff102020</textcolor>
+      <font>mediastream10tc</font>
+      <label>#StreamedMP.Revisions</label>
+      <align>center</align>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>List of Revsions/Patches</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>787</posX>
+      <posY>171</posY>
+      <textcolor>ff006699</textcolor>
+      <font>mediastream10tc</font>
+      <label>#StreamedMP.Revisions</label>
+      <align>center</align>
+      <visible>control.isvisible(3)</visible>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>textarea</description>
+      <type>textbox</type>
+      <id>2</id>
+      <posY>225</posY>
+      <posX>367</posX>
+      <width>855</width>
+      <height>675</height>
+      <onup>3</onup>
+      <ondown>3</ondown>
+      <onleft>3</onleft>
+      <font>mediastream10</font>
+      <onright>#defaultcontrol.onright</onright>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <spinPosX>1026</spinPosX>
+      <spinPosY>892</spinPosY>
+      <spinAlign>right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Do Update and Install</description>
+      <type>button</type>
+      <id>3</id>
+      <label>-</label>
+      <posX>360</posX>
+      <posY>900</posY>
+      <width>390</width>
+      <onup>2</onup>
+      <onright>2</onright>
+      <ondown>2</ondown>
+      <onleft>3</onleft>
+      <textalign>center</textalign>
+      <textYOff>0</textYOff>
+      <textXOff>0</textXOff>
+      <textcolor>ffffffff</textcolor>
+      <textcolorNoFocus>bfffffff</textcolorNoFocus>
+      <textureFocus>tv_button_focus.png</textureFocus>
+      <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:834290e3488f93e268e88397b6a48dc2-->

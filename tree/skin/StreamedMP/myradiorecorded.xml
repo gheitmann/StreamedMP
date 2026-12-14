@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>763</id>
+  <defaultcontrol>50</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:914</define>
+  <define>#header.hover:hover_my radio.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <controls>
+    <import>common.window.default.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>fadelabel</type>
+      <description>Selected item Label</description>
+      <id>1</id>
+      <posX>42</posX>
+      <posY>757</posY>
+      <width>655</width>
+      <label>#selecteditem</label>
+      <font>mediastream12tc</font>
+      <visible>false</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>1848</buttonX>
+      <buttonY>75</buttonY>
+      <buttonwidth>72</buttonwidth>
+      <buttonheight>216</buttonheight>
+      <textureFocus>#StreamedMP.ActionMenu.Image</textureFocus>
+      <textureNoFocus>#StreamedMP.ActionMenu.Image</textureNoFocus>
+      <dimColor>00ffffff</dimColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <control>
+        <type>image</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <texture>hiddenmenu_right.png</texture>
+        <visible>!control.hasfocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>dummy button</description>
+        <label>-</label>
+        <type>button</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <visible>!control.hasfocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>label Views menu</description>
+        <label>499</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>337</posY>
+        <visible>!control.hasfocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>label OPTIONS</description>
+        <label>496</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>513</posY>
+        <visible>!control.hasfocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!control.hasfocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+        <posX>1560</posX>
+        <posY>375</posY>
+        <width>330</width>
+        <height>1080</height>
+        <layout>StackLayout</layout>
+        <control>
+          <description>View-As</description>
+          <type>menubutton</type>
+          <id>2</id>
+          <label>
+          </label>
+          <onleft>50</onleft>
+          <onup>21</onup>
+          <ondown>0</ondown>
+          <mode>dialoglist</mode>
+          <dialogTitle>792</dialogTitle>
+          <valueTextInButton>yes</valueTextInButton>
+          <valuePrefixText>95</valuePrefixText>
+        </control>
+        <control>
+          <type>sortbutton</type>
+          <id>3</id>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>620</label>
+        </control>
+        <control>
+          <description>View-As</description>
+          <type>menubutton</type>
+          <id>5</id>
+          <label>
+          </label>
+          <onleft>50</onleft>
+          <onup>3</onup>
+          <ondown>6</ondown>
+          <mode>dialoglist</mode>
+          <dialogTitle>499</dialogTitle>
+          <valueTextInButton>yes</valueTextInButton>
+          <valuePrefixText>97</valuePrefixText>
+        </control>
+        <control>
+          <description>Empty button</description>
+          <type>button</type>
+          <id>0</id>
+          <label>-</label>
+          <visible>false</visible>
+        </control>
+        <control>
+          <type>button</type>
+          <description>cleanup button</description>
+          <id>6</id>
+          <onleft>50</onleft>
+          <onright>50</onright>
+          <label>624</label>
+        </control>
+        <control>
+          <description>Empty button</description>
+          <type>button</type>
+          <id>0</id>
+          <label>-</label>
+          <visible>false</visible>
+        </control>
+      </control>
+    </control>
+    <!--
+	:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+	:::::::::::::::::::::::::::::::::: LIST VIEW and ALBUM VIEW::::::::::::::::::
+	:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+	-->
+    <control>
+      <description>Folder Thumb</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>190</posX>
+      <posY>355</posY>
+      <width>384</width>
+      <height>384</height>
+      <texture>DefaultFolderBackBig.png</texture>
+      <visible>control.hasfocus(50)+string.equals(#selectedindex,)+!control.hastext(17)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Default Thumb</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>40</posX>
+      <posY>355</posY>
+      <width>535</width>
+      <height>309</height>
+      <texture>defaultepisodethumb.png</texture>
+      <visible>[facadeview.list|facadeview.album]+!string.equals(#selectedindex,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Recording Thumb</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>42</posX>
+      <posY>360</posY>
+      <height>300</height>
+      <width>531</width>
+      <zoom>no</zoom>
+      <texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>
+      <visible>facadeview.list|facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>34</posX>
+      <posY>348</posY>
+      <height>309</height>
+      <width>540</width>
+      <keepaspectratio>no</keepaspectratio>
+      <zoom>yes</zoom>
+      <texture>glassoverlay.png</texture>
+      <colordiffuse>69ffffff</colordiffuse>
+      <visible>[facadeview.list|facadeview.album]+!string.equals(#selectedindex,)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>fadelabel</type>
+      <description>Current program title</description>
+      <id>13</id>
+      <posX>42</posX>
+      <posY>690</posY>
+      <width>900</width>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <label>#Radio.Recorded.Title</label>
+      <visible>facadeview.list|facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>genre</description>
+      <id>17</id>
+      <posX>42</posX>
+      <posY>727</posY>
+      <width>742</width>
+      <label>#Radio.Recorded.Genre</label>
+      <font>mediastream11tc</font>
+      <textcolor>ff006698</textcolor>
+      <align>left</align>
+      <visible>facadeview.list|facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Current program time</description>
+      <id>14</id>
+      <posX>42</posX>
+      <posY>760</posY>
+      <label>#Radio.Recorded.Time</label>
+      <visible>facadeview.list|facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>Description</description>
+      <id>15</id>
+      <posX>42</posX>
+      <posY>798</posY>
+      <width>900</width>
+      <height>240</height>
+      <font>mediastream11</font>
+      <label>#Radio.Recorded.Description</label>
+      <visible>facadeview.list|facadeview.album</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <!--
+	:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+	::::::::::::::::::::::::::::::::::     THUMBNAIL VIEW      ::::::::::::::::::
+	:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+	-->
+    <control>
+      <type>fadelabel</type>
+      <description>Current program title</description>
+      <id>13</id>
+      <posX>42</posX>
+      <posY>360</posY>
+      <width>712</width>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <label>#Radio.Recorded.Title</label>
+      <visible>facadeview.largeicons|facadeview.smallicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>genre</description>
+      <id>17</id>
+      <posX>42</posX>
+      <posY>397</posY>
+      <width>472</width>
+      <label>#Radio.Recorded.Genre</label>
+      <font>mediastream11tc</font>
+      <textcolor>ff006698</textcolor>
+      <align>left</align>
+      <visible>facadeview.largeicons|facadeview.smallicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <description>Current program time</description>
+      <id>14</id>
+      <posX>42</posX>
+      <posY>430</posY>
+      <font>mediastream11tc</font>
+      <label>#Radio.Recorded.Time</label>
+      <visible>facadeview.largeicons|facadeview.smallicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <type>textboxscrollup</type>
+      <description>Description</description>
+      <id>15</id>
+      <posX>42</posX>
+      <posY>468</posY>
+      <width>712</width>
+      <height>522</height>
+      <font>mediastream12</font>
+      <label>#Radio.Recorded.Description</label>
+      <visible>facadeview.largeicons|facadeview.smallicons</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="-1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="-1200,0">WindowClose</animation>
+    </control>
+    <import>common.facade.recordings.xml</import>
+    <import>common.overlays.xml</import>
+  </controls>
+</window>
+<!--Checksum:c8579d3739461aeba1470b838838ce54-->

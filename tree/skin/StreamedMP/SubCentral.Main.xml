@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the main view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(101)</visible>". 
+		-->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <visible>control.isvisible(101)</visible>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>About Header</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>#SubCentral.Header.Label</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>control.isvisible(101)</visible>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- PAGE COUNTS -->
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>control.isvisible(101)</visible>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(101)</visible>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>textbox</type>
+      <id>912</id>
+      <posX>60</posX>
+      <posY>360</posY>
+      <width>1770</width>
+      <height>660</height>
+      <label>#SubCentral.About</label>
+      <font>mediastream13</font>
+      <textcolor>White</textcolor>
+      <onup>912</onup>
+      <ondown>912</ondown>
+      <onleft>202</onleft>
+      <onright>202</onright>
+      <spinColor>ff006698</spinColor>
+      <spinPosX>1710</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <visible>control.isvisible(101)</visible>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:edb65c8881cd050d3c3d6413c6aec70a-->

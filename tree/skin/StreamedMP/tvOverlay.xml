@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--version="1.0" encoding="utf-8" standalone="yes"-->
+<window>
+  <id>3002</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>rec logo</description>
+      <type>image</type>
+      <id>4</id>
+      <posX>21</posX>
+      <posY>24</posY>
+      <width>27</width>
+      <height>27</height>
+      <texture>tvguide_record_button.png</texture>
+      <animation effect="fade" start="20" time="2000" condition="true" pulse="true">Conditional</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:ac1d471ce6684712265abaa192c7da67-->

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Series Title</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>#TVSeries.Series.Pretty_Name</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>control.isvisible(1237)+facadeview.largeicons</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:bf33953b0bb198a1875f2a8c18dcd8b4-->

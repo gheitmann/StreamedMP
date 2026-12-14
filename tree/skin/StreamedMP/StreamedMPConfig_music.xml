@@ -1,0 +1,215 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>196201</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#StreamedMP.SkinSettings - Music</define>
+  <define>#header.hover:hover_settings.png</define>
+  <define>#defaultcontrol:2</define>
+  <define>#defaultcontrol.onright:9999</define>
+  <controls>
+    <import>common.settings.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+      <posX>360</posX>
+      <posY>135</posY>
+      <height>750</height>
+      <width>900</width>
+      <layout>StackLayout</layout>
+      <control Style="settingsmaincheckbutton">
+        <description>CD Cover Obly in Now Playing</description>
+        <type>checkbutton</type>
+        <id>2</id>
+        <onleft>2</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>4</onup>
+        <ondown>3</ondown>
+        <width>900</width>
+      </control>
+      <control Style="settingsmaincheckbutton">
+        <description>Display default EQ Graphic</description>
+        <type>checkbutton</type>
+        <id>3</id>
+        <onleft>3</onleft>
+        <onright>#defaultcontrol.onright</onright>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <width>900</width>
+      </control>
+    </control>
+    <control>
+      <description>Now Playing Option BG</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>321</posX>
+      <posY>292</posY>
+      <width>925</width>
+      <height>547</height>
+      <texture>subsearchbg.png</texture>
+      <colordiffuse>99ffffff</colordiffuse>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Now Playing Preview Boarder</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>337</posX>
+      <posY>390</posY>
+      <width>616</width>
+      <height>352</height>
+      <texture>previewmask.png</texture>
+      <colordiffuse>99ffffff</colordiffuse>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style0</description>
+      <type>checkmark</type>
+      <id>4</id>
+      <onleft>4</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>3</onup>
+      <ondown>5</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>405</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style1</description>
+      <type>checkmark</type>
+      <id>5</id>
+      <onleft>5</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>4</onup>
+      <ondown>6</ondown>
+      <width>225</width>
+      <posX>975</posX>
+      <posY>442</posY>
+      <font>mediastream10c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style2</description>
+      <type>checkmark</type>
+      <id>6</id>
+      <onleft>6</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>5</onup>
+      <ondown>7</ondown>
+      <width>225</width>
+      <posX>975</posX>
+      <posY>480</posY>
+      <font>mediastream10c</font>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style3</description>
+      <type>checkmark</type>
+      <id>7</id>
+      <onleft>7</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>6</onup>
+      <ondown>8</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>517</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style4</description>
+      <type>checkmark</type>
+      <id>8</id>
+      <onleft>8</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>7</onup>
+      <ondown>9</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>555</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style5</description>
+      <type>checkmark</type>
+      <id>9</id>
+      <onleft>9</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>8</onup>
+      <ondown>10</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>592</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style6</description>
+      <type>checkmark</type>
+      <id>10</id>
+      <onleft>10</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>9</onup>
+      <ondown>11</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>630</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlaying Style7</description>
+      <type>checkmark</type>
+      <id>11</id>
+      <onleft>11</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>10</onup>
+      <ondown>12</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>667</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>NowPlying Style8</description>
+      <type>checkmark</type>
+      <id>12</id>
+      <onleft>12</onleft>
+      <onright>#defaultcontrol.onright</onright>
+      <onup>11</onup>
+      <ondown>4</ondown>
+      <width>225</width>
+      <font>mediastream10c</font>
+      <posX>975</posX>
+      <posY>705</posY>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <posX>780</posX>
+      <posY>345</posY>
+      <label>#StreamedMP.NowPlayingStyles</label>
+      <font>mediastream14c</font>
+      <align>center</align>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+    <control>
+      <description>Now Playing Preview</description>
+      <id>0</id>
+      <type>image</type>
+      <posX>345</posX>
+      <posY>397</posY>
+      <width>600</width>
+      <height>337</height>
+      <texture>#StreamedMP.NowPlayingPreview.jpg</texture>
+      <animation effect="fade" time="200" delay="200">windowopen</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:e24aac7f8f72b13d37e6e90962f0a65c-->

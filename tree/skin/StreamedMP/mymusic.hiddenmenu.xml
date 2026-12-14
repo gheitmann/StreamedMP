@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+This file should contain the details view
+-->
+<window>
+  <controls>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>1848</buttonX>
+      <buttonY>75</buttonY>
+      <buttonwidth>72</buttonwidth>
+      <buttonheight>216</buttonheight>
+      <textureFocus>#StreamedMP.ActionMenu.Image</textureFocus>
+      <textureNoFocus>#StreamedMP.ActionMenu.Image</textureNoFocus>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <texture>hiddenmenu_right.png</texture>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <id>0</id>
+        <description>dummy button</description>
+        <label>-</label>
+        <type>button</type>
+        <posX>1503</posX>
+        <posY>0</posY>
+        <width>417</width>
+        <height>1080</height>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <description>label OPTIONS</description>
+        <id>0</id>
+        <label>496</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>337</posY>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <description>label PLAYLIST</description>
+        <id>0</id>
+        <label>136</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>549</posY>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <description>label JUMP TO</description>
+        <id>0</id>
+        <label>1065</label>
+        <type>label</type>
+        <font>mediastream12tc</font>
+        <posX>1560</posX>
+        <posY>675</posY>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="slide" time="100" start="450,0">visible</animation>
+        <animation effect="slide" time="0" end="450,0">hidden</animation>
+        <posX>1560</posX>
+        <posY>375</posY>
+        <width>330</width>
+        <height>1080</height>
+        <layout>StackLayout(0, Vertical, true)</layout>
+        <control>
+          <description>View-As</description>
+          <type>menubutton</type>
+          <id>2</id>
+          <label>
+          </label>
+          <onleft>50</onleft>
+          <onup>17</onup>
+          <ondown>3</ondown>
+          <mode>dialoglist</mode>
+          <dialogTitle>792</dialogTitle>
+          <valueTextInButton>yes</valueTextInButton>
+          <valuePrefixText>95</valuePrefixText>
+        </control>
+        <control>
+          <description>Sort</description>
+          <type>sortbutton</type>
+          <id>3</id>
+          <label>103</label>
+        </control>
+        <control>
+          <description>Switch View</description>
+          <type>menubutton</type>
+          <id>5</id>
+          <label>
+          </label>
+          <onleft>50</onleft>
+          <onup>3</onup>
+          <ondown>18</ondown>
+          <mode>dialoglist</mode>
+          <dialogTitle>499</dialogTitle>
+          <valueTextInButton>yes</valueTextInButton>
+          <valuePrefixText>97</valuePrefixText>
+        </control>
+        <control>
+          <description>AutoDJ</description>
+          <type>checkbutton</type>
+          <id>18</id>
+          <label>Auto DJ</label>
+          <onleft>50</onleft>
+          <ondown>20</ondown>
+        </control>
+        <control>
+          <description>Empty button</description>
+          <type>button</type>
+          <id>0</id>
+          <label>-</label>
+          <visible>true</visible>
+        </control>
+        <control>
+          <description>Current Playlist</description>
+          <type>button</type>
+          <id>20</id>
+          <label>4555</label>
+          <action>33</action>
+          <onleft>50</onleft>
+          <onup>18</onup>
+        </control>
+        <control>
+          <description>My Playlists</description>
+          <type>button</type>
+          <id>10</id>
+          <label>983</label>
+          <onleft>50</onleft>
+          <ondown>11</ondown>
+        </control>
+        <control>
+          <description>Empty button</description>
+          <type>button</type>
+          <id>0</id>
+          <label>-</label>
+          <visible>true</visible>
+        </control>
+        <control>
+          <description>Now Playing</description>
+          <type>button</type>
+          <id>11</id>
+          <label>4540</label>
+          <onleft>50</onleft>
+          <onup>10</onup>
+          <hyperlink>510</hyperlink>
+        </control>
+        <control>
+          <description>Music Settings</description>
+          <type>button</type>
+          <id>12</id>
+          <label>#StreamedMP.MusicMenu</label>
+          <onleft>50</onleft>
+          <hyperlink>14</hyperlink>
+        </control>
+        <control>
+          <description>Skin Settings</description>
+          <type>button</type>
+          <id>13</id>
+          <label>#StreamedMP.SkinSettings</label>
+          <onleft>50</onleft>
+          <ondown>19</ondown>
+          <hyperlink>196201</hyperlink>
+        </control>
+        <control>
+          <description>Radio</description>
+          <type>button</type>
+          <id>19</id>
+          <label>665</label>
+          <onleft>50</onleft>
+          <ondown>90478</ondown>
+          <hyperlink>30</hyperlink>
+        </control>
+        <control>
+          <description>My Lyrics</description>
+          <type>button</type>
+          <id>90478</id>
+          <label>Lyrics</label>
+          <onleft>50</onleft>
+          <ondown>30885</ondown>
+          <hyperlink>90478</hyperlink>
+          <visible>plugin.isenabled(My Lyrics)</visible>
+        </control>
+        <control>
+          <description>Music Search</description>
+          <type>button</type>
+          <id>30885</id>
+          <onleft>50</onleft>
+          <ondown>112011</ondown>
+          <label>137</label>
+          <hyperlink>30885</hyperlink>
+          <visible>plugin.isenabled(Search music)</visible>
+        </control>
+        <control>
+          <description>Music Videos</description>
+          <type>button</type>
+          <id>112011</id>
+          <label>Videos</label>
+          <onleft>50</onleft>
+          <ondown>6622</ondown>
+          <hyperlink>112011</hyperlink>
+          <hyperlinkParameter>ARTISTVIDEOS:#selecteditem</hyperlinkParameter>
+          <visible>plugin.isenabled(mvCentral)</visible>
+        </control>
+        <control>
+          <description>Music Trivia</description>
+          <type>button</type>
+          <id>6622</id>
+          <label>Music Trivia</label>
+          <onleft>50</onleft>
+          <ondown>2</ondown>
+          <visible>plugin.isenabled(Music Trivia)</visible>
+          <hyperlink>6622</hyperlink>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:1dbfd11397e9d2b56859ed7cbbf67394-->

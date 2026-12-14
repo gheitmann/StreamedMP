@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Menu Title</description>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>360</posY>
+      <label>924</label>
+      <type>label</type>
+      <font>mediastream12tc</font>
+      <height>37</height>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>324</posY>
+      <width>417</width>
+      <height>1080</height>
+      <texture>hiddenmenu_left.png</texture>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <layout>StackLayout</layout>
+      <posX>30</posX>
+      <posY>405</posY>
+      <animation effect="fade" time="300">WindowOpen</animation>
+      <animation effect="fade" time="300">WindowClose</animation>
+      <control>
+        <description>Switch</description>
+        <type>button</type>
+        <id>2</id>
+        <label>Switch</label>
+        <onleft>2</onleft>
+        <onright>100</onright>
+        <onup>4</onup>
+        <ondown>3</ondown>
+        <width>375</width>
+      </control>
+      <control>
+        <description>Switch View</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Switch View</label>
+        <onleft>3</onleft>
+        <onright>3</onright>
+        <onup>2</onup>
+        <ondown>4</ondown>
+        <width>375</width>
+      </control>
+      <control>
+        <description>Portfolio Password</description>
+        <type>button</type>
+        <id>4</id>
+        <label>Portfolio Password</label>
+        <onleft>4</onleft>
+        <onright>4</onright>
+        <onup>3</onup>
+        <ondown>5</ondown>
+        <width>375</width>
+      </control>
+      <control>
+        <description>Refresh</description>
+        <type>button</type>
+        <id>5</id>
+        <label>Refresh</label>
+        <onleft>5</onleft>
+        <onright>5</onright>
+        <onup>4</onup>
+        <ondown>2</ondown>
+        <width>375</width>
+      </control>
+    </control>
+  </controls>
+</window>
+<!--Checksum:16fc66517c27232408af0a5731620270-->

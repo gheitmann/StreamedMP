@@ -1,0 +1,430 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- Selected Item -->
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <visible>!control.isvisible(24)+!facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected Item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>#selecteditem</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>!control.isvisible(24)+!facadeview.coverflow</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Facade Spin Background -->
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>!control.isvisible(24)+!facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>!control.isvisible(24)+!facadeview.coverflow</visible>
+      <animation effect="fade" time="150">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+    </control>
+    <!-- Facade Item Counts -->
+    <control>
+      <description>Item Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1597</posX>
+      <posY>19</posY>
+      <width>303</width>
+      <height>42</height>
+      <texture>mediacountbg.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!control.isvisible(24)</visible>
+    </control>
+    <control>
+      <description>Item Count Label</description>
+      <type>label</type>
+      <label>507</label>
+      <id>0</id>
+      <width>202</width>
+      <posX>1617</posX>
+      <posY>24</posY>
+      <align>left</align>
+      <font>mediastream10tc</font>
+      <textcolor>ff909090</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!control.isvisible(24)</visible>
+    </control>
+    <control>
+      <description>Item Count</description>
+      <type>label</type>
+      <label>#itemcount</label>
+      <id>0</id>
+      <posX>1855</posX>
+      <posY>21</posY>
+      <font>mediastream11c</font>
+      <textcolor>ff006698</textcolor>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="1200,0">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <visible>!control.isvisible(24)</visible>
+    </control>
+    <!-- Facade Views -->
+    <control>
+      <type>facadeview</type>
+      <id>50</id>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="0,-450">WindowOpen</animation>
+      <animation effect="slide" time="250" end="1200,0">WindowClose</animation>
+      <control>
+        <visible>control.isvisible(50)</visible>
+        <description>Movie List</description>
+        <type>listcontrol</type>
+        <id>50</id>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <width>885</width>
+        <posX>1029</posX>
+        <posY>360</posY>
+        <height>712</height>
+        <textXOff>0</textXOff>
+        <!-- Spin Controls -->
+        <spinWidth>75</spinWidth>
+        <spinHeight>55</spinHeight>
+        <spinPosX>1762</spinPosX>
+        <spinPosY>1021</spinPosY>
+        <spinAlign>Right</spinAlign>
+        <spinColor>ff006698</spinColor>
+        <textureUp>arrow_round_up_nofocus.png</textureUp>
+        <textureDown>arrow_round_down_nofocus.png</textureDown>
+        <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+        <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      </control>
+      <control>
+        <visible>control.isvisible(50)</visible>
+        <description>Filmstrip view</description>
+        <type>filmstrip</type>
+        <id>50</id>
+        <onup>2</onup>
+        <posX>18</posX>
+        <posY>720</posY>
+        <width>1920</width>
+        <height>330</height>
+        <scrollOffset>4</scrollOffset>
+        <itemWidth>213</itemWidth>
+        <itemHeight>234</itemHeight>
+        <textureWidth>180</textureWidth>
+        <textureHeight>255</textureHeight>
+        <thumbWidth>159</thumbWidth>
+        <thumbHeight>234</thumbHeight>
+        <thumbPosX>10</thumbPosX>
+        <thumbPosY>10</thumbPosY>
+        <thumbs flipY="true" diffuse="diffusemirrorwide.png" />
+        <InfoImage>
+        </InfoImage>
+        <imageFolder>-</imageFolder>
+        <imageFolderFocus>thumbborder.png</imageFolderFocus>
+        <frame>-</frame>
+        <frameFocus>-</frameFocus>
+        <showFrame>no</showFrame>
+        <showFolder>yes</showFolder>
+        <showBackGround>no</showBackGround>
+        <showInfoImage>no</showInfoImage>
+        <thumbAnimation effect="zoom" start="100,100" end="120,120" tween="quadratic" time="0">focus</thumbAnimation>
+        <!-- Spin Controls -->
+        <spinWidth>75</spinWidth>
+        <spinHeight>55</spinHeight>
+        <spinPosX>1762</spinPosX>
+        <spinPosY>1021</spinPosY>
+        <spinAlign>Right</spinAlign>
+        <spinColor>ff006698</spinColor>
+        <textureUp>arrow_round_up_nofocus.png</textureUp>
+        <textureDown>arrow_round_down_nofocus.png</textureDown>
+        <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+        <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      </control>
+      <control>
+        <description>Thumbnail Panel</description>
+        <type>thumbnailpanel</type>
+        <id>50</id>
+        <onleft>2</onleft>
+        <onright>2</onright>
+        <posX>75</posX>
+        <posY>345</posY>
+        <width>1800</width>
+        <height>720</height>
+        <!-- Small Icons 0.66 aspect ratio -->
+        <itemWidth>150</itemWidth>
+        <itemHeight>217</itemHeight>
+        <textureWidth>150</textureWidth>
+        <textureHeight>216</textureHeight>
+        <thumbWidth>135</thumbWidth>
+        <thumbHeight>202</thumbHeight>
+        <thumbPosX>7</thumbPosX>
+        <thumbPosY>7</thumbPosY>
+        <!-- Large Icons 0.66 aspect ratio -->
+        <textureWidthBig>222</textureWidthBig>
+        <textureHeightBig>325</textureHeightBig>
+        <itemWidthBig>220</itemWidthBig>
+        <itemHeightBig>322</itemHeightBig>
+        <thumbWidthBig>198</thumbWidthBig>
+        <thumbHeightBig>300</thumbHeightBig>
+        <thumbPosXBig>12</thumbPosXBig>
+        <thumbPosYBig>12</thumbPosYBig>
+        <imageFolderFocus>thumbborder3.png</imageFolderFocus>
+        <font>font12</font>
+        <suffix>|</suffix>
+        <thumbZoom>yes</thumbZoom>
+        <enableFocusZoom>no</enableFocusZoom>
+        <!-- Spin Controls -->
+        <spinWidth>75</spinWidth>
+        <spinHeight>55</spinHeight>
+        <spinPosX>1762</spinPosX>
+        <spinPosY>1021</spinPosY>
+        <spinAlign>Right</spinAlign>
+        <spinColor>ff006698</spinColor>
+        <textureUp>arrow_round_up_nofocus.png</textureUp>
+        <textureDown>arrow_round_down_nofocus.png</textureDown>
+        <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+        <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      </control>
+      <control>
+        <description>Cover Flow</description>
+        <type>coverflow</type>
+        <colordiffuse>90ffffff</colordiffuse>
+        <dimColor>90ffffff</dimColor>
+        <id>50</id>
+        <posX>0</posX>
+        <posY>360</posY>
+        <width>1920</width>
+        <height>1080</height>
+        <onup>2</onup>
+        <onright>50</onright>
+        <selectedCard>0</selectedCard>
+        <cardWidth>375</cardWidth>
+        <cardHeight>562</cardHeight>
+        <angle>45</angle>
+        <sideShift>330</sideShift>
+        <sideGap>150</sideGap>
+        <sideDepth>375</sideDepth>
+        <offsetY>0</offsetY>
+        <selectedOffsetY>0</selectedOffsetY>
+        <thumbZoom>yes</thumbZoom>
+        <speed>4</speed>
+        <backgroundHeight>375</backgroundHeight>
+        <backgroundWidth>1920</backgroundWidth>
+        <backgroundX>0</backgroundX>
+        <backgroundY>705</backgroundY>
+        <backgroundDiffuse>FF000000</backgroundDiffuse>
+        <background>filmstrip_overlay.png</background>
+        <showBackground>no</showBackground>
+        <foregroundHeight>1086</foregroundHeight>
+        <foregroundWidth>1926</foregroundWidth>
+        <foregroundX>-3</foregroundX>
+        <foregroundY>-3</foregroundY>
+        <foregroundDiffuse>FF000000</foregroundDiffuse>
+        <foreground>-</foreground>
+        <showForeground>no</showForeground>
+        <showFrame>yes</showFrame>
+        <frame>coverflow.poster.square.glass.png</frame>
+        <frameFocus>coverflow.poster.square.glass.png</frameFocus>
+        <frameWidth>375</frameWidth>
+        <frameHeight>562</frameHeight>
+        <spinSpeed>8</spinSpeed>
+        <unfocusedAlpha>FF</unfocusedAlpha>
+        <folderPrefix>[</folderPrefix>
+        <folderSuffix>]</folderSuffix>
+        <font1>mediastream14tc</font1>
+        <font2>mediastream12tc</font2>
+        <label1>#selecteditem</label1>
+        <label2>#st_genre</label2>
+        <textColor>FFFFFFFF</textColor>
+        <remoteColor>FFFF0000</remoteColor>
+        <playedColor>FFFFFFFF</playedColor>
+        <downloadColor>FF00FF00</downloadColor>
+        <selectedColor>FFFFFFFF</selectedColor>
+        <shadowAngle>45</shadowAngle>
+        <shadowDistance>3</shadowDistance>
+        <shadowColor>FF222222</shadowColor>
+        <label1YOff>592</label1YOff>
+        <label2YOff>630</label2YOff>
+        <pageSize>5</pageSize>
+        <scrollbarBackground>bar_hor.png</scrollbarBackground>
+        <scrollbarLeft>mouse_left_horizontal.png</scrollbarLeft>
+        <scrollbarRight>mouse_right_horizontal.png</scrollbarRight>
+        <scrollbarYOff>693</scrollbarYOff>
+        <showScrollbar>no</showScrollbar>
+        <cards flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_square_mask.png" />
+        <subitems>
+          <subitem><![CDATA[
+              <controls>
+                <control>
+                  <description>background</description>
+                  <type>image</type>
+                  <posX>0</posX>
+                  <posY>0</posY>
+                  <width>375</width>
+                  <height>540</height>
+                  <texture flipY="yes" diffuse="Thumb_Mask.png" mask="video_poster_square_mask.png">black.png</texture>
+                </control>
+                <control>
+                  <description>Movie Details</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>15</posY>
+                  <width>315</width>
+                  <label>1020</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>genre</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>45</posY>
+                  <width>315</width>
+                  <label>#st_genre</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>year</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>75</posY>
+                  <width>315</width>
+                  <label>#(iif(neq(#st_releasedate,''),#st_releasedate,'N/A'))</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>runtime</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>105</posY>
+                  <width>315</width>
+                  <label>#st_runtime</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>rating</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>135</posY>
+                  <width>315</width>
+                  <label>#st_rating</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>                 
+                <control>
+                  <description>Director Label</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>172</posY>
+                  <width>315</width>
+                  <label>#StreamedMP.Director</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>director</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>198</posY>
+                  <width>315</width>
+                  <label>#st_director</label>
+                  <font>mediastream10</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>Plot Label</description>
+                  <type>label</type>
+                  <posX>30</posX>
+                  <posY>232</posY>
+                  <width>315</width>
+                  <label>#(string.rtrim(L(203),':'))</label>
+                  <font>mediastream10tc</font>
+                  <textcolor>FFFFFFFF</textcolor>
+                </control>
+                <control>
+                  <description>plot</description>
+                  <type>textboxscrollup</type>
+                  <posX>30</posX>
+                  <posY>259</posY>
+                  <width>330</width>
+                  <height>120</height>
+                  <label>#st_plot</label>
+                  <font>mediastream10</font>
+                  <lineSpacing>2</lineSpacing>
+                  <textcolor>FFFFFFFF</textcolor>
+                  <scrollStartDelaySec>10</scrollStartDelaySec>
+                </control>
+              </controls>
+            ]]></subitem>
+        </subitems>
+      </control>
+    </control>
+    <control>
+      <description>Rating Stars - Coverflow</description>
+      <type>imagelist</type>
+      <id>1</id>
+      <posX>874</posX>
+      <posY>1012</posY>
+      <width>172</width>
+      <height>33</height>
+      <textureWidth>33</textureWidth>
+      <textureHeight>33</textureHeight>
+      <subitems>
+        <subitem>starwhitehollow.png</subitem>
+        <subitem>starwhite.png</subitem>
+      </subitems>
+      <orientation>horizontal</orientation>
+      <align>left</align>
+      <imagesToDraw>5</imagesToDraw>
+      <percentage>#st_userrating</percentage>
+      <visible>!control.isvisible(24)+facadeview.coverflow</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:933e2a4f3d289d1722ba4249480bd3e3-->

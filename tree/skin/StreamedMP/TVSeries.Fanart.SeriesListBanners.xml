@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Default Series Banner</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>99</posX>
+      <posY>540</posY>
+      <width>814</width>
+      <height>165</height>
+      <texture>defaultwideicon.png</texture>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Banner</description>
+      <type>image</type>
+      <id>47</id>
+      <posX>108</posX>
+      <posY>549</posY>
+      <width>796</width>
+      <height>147</height>
+      <texture>#TVSeries.SeriesBanner</texture>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Banner Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>105</posX>
+      <posY>544</posY>
+      <width>192</width>
+      <height>102</height>
+      <texture>glassoverlay.png</texture>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="TVSeriesTitle">
+      <id>0</id>
+      <label>#TVSeries.Series.DataPanelLine1Value</label>
+      <type>fadelabel</type>
+      <posX>111</posX>
+      <posY>702</posY>
+      <width>750</width>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>TVDB Series Rating Stars</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>111</posX>
+      <posY>735</posY>
+      <width>172</width>
+      <height>33</height>
+      <texture>#TVSeries.Series.FiveStarPath</texture>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>#TVSeries.Series.DataPanelLine40Value #TVSeries.Series.DataPanelLine44Value</label>
+      <posX>300</posX>
+      <posY>736</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <type>label</type>
+      <label>N/A</label>
+      <posX>300</posX>
+      <posY>736</posY>
+      <font>mediastream11c</font>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list+!control.isvisible(5555)+!control.isvisible(5556)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Description</description>
+      <type>textboxscrollup</type>
+      <id>631</id>
+      <posX>105</posX>
+      <posY>780</posY>
+      <width>870</width>
+      <height>255</height>
+      <seperator>----------------------------------------------------------------------------------------------------</seperator>
+      <textcolor>ffffffff</textcolor>
+      <font>mediastream11</font>
+      <scrollStartDelaySec>15</scrollStartDelaySec>
+      <visible>control.isvisible(1237)+!control.isvisible(1242)+facadeview.list</visible>
+      <label>#TVSeries.Series.Summary</label>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!--**********Watched/Unwatched Icons SeriesBanner List Layout*************-->
+    <control>
+      <description>Series/Season Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>782</posX>
+      <posY>549</posY>
+      <width>122</width>
+      <height>122</height>
+      <texture>traktSeenIt.png</texture>
+      <visible>facadeview.list+control.isvisible(1237)+!control.isvisible(1242)+Control.HasThumb(47)+control.isvisible(1243)+string.equals(#StreamedMP.Icons.Trakt,true)+!string.equals(#StreamedMP.Icons.Hide,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Rated Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>782</posX>
+      <posY>549</posY>
+      <width>122</width>
+      <height>122</height>
+      <texture>#TVSeries.Series.HeartPath</texture>
+      <visible>facadeview.list+control.isvisible(1237)+!control.isvisible(1242)+Control.HasThumb(47)+control.isvisible(1243)+string.equals(#StreamedMP.Icons.Trakt,true)+!string.equals(#StreamedMP.Icons.Hide,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>858</posX>
+      <posY>562</posY>
+      <width>48</width>
+      <height>58</height>
+      <texture>#StreamedMP.Icons.Background</texture>
+      <visible>facadeview.list+control.isvisible(1237)+!control.isvisible(1242)+Control.HasThumb(47)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>865</posX>
+      <posY>567</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.Watched</texture>
+      <visible>facadeview.list+control.isvisible(1237)+control.isvisible(1243)+control.isvisible(1244)+!control.isvisible(1242)+Control.HasThumb(47)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>865</posX>
+      <posY>567</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.UnWatched</texture>
+      <visible>facadeview.list+control.isvisible(1237)+!control.isvisible(1243)+control.isvisible(1244)+!control.isvisible(1242)+Control.HasThumb(47)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Not Available and Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>865</posX>
+      <posY>567</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.NAWatched</texture>
+      <visible>facadeview.list+control.isvisible(1237)+control.isvisible(1243)+!control.isvisible(1244)+!control.isvisible(1242)+Control.HasThumb(47)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Not Available and Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>865</posX>
+      <posY>567</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.NAUnWatched</texture>
+      <visible>facadeview.list+control.isvisible(1237)+!control.isvisible(1243)+!control.isvisible(1244)+!control.isvisible(1242)+Control.HasThumb(47)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:de1240a3e9f530dcc1a5c180ce2f437d-->

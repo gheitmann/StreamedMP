@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Movie  Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <font>mediastream16tc</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <visible>[facadeview.smallicons|facadeview.largeicons]+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:29a0e589811e370b46100d9aae439c36-->

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>10234</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <disabletopbar>no</disabletopbar>
+  <controls>
+    <control>
+      <description>Menu</description>
+      <type>button</type>
+      <id>1</id>
+      <posX>1848</posX>
+      <posY>75</posY>
+      <width>72</width>
+      <height>216</height>
+      <textureFocus>#StreamedMP.ActionMenu.Image</textureFocus>
+      <textureNoFocus>#StreamedMP.ActionMenu.Image</textureNoFocus>
+      <label>-</label>
+      <hyperlink>10235</hyperlink>
+    </control>
+    <control>
+      <type>image</type>
+      <id>25</id>
+      <posX>195</posX>
+      <posY>18</posY>
+      <width>1530</width>
+      <height>120</height>
+      <texture>WMOSD.png</texture>
+    </control>
+    <control>
+      <description>Longitude</description>
+      <type>label</type>
+      <id>3</id>
+      <posX>255</posX>
+      <posY>46</posY>
+      <label>Longitude</label>
+      <align>left</align>
+    </control>
+    <control>
+      <description>Latitude</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>255</posX>
+      <posY>82</posY>
+      <label>Latitude</label>
+      <align>left</align>
+    </control>
+    <control>
+      <description>MapType</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>1665</posX>
+      <posY>46</posY>
+      <width>300</width>
+      <label>Map type</label>
+      <align>right</align>
+    </control>
+    <control>
+      <description>Zoom Mode</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>1665</posX>
+      <posY>82</posY>
+      <label>Zoom Mode</label>
+      <align>right</align>
+    </control>
+    <control>
+      <description>Progressbar Placeholder (gives skinners the chance to define the position of the progressbar)</description>
+      <type>image</type>
+      <id>99</id>
+      <posX>825</posX>
+      <posY>60</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>WMprogressDummy.png</texture>
+    </control>
+  </controls>
+</window>
+<!--Checksum:12b7de805e99871e82e19ae46c3edf06-->

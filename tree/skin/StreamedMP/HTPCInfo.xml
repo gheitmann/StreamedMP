@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>7972</id>
+  <defaultcontrol>1223</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:HTPCInfo | #HTPCInfo.SectionName</define>
+  <rememberLastFocusedControl>yes</rememberLastFocusedControl>
+  <controls>
+    <control>
+      <description>programs background image</description>
+      <animation effect="fade" start="100" end="0" time="250">WindowClose</animation>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>HTPCInfo\htpcinfo_overview_bg.jpg</texture>
+      <animation effect="fade" start="0" end="100" time="350">VisibleChange</animation>
+      <visible>string.equals(#HTPCInfo.SectionView, Overview)</visible>
+    </control>
+    <control>
+      <description>programs background image</description>
+      <animation effect="fade" start="100" end="0" time="250">WindowClose</animation>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>HTPCInfo\htpcinfo_details_bg.jpg</texture>
+      <animation effect="fade" start="0" end="100" time="350">VisibleChange</animation>
+      <visible>string.equals(#HTPCInfo.SectionView, Details)</visible>
+    </control>
+    <control>
+      <description>programs background image</description>
+      <animation effect="fade" start="100" end="0" time="250">WindowClose</animation>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>HTPCInfo\htpcinfo_gauges_bg.jpg</texture>
+      <animation effect="fade" start="0" end="100" time="350">VisibleChange</animation>
+      <visible>string.equals(#HTPCInfo.SectionView, Gauges)|string.equals(#HTPCInfo.SectionView, Summary)</visible>
+    </control>
+    <control>
+      <description>programs overlay image</description>
+      <animation effect="fade" start="100" end="0" time="250">WindowClose</animation>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>streamed_overlay.png</texture>
+    </control>
+    <!-- *** Menu *** -->
+    <control>
+      <description>Hidden Menu Indicator</description>
+      <type>image</type>
+      <posX>1848</posX>
+      <posY>75</posY>
+      <width>72</width>
+      <height>216</height>
+      <texture>#StreamedMP.ActionMenu.Image</texture>
+      <visible>control.isvisible(1223)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>6</defaultcontrol>
+      <onexit>1223</onexit>
+      <buttonX>1846</buttonX>
+      <buttonY>82</buttonY>
+      <buttonwidth>73</buttonwidth>
+      <buttonheight>229</buttonheight>
+      <dimColor>00ffffff</dimColor>
+      <animation effect="slide" time="100" start="450,0">visible</animation>
+      <animation effect="slide" time="0" end="450,0">hidden</animation>
+      <visible>!Control.HasFocus(1223)</visible>
+      <control>
+        <id>1</id>
+        <type>image</type>
+        <posX>1518</posX>
+        <posY>0</posY>
+        <width>402</width>
+        <height>1080</height>
+        <texture>hiddenmenu_right.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+      </control>
+      <control>
+        <type>group</type>
+        <description>group element</description>
+        <posX>1560</posX>
+        <posY>375</posY>
+        <width>330</width>
+        <height>1080</height>
+        <layout>StackLayout</layout>
+        <control>
+          <id>0</id>
+          <label>Menu</label>
+          <type>label</type>
+          <font>mediastream12tc</font>
+          <height>30</height>
+        </control>
+        <control>
+          <description>View Section</description>
+          <type>button</type>
+          <id>6</id>
+          <label>View</label>
+          <onup>17</onup>
+          <ondown>2</ondown>
+          <onright>2</onright>
+        </control>
+        <control>
+          <description>Flush Memory</description>
+          <type>button</type>
+          <id>2</id>
+          <label>Flush Memory</label>
+          <onup>6</onup>
+          <ondown>8</ondown>
+          <onright>2</onright>
+        </control>
+        <control>
+          <description>Flush Caches</description>
+          <type>button</type>
+          <id>8</id>
+          <label>Flush Caches</label>
+          <onup>2</onup>
+          <ondown>3</ondown>
+          <width>240</width>
+        </control>
+        <control>
+          <description>Empty Recycle Bin</description>
+          <type>button</type>
+          <id>3</id>
+          <label>Empty Recycle Bin</label>
+          <onup>8</onup>
+          <ondown>4</ondown>
+          <onright>3</onright>
+        </control>
+        <control>
+          <description>Kill Not Responding Processes</description>
+          <type>button</type>
+          <id>4</id>
+          <label>Kill Not Responding Processes</label>
+          <onup>3</onup>
+          <ondown>5</ondown>
+          <onright>4</onright>
+        </control>
+        <control>
+          <description>Synchronize Time</description>
+          <type>button</type>
+          <id>5</id>
+          <label>Synchronize Time</label>
+          <onup>4</onup>
+          <ondown>7</ondown>
+          <onright>5</onright>
+        </control>
+        <control>
+          <description>Wake On LAN</description>
+          <type>button</type>
+          <id>7</id>
+          <label>Wake On LAN</label>
+          <onup>5</onup>
+          <ondown>9</ondown>
+        </control>
+        <control>
+          <description>Safely Remove USB</description>
+          <type>button</type>
+          <id>9</id>
+          <label>Safely Remove</label>
+          <onup>7</onup>
+          <ondown>10</ondown>
+        </control>
+        <control>
+          <description>Create Restore Point</description>
+          <type>button</type>
+          <id>10</id>
+          <label>Create Restore Point</label>
+          <onup>9</onup>
+          <ondown>6</ondown>
+        </control>
+      </control>
+    </control>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <import>HTPCInfo_details.xml</import>
+    <import>HTPCInfo_gauges.xml</import>
+    <import>HTPCInfo_overview.xml</import>
+    <import>HTPCInfo_summary.xml</import>
+    <control>
+      <description>Dummy</description>
+      <type>button</type>
+      <id>1223</id>
+      <posY>-150</posY>
+      <onup>6</onup>
+      <ondown>6</ondown>
+      <onleft>6</onleft>
+      <onright>6</onright>
+    </control>
+  </controls>
+</window>
+<!--Checksum:8d720e89a0d7fd9c44434ce26b7febac-->

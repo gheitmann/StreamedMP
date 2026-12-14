@@ -1,0 +1,218 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>CoverArt</description>
+      <id>90</id>
+      <type>image</type>
+      <posX>22</posX>
+      <posY>450</posY>
+      <width>357</width>
+      <height>534</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#MovingPictures.Coverart</texture>
+      <visible>facadeview.list+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cover Art Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>22</posX>
+      <posY>450</posY>
+      <width>342</width>
+      <height>265</height>
+      <texture>glassoverlay2.png</texture>
+      <visible>facadeview.list+control.isvisible(50)+!Control.HasThumb(91)+Control.HasThumb(90)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Watched Icons -->
+    <control>
+      <description>Trakt Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>257</posX>
+      <posY>450</posY>
+      <width>122</width>
+      <height>122</height>
+      <texture>traktSeenIt.png</texture>
+      <visible>facadeview.list+control.isvisible(50)+control.isvisible(9)+Control.HasThumb(90)+string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Trakt Rating Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>257</posX>
+      <posY>450</posY>
+      <width>122</width>
+      <height>122</height>
+      <texture>traktHeart#MovingPictures.UserMovieSettings.10point_user_rating.png</texture>
+      <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)+string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Movie Watched Icon Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>331</posX>
+      <posY>525</posY>
+      <width>48</width>
+      <height>58</height>
+      <texture>#StreamedMP.Icons.Background</texture>
+      <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Movie Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>340</posX>
+      <posY>529</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.Watched</texture>
+      <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)+control.isvisible(9)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Series Un-Watched Icon</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>340</posX>
+      <posY>529</posY>
+      <width>36</width>
+      <height>36</height>
+      <texture>#StreamedMP.Icons.UnWatched</texture>
+      <visible>facadeview.list+control.isvisible(50)+Control.HasThumb(90)+!control.isvisible(9)+!string.equals(#StreamedMP.Icons.Trakt,true)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <!-- Movie Details -->
+    <control>
+      <description>Movie Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>630</posY>
+      <width>750</width>
+      <font>mediastream16tc</font>
+      <label>#MovingPictures.SelectedMovie.title</label>
+      <align>left</align>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>6</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.list+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>670</posY>
+      <width>750</width>
+      <font>mediastream12tc</font>
+      <textcolor>ff989898</textcolor>
+      <label>#MovingPictures.SelectedMovie.genres</label>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>4</shadowDistance>
+      <shadowColor>#shadow.dark</shadowColor>
+      <visible>facadeview.list+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Star Rating Image</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>705</posY>
+      <width>172</width>
+      <height>33</height>
+      <align>left</align>
+      <texture>star#MovingPictures.SelectedMovie.score.rounded.png</texture>
+      <visible>facadeview.list+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.score.rounded,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Rating</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>592</posX>
+      <posY>706</posY>
+      <width>540</width>
+      <textcolor>ffFFFFFF</textcolor>
+      <font>mediastream11c</font>
+      <label>#MovingPictures.SelectedMovie.score.localized (#MovingPictures.SelectedMovie.popularity.localized #StreamedMP.Votes)</label>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>#shadow.light</shadowColor>
+      <visible>facadeview.list+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.score.rounded,)+!string.equals(#MovingPictures.SelectedMovie.score.rounded,0)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Summary</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>750</posY>
+      <width>780</width>
+      <height>183</height>
+      <textcolor>ffffff</textcolor>
+      <seperator>-------------------------------</seperator>
+      <font>mediastream11</font>
+      <textalign>left</textalign>
+      <label>#MovingPictures.SelectedMovie.summary</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <visible>facadeview.list+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>975</posY>
+      <textcolor>ff989898</textcolor>
+      <font>mediastream12tc</font>
+      <label>#MovingPictures.Translation.Runtime.Label</label>
+      <visible>facadeview.list+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.runtime.localized.long,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Runtime</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>405</posX>
+      <posY>1008</posY>
+      <width>450</width>
+      <font>mediastream11tc</font>
+      <label>#MovingPictures.SelectedMovie.runtime.localized.long</label>
+      <visible>facadeview.list+control.isvisible(50)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Certification Label</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>825</posX>
+      <posY>975</posY>
+      <textcolor>ff989898</textcolor>
+      <font>mediastream12tc</font>
+      <label>#MovingPictures.Translation.Certification.Label</label>
+      <visible>facadeview.list+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.certification,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+    <control>
+      <description>Certification</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>825</posX>
+      <posY>1008</posY>
+      <width>450</width>
+      <font>mediastream11tc</font>
+      <label>#MovingPictures.Translation.Rated.Label #MovingPictures.SelectedMovie.certification</label>
+      <visible>facadeview.list+control.isvisible(50)+!string.equals(#MovingPictures.SelectedMovie.certification,)</visible>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:3402e2f82540f5dcc70004e19da0f503-->

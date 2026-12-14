@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <control>
+      <description>Game Trailer Thumb</description>
+      <type>image</type>
+      <id>60</id>
+      <posX>46</posX>
+      <posY>381</posY>
+      <width>385</width>
+      <height>570</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#MyTrailers.Video.Image</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Movie Trailer Poster</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>46</posX>
+      <posY>381</posY>
+      <width>385</width>
+      <height>570</height>
+      <keepaspectratio>yes</keepaspectratio>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#MyTrailers.Details.Poster</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Movie Trailer Glass Overlay</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>46</posX>
+      <posY>381</posY>
+      <width>342</width>
+      <height>265</height>
+      <texture>glassoverlay2.png</texture>
+      <visible>!control.isvisible(50)+Control.HasThumb(21)</visible>
+    </control>
+    <control>
+      <description>Trailer Title Shadow</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>463</posX>
+      <posY>378</posY>
+      <width>1350</width>
+      <font>mediastream16tc</font>
+      <label>#MyTrailers.Details.Title</label>
+      <textcolor>ff222222</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Trailer Title</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>376</posY>
+      <width>1350</width>
+      <font>mediastream16tc</font>
+      <label>#MyTrailers.Details.Title</label>
+      <textcolor>ffFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Genres</description>
+      <type>label</type>
+      <label>#MyTrailers.Details.Genre</label>
+      <id>0</id>
+      <posX>463</posX>
+      <posY>423</posY>
+      <width>1350</width>
+      <font>mediastream11tc</font>
+      <textcolor>ff909090</textcolor>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Summary/Actors</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>472</posY>
+      <width>712</width>
+      <height>334</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>mediastream11</font>
+      <label>#MyTrailers.Details.Description
+	  
+	  #MyTrailers.Details.Label.Cast: #MyTrailers.Details.Cast</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)+!string.equals(#MyTrailers.Details.Description,)+!string.equals(#MyTrailers.Details.Cast,)</visible>
+    </control>
+    <control>
+      <description>Summary Only</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>472</posY>
+      <width>712</width>
+      <height>334</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>mediastream11</font>
+      <label>#MyTrailers.Details.Description</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)+!string.equals(#MyTrailers.Details.Description,)+string.equals(#MyTrailers.Details.Cast,)</visible>
+    </control>
+    <control>
+      <description>Actors Only</description>
+      <type>textboxscrollup</type>
+      <id>0</id>
+      <posX>462</posX>
+      <posY>472</posY>
+      <width>712</width>
+      <height>334</height>
+      <textcolor>ffFFFFFF</textcolor>
+      <seperator>-----------------------------------------------------------------------------------</seperator>
+      <font>mediastream11</font>
+      <label>#MyTrailers.Details.Label.Cast: #MyTrailers.Details.Cast</label>
+      <scrollStartDelaySec>12</scrollStartDelaySec>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)+string.equals(#MyTrailers.Details.Description,)+!string.equals(#MyTrailers.Details.Cast,)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <description>Release Date Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#StreamedMP.ReleaseDate</label>
+      <posX>465</posX>
+      <posY>835</posY>
+      <width>210</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>Release Date</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MyTrailers.Details.ReleaseDate</label>
+      <posX>735</posX>
+      <posY>837</posY>
+      <width>300</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <description>Director Label</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MyTrailers.Details.Label.Director</label>
+      <posX>465</posX>
+      <posY>868</posY>
+      <width>210</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>Director</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MyTrailers.Details.Director</label>
+      <posX>735</posX>
+      <posY>870</posY>
+      <width>300</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <description>Studio Label</description>
+      <type>label</type>
+      <label>#MyTrailers.Details.Label.Studio</label>
+      <posX>465</posX>
+      <posY>901</posY>
+      <width>210</width>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff111111</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control Style="smallTitle">
+      <description>Studio</description>
+      <id>0</id>
+      <type>label</type>
+      <label>#MyTrailers.Details.Studio</label>
+      <posX>735</posX>
+      <posY>903</posY>
+      <shadowAngle>45</shadowAngle>
+      <shadowDistance>3</shadowDistance>
+      <shadowColor>ff222222</shadowColor>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Selected Video/Trailer Published Date</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1875</posX>
+      <posY>412</posY>
+      <width>630</width>
+      <label>Published on #MyTrailers.Video.Published</label>
+      <font>mediastream10</font>
+      <align>right</align>
+      <textcolor>FFFFFFFF</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <description>Selected Video Description</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1395</width>
+      <label>#MyTrailers.Video.Description</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+    <control>
+      <type>listcontrol</type>
+      <description>Trailer List</description>
+      <id>4</id>
+      <posX>1200</posX>
+      <posY>450</posY>
+      <width>720</width>
+      <height>675</height>
+      <textXOff>13</textXOff>
+      <textYOff>7</textYOff>
+      <textXOff2>0</textXOff2>
+      <textYOff2>7</textYOff2>
+      <textureHeight>63</textureHeight>
+      <onup>4</onup>
+      <ondown>4</ondown>
+      <onright>4</onright>
+      <onleft>4</onleft>
+      <onright>4</onright>
+      <scrollOffset>4</scrollOffset>
+      <spinPosX>1762</spinPosX>
+      <spinPosY>1021</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinColor>ff006698</spinColor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <visible>!control.isvisible(50)</visible>
+    </control>
+  </controls>
+</window>
+<!--Checksum:f926dae618b1a96fccbc90a7c41792bb-->

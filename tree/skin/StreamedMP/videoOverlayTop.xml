@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <defaultcontrol>4</defaultcontrol>
+  <id>3008</id>
+  <controls>
+    <control>
+      <description>Pause logo</description>
+      <type>image</type>
+      <id>4</id>
+      <posX>216</posX>
+      <posY>1095</posY>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>FF logo</description>
+      <type>image</type>
+      <id>5</id>
+      <posX>216</posX>
+      <posY>1095</posY>
+      <texture>-</texture>
+    </control>
+    <control>
+      <description>RW logo</description>
+      <type>image</type>
+      <id>6</id>
+      <posX>216</posX>
+      <posY>1095</posY>
+      <texture>-</texture>
+    </control>
+  </controls>
+</window>
+<!--Checksum:e697297ff4958e1cb421035d0d9dc2ff-->

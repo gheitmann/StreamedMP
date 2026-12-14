@@ -1,0 +1,402 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the modify search view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(103)</visible>". 
+		-->
+    <control>
+      <description>Subcentral Search dialog</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>262</posX>
+      <posY>210</posY>
+      <width>1395</width>
+      <height>540</height>
+      <texture>subsearchbg.png</texture>
+      <colordiffuse>ddffffff</colordiffuse>
+      <visible>control.isvisible(103)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>1875</posX>
+      <posY>21</posY>
+      <label>#SubCentral.Translation.Movie.Label</label>
+      <width>300</width>
+      <font>mediastream12tc</font>
+      <align>right</align>
+      <textcolor>ffffffff</textcolor>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>1875</posX>
+      <posY>21</posY>
+      <label>#SubCentral.Translation.TVShow.Label</label>
+      <width>300</width>
+      <font>mediastream12tc</font>
+      <align>right</align>
+      <textcolor>ffffffff</textcolor>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>292</posX>
+      <posY>670</posY>
+      <width>1350</width>
+      <height>120</height>
+      <layout>StackLayout(0,Horizontal)</layout>
+      <dimColor>0xddffffff</dimColor>
+      <visible>control.isvisible(103)</visible>
+      <control>
+        <description>OK/Search Button</description>
+        <type>button</type>
+        <id>211</id>
+        <label>OK/Search</label>
+        <onup>225</onup>
+        <ondown>222</ondown>
+        <onright>212</onright>
+        <onleft>216</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <width>300</width>
+        <height>60</height>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>Cancel Button</description>
+        <type>button</type>
+        <id>212</id>
+        <label>Cancel</label>
+        <onup>225</onup>
+        <ondown>212</ondown>
+        <onright>213</onright>
+        <onleft>211</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <width>300</width>
+        <height>60</height>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>Revert Button</description>
+        <type>button</type>
+        <id>213</id>
+        <label>Revert</label>
+        <onup>225</onup>
+        <ondown>216</ondown>
+        <onright>216</onright>
+        <onleft>212</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <height>60</height>
+        <width>300</width>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>292</posX>
+      <posY>231</posY>
+      <width>450</width>
+      <height>120</height>
+      <dimColor>0xddffffff</dimColor>
+      <layout>StackLayout(0,Horizontal)</layout>
+      <visible>control.isvisible(103)</visible>
+      <control>
+        <description>Movie Search Button</description>
+        <type>button</type>
+        <id>216</id>
+        <label>#SubCentral.Translation.Movie.Label</label>
+        <onup>17</onup>
+        <ondown>222</ondown>
+        <onright>217</onright>
+        <onleft>216</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <height>60</height>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>TV Show Search Button</description>
+        <type>button</type>
+        <id>217</id>
+        <label>#SubCentral.Translation.TVShow.Label</label>
+        <onup>17</onup>
+        <ondown>222</ondown>
+        <onright>211</onright>
+        <onleft>216</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <height>60</height>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>1312</posX>
+      <posY>592</posY>
+      <width>510</width>
+      <height>120</height>
+      <dimColor>0xddffffff</dimColor>
+      <layout>StackLayout</layout>
+      <visible>control.isvisible(103)</visible>
+      <control>
+        <description>Clear Files Button</description>
+        <type>button</type>
+        <id>214</id>
+        <label>Clear files</label>
+        <onup>222</onup>
+        <ondown>211</ondown>
+        <onright>211</onright>
+        <onleft>222</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <height>60</height>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>330</posY>
+      <label>#SubCentral.Translation.Title.Label</label>
+      <font>mediastream14tc</font>
+      <textcolor>ff006699</textcolor>
+      <visible>control.isvisible(103)+control.isvisible(222)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Title Button</description>
+      <type>button</type>
+      <id>222</id>
+      <label>#SubCentral.ManualSearch.Media.Title</label>
+      <posX>547</posX>
+      <posY>330</posY>
+      <onleft>222</onleft>
+      <onright>214</onright>
+      <onup>216</onup>
+      <ondown>223</ondown>
+      <textXOff>22</textXOff>
+      <textYOff>0</textYOff>
+      <font>mediastream14tc</font>
+      <textalign>left</textalign>
+      <height>45</height>
+      <width>900</width>
+      <scrollWrapString> | </scrollWrapString>
+      <visible>control.isvisible(103)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>390</posY>
+      <label>#SubCentral.Translation.Year.Label</label>
+      <font>mediastream14tc</font>
+      <textcolor>ff006699</textcolor>
+      <visible>control.isvisible(103)+control.isvisible(223)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Year Button</description>
+      <type>button</type>
+      <id>223</id>
+      <label>#SubCentral.ManualSearch.Media.Year</label>
+      <posX>547</posX>
+      <posY>390</posY>
+      <onleft>223</onleft>
+      <onright>214</onright>
+      <onup>222</onup>
+      <ondown>221</ondown>
+      <textXOff>22</textXOff>
+      <textYOff>0</textYOff>
+      <font>mediastream14tc</font>
+      <textalign>left</textalign>
+      <height>45</height>
+      <width>900</width>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>450</posY>
+      <label>#SubCentral.Translation.IMDbID.Label</label>
+      <font>mediastream14tc</font>
+      <textcolor>ff006699</textcolor>
+      <visible>control.isvisible(103)+control.isvisible(221)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>IMDb Button</description>
+      <type>button</type>
+      <id>221</id>
+      <label>#SubCentral.ManualSearch.Media.IMDb.ID.Complete</label>
+      <posX>547</posX>
+      <posY>450</posY>
+      <onleft>225</onleft>
+      <onright>214</onright>
+      <onup>223</onup>
+      <ondown>224</ondown>
+      <textXOff>22</textXOff>
+      <textYOff>0</textYOff>
+      <font>mediastream14tc</font>
+      <textalign>left</textalign>
+      <height>45</height>
+      <width>900</width>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>390</posY>
+      <label>#SubCentral.Translation.Season.Label</label>
+      <font>mediastream14tc</font>
+      <textcolor>ff006699</textcolor>
+      <visible>Control.IsVisible(103)+Control.IsVisible(224)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Season Button</description>
+      <type>button</type>
+      <id>224</id>
+      <label>#SubCentral.ManualSearch.Media.Season</label>
+      <posX>547</posX>
+      <posY>390</posY>
+      <onleft>224</onleft>
+      <onright>214</onright>
+      <onup>221</onup>
+      <ondown>225</ondown>
+      <textXOff>22</textXOff>
+      <textYOff>0</textYOff>
+      <font>mediastream14tc</font>
+      <textalign>left</textalign>
+      <height>45</height>
+      <width>900</width>
+      <scrollWrapString>
+      </scrollWrapString>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <type>label</type>
+      <id>0</id>
+      <posX>307</posX>
+      <posY>450</posY>
+      <label>#SubCentral.Translation.Episode.Label</label>
+      <font>mediastream14tc</font>
+      <textcolor>ff006699</textcolor>
+      <visible>control.isvisible(103)+control.isvisible(225)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Episode Button</description>
+      <type>button</type>
+      <id>225</id>
+      <label>#SubCentral.ManualSearch.Media.Episode</label>
+      <posX>547</posX>
+      <posY>450</posY>
+      <onleft>221</onleft>
+      <onright>214</onright>
+      <onup>224</onup>
+      <ondown>226</ondown>
+      <textXOff>22</textXOff>
+      <textYOff>0</textYOff>
+      <font>mediastream14tc</font>
+      <textalign>left</textalign>
+      <height>45</height>
+      <width>900</width>
+      <scrollWrapString>
+      </scrollWrapString>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Absolute Numbering Button</description>
+      <type>checkmark</type>
+      <id>226</id>
+      <label>#SubCentral.Translation.AbsoluteNumbering.Label</label>
+      <font>mediastream12tc</font>
+      <posX>300</posX>
+      <posY>607</posY>
+      <onup>225</onup>
+      <ondown>214</ondown>
+      <onleft>225</onleft>
+      <onright>214</onright>
+      <visible>control.isvisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <visible>control.isvisible(103)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+    <control>
+      <description>Media File(s)</description>
+      <type>fadelabel</type>
+      <id>0</id>
+      <posX>60</posX>
+      <posY>1026</posY>
+      <width>1800</width>
+      <label>#SubCentral.ManualSearch.Files.AllNames</label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <visible>control.isvisible(103)</visible>
+      <animation effect="fade" time="250">Visible</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:3de80c69ac12533e8299374c049605bd-->

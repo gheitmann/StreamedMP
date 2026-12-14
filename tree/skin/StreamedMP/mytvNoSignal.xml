@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>749</id>
+  <defaultcontrol>1</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <controls>
+    <control>
+      <description>Top Title Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>115</posX>
+      <posY>16</posY>
+      <width>655</width>
+      <height>52</height>
+      <texture>tvtitlebg.png</texture>
+      <animation effect="slide" start="-771,0" end="0,0" tween="quadratic" time="300" delay="0">WindowOpen</animation>
+    </control>
+    <control>
+      <type>image</type>
+      <description>bar</description>
+      <id>0</id>
+      <posX>597</posX>
+      <posY>373</posY>
+      <width>862</width>
+      <height>420</height>
+      <texture>dialog_background.png</texture>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>651</posX>
+      <posY>693</posY>
+      <width>753</width>
+      <height>18</height>
+      <texture>osd_progress_background.png</texture>
+    </control>
+    <control>
+      <type>progress</type>
+      <description>Progress Bar</description>
+      <id>1</id>
+      <posX>636</posX>
+      <posY>693</posY>
+      <width>790</width>
+      <height>18</height>
+      <texturebg>-</texturebg>
+      <lefttexture>now_playing_progress_left.png</lefttexture>
+      <midtexture>now_playing_progress_mid.png</midtexture>
+      <righttexture>now_playing_progress_right.png</righttexture>
+      <label />
+    </control>
+    <control>
+      <type>label</type>
+      <description>Quality</description>
+      <id>101</id>
+      <posX>637</posX>
+      <posY>390</posY>
+      <label>988</label>
+      <font>mediastream10</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <type>label</type>
+      <description>notify</description>
+      <id>102</id>
+      <posX>637</posX>
+      <posY>450</posY>
+      <label>-</label>
+      <width>772</width>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>TV Logo</description>
+      <type>image</type>
+      <id>10</id>
+      <posX>637</posX>
+      <posY>495</posY>
+      <width>139</width>
+      <height>139</height>
+      <texture>#TV.View.thumb</texture>
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+  </controls>
+</window>
+<!--Checksum:f02fb63b003a978ac47018f5ebc2bbeb-->

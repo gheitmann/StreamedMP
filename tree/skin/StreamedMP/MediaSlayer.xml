@@ -1,0 +1,463 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>8765</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>no</allowoverlay>
+  <define>#header.label:#currentmodule</define>
+  <define>#header.hover:hover_my plugins.png</define>
+  <define>#header.BG.overlay:mainoverlay.png</define>
+  <define>#header.BG.colordiffuse:ffffffff</define>
+  <controls>
+    <import>common.window.default.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <description>dummy control</description>
+      <type>label</type>
+      <id>2</id>
+      <posX>-75</posX>
+      <posY>-75</posY>
+      <width>525</width>
+      <label>-</label>
+      <align>right</align>
+    </control>
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>1012</posY>
+      <width>1920</width>
+      <height>70</height>
+      <texture>imagestreamtitle.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <type>group</type>
+      <description>group element</description>
+      <posX>37</posX>
+      <posY>375</posY>
+      <layout>StackLayout</layout>
+      <control>
+        <description>Rip Disc Button</description>
+        <type>button</type>
+        <id>3</id>
+        <label>Rip Disc</label>
+        <onup>17</onup>
+        <ondown>4</ondown>
+        <onright>25</onright>
+        <onleft>3</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <height>60</height>
+        <width>450</width>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>About Button</description>
+        <type>button</type>
+        <id>4</id>
+        <label>About</label>
+        <onup>3</onup>
+        <ondown>10</ondown>
+        <onright>25</onright>
+        <onleft>4</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>450</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control Style="skincheckbutton">
+        <description>Art Button</description>
+        <type>checkbutton</type>
+        <id>10</id>
+        <label>Get Cover Art</label>
+        <onup>4</onup>
+        <ondown>19</ondown>
+        <onright>10</onright>
+        <onleft>10</onleft>
+        <width>450</width>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control Style="skincheckbutton">
+        <description>Eject Button</description>
+        <type>checkbutton</type>
+        <id>19</id>
+        <label>Eject</label>
+        <onup>10</onup>
+        <ondown>9</ondown>
+        <onright>19</onright>
+        <onleft>19</onleft>
+        <width>450</width>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>Music Target Button</description>
+        <type>button</type>
+        <id>9</id>
+        <label>Music Target</label>
+        <onup>19</onup>
+        <ondown>14</ondown>
+        <onright>9</onright>
+        <onleft>9</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>450</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>Music Format Button</description>
+        <type>button</type>
+        <id>14</id>
+        <label>Format</label>
+        <onup>9</onup>
+        <ondown>24</ondown>
+        <onright>14</onright>
+        <onleft>14</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>450</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>Video Target Button</description>
+        <type>button</type>
+        <id>24</id>
+        <label>Video Target</label>
+        <onup>14</onup>
+        <ondown>18</ondown>
+        <onright>24</onright>
+        <onleft>24</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>450</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+      <control>
+        <description>DVD Mode Button</description>
+        <type>button</type>
+        <id>18</id>
+        <label>DVD Mode</label>
+        <onup>24</onup>
+        <ondown>3</ondown>
+        <onright>18</onright>
+        <onleft>18</onleft>
+        <textcolor>ffffffff</textcolor>
+        <textcolorNoFocus>bfffffff</textcolorNoFocus>
+        <font>mediastream12tc</font>
+        <width>450</width>
+        <height>60</height>
+        <textYOff>12</textYOff>
+        <textXOff>30</textXOff>
+        <textureFocus>tv_button_focus.png</textureFocus>
+        <textureNoFocus>tv_button_ no_focus.png</textureNoFocus>
+        <animation effect="fade" time="250">WindowOpen</animation>
+        <animation effect="fade" time="250">WindowClose</animation>
+      </control>
+    </control>
+    <control>
+      <description>text label - STATUS</description>
+      <type>fadelabel</type>
+      <id>5</id>
+      <posX>525</posX>
+      <posY>375</posY>
+      <width>840</width>
+      <font>mediastream12tc</font>
+      <label>
+      </label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>text label - TOTAL STATUS</description>
+      <type>fadelabel</type>
+      <id>13</id>
+      <posX>525</posX>
+      <posY>450</posY>
+      <font>mediastream12tc</font>
+      <label>
+      </label>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress Bar Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>412</posY>
+      <width>705</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <visible>control.isvisible(8)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Audio Storage</description>
+      <type>progress</type>
+      <id>8</id>
+      <posX>510</posX>
+      <posY>412</posY>
+      <width>735</width>
+      <height>30</height>
+      <texturebg>-</texturebg>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Progress Bar Background</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>517</posX>
+      <posY>487</posY>
+      <width>705</width>
+      <height>30</height>
+      <texture>osdprogressback.png</texture>
+      <visible>control.isvisible(12)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Video Storage</description>
+      <type>progress</type>
+      <id>12</id>
+      <posX>510</posX>
+      <posY>487</posY>
+      <width>735</width>
+      <height>30</height>
+      <texturebg>-</texturebg>
+      <lefttexture>osdprogressleft.png</lefttexture>
+      <midtexture>osdprogressmid.png</midtexture>
+      <righttexture>osdprogressright.png</righttexture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Artist Label (Dummy - Dont Display)</description>
+      <type>label</type>
+      <id>15</id>
+      <posX>-1500</posX>
+      <posY>-1500</posY>
+      <label>171</label>
+      <textcolor>99ffffff</textcolor>
+    </control>
+    <control>
+      <description>Artist</description>
+      <type>label</type>
+      <id>6</id>
+      <posX>1875</posX>
+      <posY>21</posY>
+      <label>
+      </label>
+      <align>right</align>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Album / Movie Label (Dummy - Dont Display)</description>
+      <type>label</type>
+      <id>16</id>
+      <posX>-1500</posX>
+      <posY>-1500</posY>
+      <label>170</label>
+    </control>
+    <control>
+      <description>Album / Movie Title</description>
+      <type>fadelabel</type>
+      <id>7</id>
+      <posX>37</posX>
+      <posY>1026</posY>
+      <width>1350</width>
+      <label>
+      </label>
+      <font>mediastream16tc</font>
+      <textcolor>White</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Count Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>975</posX>
+      <posY>960</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>control.isvisible(25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Page Label</description>
+      <type>label</type>
+      <label>30009</label>
+      <id>0</id>
+      <posX>990</posX>
+      <posY>966</posY>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(25)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Track List / Album Info</description>
+      <type>textbox</type>
+      <id>26</id>
+      <font>mediastream11</font>
+      <posX>525</posX>
+      <posY>525</posY>
+      <width>810</width>
+      <height>465</height>
+      <spinColor>ff006698</spinColor>
+      <spinPosX>1173</spinPosX>
+      <spinPosY>955</spinPosY>
+      <spinAlign>Right</spinAlign>
+      <spinWidth>75</spinWidth>
+      <spinHeight>55</spinHeight>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Movie image background</description>
+      <type>image</type>
+      <id>23</id>
+      <posX>1425</posX>
+      <posY>375</posY>
+      <width>429</width>
+      <height>609</height>
+      <texture>defaultdvdcover.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Movie image</description>
+      <type>image</type>
+      <id>22</id>
+      <posX>1425</posX>
+      <posY>375</posY>
+      <width>429</width>
+      <height>609</height>
+      <texture>-</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Album image background</description>
+      <type>image</type>
+      <id>21</id>
+      <posX>1425</posX>
+      <posY>375</posY>
+      <width>429</width>
+      <height>429</height>
+      <texture>albumcover.png</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Album Art</description>
+      <type>image</type>
+      <id>20</id>
+      <posX>1425</posX>
+      <posY>375</posY>
+      <width>429</width>
+      <height>429</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png">-</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cycle Cover Background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>1519</posX>
+      <posY>1026</posY>
+      <width>390</width>
+      <height>45</height>
+      <texture>mediacountbg_Spin.png</texture>
+      <visible>control.isvisible(20)|control.isvisible(22)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cycle Cover Label</description>
+      <type>label</type>
+      <id>30</id>
+      <posX>1534</posX>
+      <posY>1032</posY>
+      <label>734</label>
+      <font>mediastream12tc</font>
+      <textcolor>ff909090</textcolor>
+      <visible>control.isvisible(20)|control.isvisible(22)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Cycle Cover Spin Control</description>
+      <type>spincontrol</type>
+      <id>25</id>
+      <posX>1762</posX>
+      <posY>1021</posY>
+      <onup>26</onup>
+      <ondown>26</ondown>
+      <onleft>3</onleft>
+      <onright>25</onright>
+      <width>75</width>
+      <height>55</height>
+      <align>right</align>
+      <font>mediastream11</font>
+      <textcolor>ff006698</textcolor>
+      <textureUp>arrow_round_up_nofocus.png</textureUp>
+      <textureDown>arrow_round_down_nofocus.png</textureDown>
+      <textureUpFocus>arrow_round_up_focus.png</textureUpFocus>
+      <textureDownFocus>arrow_round_down_focus.png</textureDownFocus>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>
+<!--Checksum:9f8d1080bb5c7f9215c3b50ba55f6857-->

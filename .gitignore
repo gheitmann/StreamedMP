@@ -1,0 +1,4 @@
+dist/*.mpe1
+_incoming/
+packaging/indexed.xml
+packaging/template.xml

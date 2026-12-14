@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <controls>
+    <!-- List View -->
+    <control Style="smallTitleB">
+      <id>0</id>
+      <label>#(string.trim(L(173),':'))</label>
+      <type>label</type>
+      <posX>450</posX>
+      <posY>553</posY>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.Details.Rating,''),'N/A','#OnlineVideos.Details.Rating (#OnlineVideos.Details.NumRaters #StreamedMP.Votes)'))</label>
+      <type>label</type>
+      <posX>673</posX>
+      <posY>555</posY>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+!string.equals(#selecteditem2,)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <label>#StreamedMP.Views</label>
+      <type>label</type>
+      <posX>450</posX>
+      <posY>588</posY>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.Details.ViewCount,''),'N/A','#OnlineVideos.Details.ViewCount'))</label>
+      <type>label</type>
+      <posX>673</posX>
+      <posY>589</posY>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control Style="smallTitleB">
+      <id>0</id>
+      <label>#OnlineVideos.Translation.Date.Label</label>
+      <type>label</type>
+      <posX>450</posX>
+      <posY>622</posY>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+    <control Style="smallTitle">
+      <id>0</id>
+      <label>#(iif(eq(#OnlineVideos.aired,''),'N/A','#OnlineVideos.aired'))</label>
+      <type>label</type>
+      <posX>673</posX>
+      <posY>623</posY>
+      <width>270</width>
+      <width>210</width>
+      <animation effect="fade" time="250" delay="0">WindowClose</animation>
+      <animation effect="fade" time="250" delay="0">WindowOpen</animation>
+      <visible>facadeview.list+string.equals(#OnlineVideos.selectedSiteUtil,YouTube)+string.equals(#OnlineVideos.state,videos)+!string.equals(#selecteditem,..)+!string.equals(#selecteditem2,)</visible>
+    </control>
+  </controls>
+</window>
+<!--Checksum:363f8e06b5406062c5867a512fad91a8-->
