@@ -12,8 +12,8 @@ MediaPortal plugins.
 
 | Item | Value |
 |---|---|
-| Version | 3.2.3 (port of the upstream master, last commit 2026-05-17) |
-| Package | `StreamedMP-3.2.3-MP139.mpe1`, 252.5 MB, 5,121 files |
+| Version | 3.2.4 (port of the upstream master, last commit 2026-05-17) |
+| Package | `StreamedMP-3.2.4-MP139.mpe1`, 251.7 MB, 5,514 files |
 | Resolution | 1920x1080 layout (`references.xml`), 4,222 images, none above 1920 px |
 | Architecture | AnyCPU (skin only - no plugin DLLs) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is StreamedMP using theme Skin default`) |
@@ -40,6 +40,12 @@ MediaPortal plugins.
   the current plugin versions separately.
 - **Fonts:** `Default.ttf`, `DefaultCaps.ttf`, `TitleCaps.ttf` install to `%Fonts%`
   (required - without them the mediastream font is missing).
+- **Plugin layouts and media are skin-owned:** 389 plugin layouts and media files
+  that plugin packages used to install under `%Skin%\StreamedMP` are now part of the
+  skin package; `movingpictures.xml` received the plugin's invisible compatibility
+  stub controls. Plugin packages can drop their StreamedMP copies; 8 plugins still
+  log missing control ids from the skin's older layouts (MP-TVSeries, MPEIPlugin,
+  MyEmulators, MyFilms, MyPrograms, RadioTime, ShowTimes, WorldClock).
 
 ## Plugin dependencies
 
@@ -70,7 +76,7 @@ ends; they can be changed with the Basic Home editor.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`StreamedMP-3.2.3-MP139.mpe1`, then select *StreamedMP* in the skin section (and
+`StreamedMP-3.2.4-MP139.mpe1`, then select *StreamedMP* in the skin section (and
 restart MediaPortal once so the font cache is rebuilt).
 
 ## Verification
@@ -82,6 +88,7 @@ restart MediaPortal once so the font cache is rebuilt).
 | x64 client with plugins | same; only the known test-client plugin constructors fail (MyMenu/MySleepTimer/MultiShortcut) |
 | x86 client | `Main: Skin is StreamedMP`, Basic Home complete, 0 `SKIN: Missing` |
 | Known warnings | `musicOverlay/videoOverlay` missing control ids (skin uses its own overlays), `Texture ... too large to be cached` (textures above the 1024x1024 packer cache limit - rendered normally, just uncached) |
+| Plugin window sweep (x64, x86) | 56/56 plugin windows open, 0 skin errors; 8 plugins log missing control ids from the skin's older layouts |
 
 Credits: StreamedMP by **Damien Haynes (ltfearme)** and the StreamedMP team;
 port, fixes and packaging by gheitmann. MediaPortal is a trademark of its
