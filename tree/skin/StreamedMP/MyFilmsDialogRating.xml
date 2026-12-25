@@ -46,7 +46,7 @@
     </control>
     <control>
       <description>dialog Heading</description>
-      <type>label</type>
+      <type>fadelabel</type>
       <id>2</id>
       <posX>607</posX>
       <posY>375</posY>
@@ -144,6 +144,16 @@
       <onup>10</onup>
       <ondown>10</ondown>
     </control>
+  <control>
+    <description>compatibility stub: LblRating</description>
+    <type>label</type>
+    <id>5</id>
+    <posX>-10</posX>
+    <posY>-10</posY>
+    <width>1</width>
+    <height>1</height>
+    <visible>no</visible>
+  </control>
   </controls>
 </window>
 <!--Checksum:3d5aa8426b77bddcac663a52d3dc0165-->
