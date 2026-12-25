@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Builds the MediaPortalExtension.xml for the StreamedMP 3.2.4 (MP 1.39) port."""
+"""Builds the MediaPortalExtension.xml for the StreamedMP 3.2.5 (MP 1.39) port."""
 from __future__ import annotations
 
 import os
@@ -13,7 +13,7 @@ SECTIONS = os.path.join(ROOT, "packaging", "sections.xml")
 OUT = os.path.join(ROOT, "packaging", "template.xml")
 NS = uuid.UUID("7b3e9a14-5c21-4f8e-9a6d-1e4f7c2d8b90")
 SKIN_DEST = r"%Skin%\StreamedMP"
-VERSION = (3, 2, 4, 0)
+VERSION = (3, 2, 5, 0)
 
 
 def relpath(path: str) -> str:
@@ -53,7 +53,7 @@ def main() -> None:
     ET.SubElement(root, "Version").text = "2.0"
 
     deps = ET.SubElement(ET.SubElement(root, "Dependencies"), "Items")
-    message = ("StreamedMP 3.2.4 targets MediaPortal 1.39. Other MP1 releases are unverified; "
+    message = ("StreamedMP 3.2.5 targets MediaPortal 1.39. Other MP1 releases are unverified; "
                "continue only if the skin engine is available.")
     dependency(deps, "MediaPortal", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
     dependency(deps, "Installer", (1, 4, 0, 0), (1, 999, 999, 999), True, message)
@@ -63,7 +63,7 @@ def main() -> None:
     root.append(sections)
 
     general = ET.SubElement(root, "GeneralInfo")
-    ET.SubElement(general, "Name").text = "StreamedMP 3.2.4 (MP 1.39)"
+    ET.SubElement(general, "Name").text = "StreamedMP 3.2.5 (MP 1.39)"
     ET.SubElement(general, "Id").text = str(NS)
     ET.SubElement(general, "Author").text = "Damien Haynes (ltfearme) and the StreamedMP team; 1.39 port by gheitmann"
     ET.SubElement(general, "HomePage").text = "https://github.com/gheitmann/StreamedMP"
@@ -74,6 +74,7 @@ def main() -> None:
         "StreamedMP - a 1920x1080 skin ported from the XBMC MediaStream design, with fanart home "
         "layouts, animated weather and plugin views. Unofficial MediaPortal 1.39 port (x86 and x64).")
     ET.SubElement(general, "VersionDescription").text = (
+        "3.2.5: RadioTime.xml gains the Fast Presets button (control 11) the RadioTime plugin layout defines. "
         "3.2.4: plugin layouts and media that plugin packages used to install under %Skin%\\StreamedMP "
         "are now part of the skin package (389 files added); movingpictures.xml received the plugin compatibility "
         "stub controls. "

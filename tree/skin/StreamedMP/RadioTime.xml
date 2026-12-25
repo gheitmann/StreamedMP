@@ -83,7 +83,7 @@
           <description>Search Button</description>
           <type>button</type>
           <onleft>50</onleft>
-          <onup>10</onup>
+          <onup>11</onup>
           <ondown>7</ondown>
           <label>#RadioTime.Translation.Search.Label</label>
         </control>
@@ -156,8 +156,17 @@
           <type>button</type>
           <onleft>50</onleft>
           <onup>9</onup>
-          <ondown>2</ondown>
+          <ondown>11</ondown>
           <label>#RadioTime.Translation.Random.Label</label>
+        </control>
+        <control>
+          <id>11</id>
+          <description>Fast Presets</description>
+          <type>button</type>
+          <onleft>50</onleft>
+          <onup>10</onup>
+          <ondown>2</ondown>
+          <label>#RadioTime.Translation.FastPresets.Label</label>
         </control>
       </control>
     </control>
