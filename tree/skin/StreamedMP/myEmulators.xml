@@ -666,6 +666,17 @@
       <texture>
       </texture>
     </control>
+    <control>
+      <description>compatibility stub: headerText</description>
+      <type>label</type>
+      <id>9</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
   </controls>
 </window>
 <!--Checksum:3480216abeb4d48c8329df167c34d420-->

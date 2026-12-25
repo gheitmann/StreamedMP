@@ -12,8 +12,8 @@ MediaPortal plugins.
 
 | Item | Value |
 |---|---|
-| Version | 3.2.6 (port of the upstream master, last commit 2026-05-17) |
-| Package | `StreamedMP-3.2.6-MP139.mpe1`, 251.7 MB, 5,514 files |
+| Version | 3.2.7 (port of the upstream master, last commit 2026-05-17) |
+| Package | `StreamedMP-3.2.7-MP139.mpe1`, 251.7 MB, 5,514 files |
 | Resolution | 1920x1080 layout (`references.xml`), 4,222 images, none above 1920 px |
 | Architecture | AnyCPU (skin only - no plugin DLLs) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is StreamedMP using theme Skin default`) |
@@ -43,9 +43,12 @@ MediaPortal plugins.
 - **Plugin layouts and media are skin-owned:** 389 plugin layouts and media files
   that plugin packages used to install under `%Skin%\StreamedMP` are now part of the
   skin package; `movingpictures.xml` received the plugin's invisible compatibility
-  stub controls. Plugin packages can drop their StreamedMP copies; 6 plugins still
-  log missing control ids from the skin's older layouts (MPEIPlugin, MyEmulators,
-  MyFilms, MyPrograms, ShowTimes, WorldClock).
+  stub controls. Plugin packages can drop their StreamedMP copies; 5 plugins still
+  log missing control ids from the skin's older layouts (MPEIPlugin, MyFilms,
+  MyPrograms, ShowTimes, WorldClock).
+- **3.2.7:** `myEmulators.xml` carries the invisible MyEmulators compatibility
+  stub control 9 (`headerText`) the plugin layout defines; MyEmulators no longer
+  logs missing controls.
 - **3.2.6:** `TVSeries.xml` carries the MP-TVSeries compatibility stub control
   526 (`loadingImage`) the plugin layout defines; MP-TVSeries no longer logs
   missing controls.
@@ -83,7 +86,7 @@ ends; they can be changed with the Basic Home editor.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`StreamedMP-3.2.6-MP139.mpe1`, then select *StreamedMP* in the skin section (and
+`StreamedMP-3.2.7-MP139.mpe1`, then select *StreamedMP* in the skin section (and
 restart MediaPortal once so the font cache is rebuilt).
 
 ## Verification
