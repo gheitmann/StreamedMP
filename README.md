@@ -12,8 +12,8 @@ MediaPortal plugins.
 
 | Item | Value |
 |---|---|
-| Version | 3.2.8 (port of the upstream master, last commit 2026-05-17) |
-| Package | `StreamedMP-3.2.8-MP139.mpe1`, 251.7 MB, 5,514 files |
+| Version | 3.2.9 (port of the upstream master, last commit 2026-05-17) |
+| Package | `StreamedMP-3.2.9-MP139.mpe1`, 251.7 MB, 5,514 files |
 | Resolution | 1920x1080 layout (`references.xml`), 4,222 images, none above 1920 px |
 | Architecture | AnyCPU (skin only - no plugin DLLs) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is StreamedMP using theme Skin default`) |
@@ -46,6 +46,7 @@ MediaPortal plugins.
   stub controls. Plugin packages can drop their StreamedMP copies; 5 plugins still
   log missing control ids from the skin's older layouts (MPEIPlugin, MyFilms,
   MyPrograms, ShowTimes, WorldClock).
+- 3.2.9: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - **3.2.8:** `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, and the window carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids or button type conversion errors for StreamedMP. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - **3.2.7:** `myEmulators.xml` carries the invisible MyEmulators compatibility
   stub control 9 (`headerText`) the plugin layout defines; MyEmulators no longer
@@ -87,7 +88,7 @@ ends; they can be changed with the Basic Home editor.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`StreamedMP-3.2.8-MP139.mpe1`, then select *StreamedMP* in the skin section (and
+`StreamedMP-3.2.9-MP139.mpe1`, then select *StreamedMP* in the skin section (and
 restart MediaPortal once so the font cache is rebuilt).
 
 ## Verification
