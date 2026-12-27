@@ -161,3 +161,11 @@ MediaPortal 1.39 skin layout fix.
 * Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
 * Package 3.2.18 rebuilt with the added payload member; all other bytes unchanged.
 * Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
+
+## MediaPortal 1.39 REVIEW baseline fixes (3.2.19)
+
+MediaPortal 1.39 skin fixes.
+
+* myalarm.xml / myalarmdetails.xml: use window ids 50900 / 50901 instead of the obsolete 5000 / 5001.
+* Package 3.2.19 rebuilt with the replaced/added payload members; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86).
