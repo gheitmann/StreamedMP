@@ -9,7 +9,7 @@
 
     <!-- Background & StreamedMP Layout -->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -20,7 +20,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background FanArt Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -33,7 +33,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -43,7 +43,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>TopBar Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -69,7 +69,7 @@
     <control>
       <description>TvMovie++ LastUpdate</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>25</posY>
       <label>#SettingLastUpdate</label>
@@ -78,7 +78,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>100</posX>
@@ -92,7 +92,7 @@
     <control>
       <description>Seporator Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>335</posX>
       <posY>90</posY>
       <width>5</width>
@@ -109,7 +109,7 @@
     <control>
       <description>Detail Titel</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>100</posY>
       <width>750</width>
@@ -125,7 +125,7 @@
     <control>
       <description>Detail org. Titel</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>352</posX>
       <posY>130</posY>
       <width>750</width>
@@ -181,7 +181,7 @@
     <control>
       <description>Label Genre</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>204</posY>
       <width>100</width>
@@ -197,7 +197,7 @@
     <control>
       <description>ListItem Genre</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>480</posX>
       <posY>204</posY>
       <width>460</width>
@@ -214,7 +214,7 @@
     <control>
       <description>Label Jahr/Country</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>224</posY>
       <width>50</width>
@@ -230,7 +230,7 @@
     <control>
       <description>Detail Year/Countryr</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>480</posX>
       <posY>224</posY>
       <width>680</width>
@@ -247,7 +247,7 @@
     <control>
       <description>Label Regie</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>246</posY>
       <width>100</width>
@@ -263,7 +263,7 @@
     <control>
       <description>Detail Regie</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>480</posX>
       <posY>246</posY>
       <width>460</width>
@@ -280,7 +280,7 @@
     <control>
       <description>Label Schauspieler</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>270</posY>
       <width>120</width>
@@ -296,7 +296,7 @@
     <control>
       <description>Detail Actors</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>480</posX>
       <posY>270</posY>
       <width>680</width>
@@ -313,7 +313,7 @@
     <control>
       <description>Label KurzKritik</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>350</posX>
       <posY>292</posY>
       <width>100</width>
@@ -363,7 +363,7 @@
     <control>
       <description>Detail Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>110</posX>
       <posY>100</posY>
       <width>216</width>
@@ -381,7 +381,7 @@
     <control>
       <description>Detail TvMovieStar</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>90</posX>
       <posY>234</posY>
       <width>48</width>
@@ -400,7 +400,7 @@
     <control>
       <description>Detail RecordingState</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>300</posX>
       <posY>244</posY>
       <width>26</width>
@@ -419,7 +419,7 @@
     <control>
       <description>Label Zeit</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>110</posX>
       <posY>280</posY>
       <width>100</width>
@@ -434,7 +434,7 @@
     <control>
       <description>Detail time</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>326</posX>
       <posY>280</posY>
       <width>150</width>
@@ -450,7 +450,7 @@
     <control>
       <description>Label Dauer</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>110</posX>
       <posY>304</posY>
       <width>100</width>
@@ -466,7 +466,7 @@
     <control>
       <description>Detail Duration</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>326</posX>
       <posY>304</posY>
       <width>120</width>
@@ -484,7 +484,7 @@
     <control>
       <description>Label Kanal</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>110</posX>
       <posY>328</posY>
       <width>100</width>
@@ -519,7 +519,7 @@
     <control>
       <description>Seporator Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>340</posX>
       <posY>612</posY>
       <width>900</width>
@@ -537,7 +537,7 @@
     <control>
       <description>Program Audio Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>370</posX>
       <posY>620</posY>
       <width>80</width>
@@ -555,7 +555,7 @@
     <control>
       <description>Program HD/SD Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>470</posX>
       <posY>620</posY>
       <width>80</width>
@@ -574,7 +574,7 @@
     <control>
       <description>Fun</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>570</posX>
       <posY>640</posY>
       <width>100</width>
@@ -586,7 +586,7 @@
     <control>
       <description>FunStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>604</posX>
       <posY>656</posY>
       <width>100</width>
@@ -607,7 +607,7 @@
     <control>
       <description>Action</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>640</posY>
       <width>100</width>
@@ -619,7 +619,7 @@
     <control>
       <description>ActionStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>704</posX>
       <posY>656</posY>
       <width>100</width>
@@ -640,7 +640,7 @@
     <control>
       <description>Gefühl</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>770</posX>
       <posY>640</posY>
       <width>100</width>
@@ -652,7 +652,7 @@
     <control>
       <description>GefühlStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>804</posX>
       <posY>656</posY>
       <width>100</width>
@@ -673,7 +673,7 @@
     <control>
       <description>Erotik</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>870</posX>
       <posY>640</posY>
       <width>100</width>
@@ -685,7 +685,7 @@
     <control>
       <description>ErotikStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>904</posX>
       <posY>656</posY>
       <width>100</width>
@@ -706,7 +706,7 @@
     <control>
       <description>Spannung</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>970</posX>
       <posY>640</posY>
       <width>100</width>
@@ -718,7 +718,7 @@
     <control>
       <description>SpannungStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1004</posX>
       <posY>656</posY>
       <width>100</width>
@@ -739,7 +739,7 @@
     <control>
       <description>Anspruch</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1070</posX>
       <posY>640</posY>
       <width>100</width>
@@ -751,7 +751,7 @@
     <control>
       <description>AnspruchStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1104</posX>
       <posY>656</posY>
       <width>100</width>

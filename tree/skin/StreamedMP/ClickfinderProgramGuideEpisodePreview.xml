@@ -9,7 +9,7 @@
 
     <!-- Background & StreamedMP Layout -->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -20,7 +20,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background FanArt Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -33,7 +33,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -43,7 +43,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>TopBar Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -69,7 +69,7 @@
     <control>
       <description>TvMovie++ LastUpdate</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>25</posY>
       <label>#SettingLastUpdate</label>
@@ -81,7 +81,7 @@
 
     <!-- SeriesList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -93,7 +93,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>76</posY>
       <label>#EpisodePreviewLabel</label>
@@ -101,7 +101,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -161,7 +161,7 @@
 
     <!-- RepeatsList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -173,7 +173,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>76</posY>
       <label>#EpisodesPreviewSeriesHeaderLabel</label>
@@ -181,7 +181,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -257,7 +257,7 @@
     </control>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>TvWish Entry Image</description>
       <type>image</type>
       <posX>1158</posX>
@@ -296,7 +296,7 @@
     <control>
       <description>Series Titel Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>120</posY>
       <width>440</width>
@@ -313,7 +313,7 @@
     <control>
       <description>Series RatingStars</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>160</posY>
       <width>120</width>
@@ -334,7 +334,7 @@
     <control>
       <description>Series Label1</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>200</posY>
       <width>440</width>
@@ -351,7 +351,7 @@
     <control>
       <description>Series Label2</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>232</posY>
       <width>440</width>
@@ -368,7 +368,7 @@
     <control>
       <description>Series Label3</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>800</posX>
       <posY>264</posY>
       <width>440</width>
@@ -401,7 +401,7 @@
     <control>
       <description>Episode Description</description>
       <type>textboxscrollup</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>310</posY>
       <width>570</width>
