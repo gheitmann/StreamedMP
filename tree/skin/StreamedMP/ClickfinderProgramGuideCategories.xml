@@ -30,7 +30,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -40,7 +40,7 @@
     </control>
 
     <!--<control>
-      <id>1</id>
+      <id>0</id>
       <description>Overlay Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -51,7 +51,7 @@
     </control>-->
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>TopBar Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -77,7 +77,7 @@
     <control>
       <description>TvMovie++ LastUpdate</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>25</posY>
       <label>#SettingLastUpdate</label>
@@ -88,7 +88,7 @@
 
     <!-- CategorieList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -100,7 +100,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>76</posY>
       <label>#CategorieView</label>
@@ -108,7 +108,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -166,7 +166,7 @@
 
     <!-- PreviewList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -178,7 +178,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>76</posY>
       <label>#ClickfinderPG.Translation.NextLabel</label>
@@ -188,7 +188,7 @@
     <control>
       <description>Filterby label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1250</posX>
       <posY>84</posY>
       <label>#CategorieGroup</label>
@@ -197,7 +197,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -252,7 +252,7 @@
     <control>
       <description>PreviewListImage 1</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>120</posY>
       <width>100</width>
@@ -267,7 +267,7 @@
     <control>
       <description>PreviewListRatingStar Image 1</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <!--<posX>496</posX>-->
       <posX>1126</posX>
       <posY>146</posY>
@@ -289,7 +289,7 @@
     <control>
       <description>PreviewListImage 2</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>218</posY>
       <width>100</width>
@@ -304,7 +304,7 @@
     <control>
       <description>PreviewListRatingStar Image 2</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>244</posY>
       <width>120</width>
@@ -325,7 +325,7 @@
     <control>
       <description>PreviewListImage 3</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>314</posY>
       <width>100</width>
@@ -340,7 +340,7 @@
     <control>
       <description>PreviewListRatingStar Image 3</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>340</posY>
       <width>120</width>
@@ -361,7 +361,7 @@
     <control>
       <description>PreviewListImage 4</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>412</posY>
       <width>100</width>
@@ -376,7 +376,7 @@
     <control>
       <description>PreviewListRatingStar Image 4</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>438</posY>
       <width>120</width>
@@ -397,7 +397,7 @@
     <control>
       <description>PreviewListImage 5</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>508</posY>
       <width>100</width>
@@ -412,7 +412,7 @@
     <control>
       <description>PreviewListRatingStar Image 5</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>534</posY>
       <width>120</width>
@@ -432,7 +432,7 @@
     <control>
       <description>PreviewListImage 6</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>606</posY>
       <width>100</width>
@@ -447,7 +447,7 @@
     <control>
       <description>PreviewListRatingStar Image 6</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>632</posY>
       <width>120</width>
@@ -469,7 +469,7 @@
     <control>
       <description>PreviewListTvMovieStar1</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>174</posY>
       <width>48</width>
@@ -482,7 +482,7 @@
     <control>
       <description>PreviewListTvMovieStar2</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>272</posY>
       <width>48</width>
@@ -495,7 +495,7 @@
     <control>
       <description>PreviewListTvMovieStar3</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>368</posY>
       <width>48</width>
@@ -508,7 +508,7 @@
     <control>
       <description>PreviewListTvMovieStar4</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>466</posY>
       <width>48</width>
@@ -521,7 +521,7 @@
     <control>
       <description>PreviewListTvMovieStar5</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>564</posY>
       <width>48</width>
@@ -534,7 +534,7 @@
     <control>
       <description>PreviewListTvMovieStar6</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>660</posY>
       <width>48</width>

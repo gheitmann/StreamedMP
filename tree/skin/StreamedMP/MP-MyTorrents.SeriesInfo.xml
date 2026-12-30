@@ -11,16 +11,16 @@
     <control><description>label</description><type>label</type><id>0</id>
       <posX>490</posX><posY>400</posY><width>1350</width><label>#MyTorrents.SeriesInfo.SeriesName</label><font>font14</font><textcolor>ffffffff</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
-      <posX>490</posX><posY>448</posY><width>1350</width><label>#MyTorrents.SeriesInfo.SeriesGenres</label><font>font10</font><textcolor>ffa8c6cc</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
+      <posX>490</posX><posY>448</posY><width>1350</width><label>#MyTorrents.SeriesInfo.SeriesGenres</label><font>mediastream10</font><textcolor>ffa8c6cc</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>Overview</description><type>textboxscrollup</type><id>0</id>
       <posX>490</posX><posY>490</posY><width>1350</width><height>165</height>
-      <label>#MyTorrents.SeriesInfo.SeriesInfo</label><font>font10</font><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
+      <label>#MyTorrents.SeriesInfo.SeriesInfo</label><font>mediastream10</font><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>defaults bar</description><type>image</type><id>0</id>
       <posX>490</posX><posY>668</posY><width>1350</width><height>76</height><texture>mytorrents_universal_bar.png</texture><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
       <posX>510</posX><posY>676</posY><width>1310</width><label>Downloads:  #MyTorrents.SeriesInfo.Defaults</label><font>font12</font><textcolor>ff7fd0ff</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
-      <posX>510</posX><posY>712</posY><width>1310</width><label>#MyTorrents.SeriesInfo.Next</label><font>font10</font><textcolor>ff9bbbcc</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
+      <posX>510</posX><posY>712</posY><width>1310</width><label>#MyTorrents.SeriesInfo.Next</label><font>mediastream10</font><textcolor>ff9bbbcc</textcolor><align>left</align><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>
     <control><description>button</description><type>button</type><id>305</id>
       <posX>490</posX><posY>776</posY><width>660</width><height>62</height><label>Look for: #MyTorrents.SeriesInfo.Type</label>
       <onup>306</onup><ondown>306</ondown><onleft>202</onleft><onright>307</onright><visible>string.equals(#MyTorrents.SeriesInfo,yes)</visible></control>

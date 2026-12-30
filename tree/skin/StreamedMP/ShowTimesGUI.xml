@@ -72,7 +72,7 @@
       <posY>26</posY>
       <width>640</width>
       <height>30</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#st_provider</label>
@@ -85,7 +85,7 @@
       <posY>78</posY>
       <width>640</width>
       <height>30</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#st_api_usage</label>

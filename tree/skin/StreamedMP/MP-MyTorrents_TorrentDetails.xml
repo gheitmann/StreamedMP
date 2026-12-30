@@ -39,7 +39,7 @@
     <control><description>label</description><type>label</type><id>0</id>
       <posX>1390</posX><posY>400</posY><width>460</width><label>#MyTorrents.Details.Peers</label><font>font12</font><textcolor>ffffffff</textcolor><align>left</align><visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible></control>
     <control><description>label</description><type>label</type><id>0</id>
-      <posX>490</posX><posY>452</posY><width>600</width><label>Files</label><font>font10</font><textcolor>ff7fd0d8</textcolor><align>left</align><visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible></control>
+      <posX>490</posX><posY>452</posY><width>600</width><label>Files</label><font>mediastream10</font><textcolor>ff7fd0d8</textcolor><align>left</align><visible>string.equals(#MyTorrents.TorrentDetails.Visible,yes)</visible></control>
     <control><description>File list</description><type>listcontrol</type><id>502</id>
       <posX>476</posX><posY>486</posY><width>1380</width><height>420</height>
       <textXOff>20</textXOff><textXOff2>1360</textXOff2>

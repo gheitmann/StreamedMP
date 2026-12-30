@@ -23,7 +23,7 @@
       <posX>559</posX>
       <posY>131</posY>
       <label>#header_label</label>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <align>right</align>
       <textcolor>White</textcolor>
       <animation effect="fade" time="200">WindowOpen</animation>
@@ -133,7 +133,7 @@
         <posX>618</posX>
         <posY>858</posY>
         <label>#Status</label>
-        <font>font16</font>
+        <font>mediastream16c</font>
         <align>Left</align>
         <textcolor>ffffffff</textcolor>
       </control>

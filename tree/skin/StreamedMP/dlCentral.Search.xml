@@ -22,7 +22,7 @@
             <posX>1154</posX>
             <posY>34</posY>
             <width>510</width>
-            <font>font11</font>
+            <font>mediastream11</font>
             <align>RIGHT</align>
             <label>#dlCentral.Search.Media.TitleWithSE</label>
             <animation delay="300" effect="Slide" end="0,0" start="-514,0" time="700" tween="Bounce">Visible</animation>
@@ -76,7 +76,7 @@
             <visible>control.isvisible(102)</visible>
             <posX>1876</posX>
             <posY>34</posY>
-            <font>font11</font>
+            <font>mediastream11</font>
             <textcolor>ffffffff</textcolor>
             <align>RIGHT</align>
             <label>#itemcount</label>

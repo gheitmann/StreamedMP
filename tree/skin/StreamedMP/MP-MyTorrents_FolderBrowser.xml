@@ -7,7 +7,7 @@
     <control><description>label</description><type>label</type><id>0</id>
       <posX>490</posX><posY>196</posY><width>1350</width><label>Choose download folder</label><font>font14</font><textcolor>ffffffff</textcolor><align>left</align><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
     <control><description>label</description><type>fadelabel</type><id>0</id>
-      <posX>490</posX><posY>246</posY><width>1350</width><label>#selecteditem</label><font>font10</font><textcolor>ffa8c6cc</textcolor><align>left</align><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
+      <posX>490</posX><posY>246</posY><width>1350</width><label>#selecteditem</label><font>mediastream10</font><textcolor>ffa8c6cc</textcolor><align>left</align><visible>string.equals(#MyTorrents.FolderBrowser.Visible,yes)</visible></control>
     <control><description>Folders</description><type>checklistcontrol</type><id>501</id>
       <posX>476</posX><posY>296</posY><width>1380</width><height>610</height>
       <onup>501</onup><ondown>501</ondown><onleft>202</onleft><onright>202</onright>

@@ -179,7 +179,7 @@
     <control>
       <description>Additional Clock 1 Description</description>
       <type>label</type>
-      <id>91</id>
+      <id>0</id>
       <posX>183</posX>
       <posY>930</posY>
       <align>center</align>
@@ -250,7 +250,7 @@
     <control>
       <description>Additional Clock 2 Description</description>
       <type>label</type>
-      <id>92</id>
+      <id>0</id>
       <posX>486</posX>
       <posY>930</posY>
       <align>center</align>
@@ -321,7 +321,7 @@
     <control>
       <description>Additional Clock 3 Description</description>
       <type>label</type>
-      <id>93</id>
+      <id>0</id>
       <posX>781</posX>
       <posY>930</posY>
       <align>center</align>

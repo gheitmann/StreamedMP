@@ -15,7 +15,7 @@
          <width>765</width>
          <height>570</height>
          <label>#dlCentral.About</label>
-         <font>font11</font>
+         <font>mediastream11</font>
          <!--<textcolor>90ffffff</textcolor>-->
          <onup>912</onup>
          <ondown>912</ondown>

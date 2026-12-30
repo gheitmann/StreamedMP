@@ -21,7 +21,7 @@
       <colordiffuse>#header.BG.colordiffuse</colordiffuse>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Overlay Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -45,7 +45,7 @@
       <animation effect="fade" time="250" delay="0">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Top Title Background</description>
       <type>image</type>
       <posX>115</posX>
@@ -58,7 +58,7 @@
       <animation effect="fade" time="150">WindowClose</animation>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <type>fadelabel</type>
       <description>Top Title</description>
       <posX>739</posX>
@@ -75,7 +75,7 @@
     <control>
       <description>Top Extension Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1278</posX>
       <posY>19</posY>
       <width>510</width>
@@ -290,7 +290,7 @@
     <control>
       <description>Selected item Label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>37</posX>
       <posY>1026</posY>
       <width>1425</width>

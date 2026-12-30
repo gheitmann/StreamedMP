@@ -23,7 +23,7 @@
       <posX>597</posX>
       <posY>140</posY>
       <label>#header_label</label>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <align>right</align>
       <textcolor>White</textcolor>
       <animation effect="fade" time="200">WindowOpen</animation>
@@ -189,7 +189,7 @@
       <posY>195</posY>
       <width>158</width>
       <height>52</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <onleft>6</onleft>
       <ondown>501</ondown>
     </control>
@@ -202,7 +202,7 @@
       <posY>195</posY>
       <width>158</width>
       <height>52</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <onleft>901</onleft>      
       <ondown>501</ondown>
     </control>
@@ -215,7 +215,7 @@
       <posY>195</posY>
       <width>158</width>
       <height>52</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <onleft>902</onleft>      
       <ondown>501</ondown>
     </control>
@@ -228,7 +228,7 @@
       <posY>195</posY>
       <width>158</width>
       <height>52</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <onleft>903</onleft>     
       <ondown>501</ondown>
     </control>
@@ -241,7 +241,7 @@
       <posY>195</posY>
       <width>158</width>
       <height>52</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <onleft>904</onleft>      
       <ondown>501</ondown>
       <onright>6</onright>
@@ -256,7 +256,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#501</label>
       <onleft>6</onleft>
       <onright>901</onright>
@@ -273,7 +273,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#502</label>
       <onleft>6</onleft>
       <onright>502</onright>
@@ -290,7 +290,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#503</label>
       <onleft>6</onleft>
       <onright>503</onright>
@@ -307,7 +307,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#504</label>
       <onleft>6</onleft>
       <onright>504</onright>
@@ -324,7 +324,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#505</label>
       <onleft>6</onleft>
       <onright>505</onright>
@@ -341,7 +341,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#506</label>
       <onleft>6</onleft>
       <onright>506</onright>
@@ -371,7 +371,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#508</label>
       <onleft>6</onleft>
       <onright>508</onright>
@@ -388,7 +388,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#509</label>
       <onleft>6</onleft>
       <onright>509</onright>
@@ -405,7 +405,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#510</label>
       <onleft>6</onleft>
       <onright>510</onright>
@@ -422,7 +422,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#511</label>
       <onleft>6</onleft>
       <onright>511</onright>
@@ -439,7 +439,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#512</label>
       <onleft>6</onleft>
       <onright>512</onright>
@@ -456,7 +456,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#513</label>
       <onleft>6</onleft>
       <onright>513</onright>
@@ -473,7 +473,7 @@
       <height>52</height>
       <textXOff>18</textXOff>
       <textYOff>9</textYOff>
-      <font>font10</font>
+      <font>mediastream10</font>
       <label>#514</label>
       <onleft>6</onleft>
       <onright>514</onright>
@@ -499,7 +499,7 @@
       <posX>720</posX>
       <posY>1035</posY>
       <label>#516</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <enabled>false</enabled>
       <textureFocus>-</textureFocus>
       <textureNoFocus>-</textureNoFocus>  
@@ -513,7 +513,7 @@
       <posX>975</posX>
       <posY>290</posY>
       <label>#P601</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -523,7 +523,7 @@
       <posX>975</posX>
       <posY>342</posY>
       <label>#P602</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -533,7 +533,7 @@
       <posX>975</posX>
       <posY>394</posY>
       <label>#P603</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -543,7 +543,7 @@
       <posX>975</posX>
       <posY>447</posY>
       <label>#P604</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -553,7 +553,7 @@
       <posX>975</posX>
       <posY>500</posY>
       <label>#P605</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -563,7 +563,7 @@
       <posX>975</posX>
       <posY>552</posY>
       <label>#P606</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
 
@@ -585,7 +585,7 @@
       <posX>975</posX>
       <posY>657</posY>
       <label>#P608</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -595,7 +595,7 @@
       <posX>975</posX>
       <posY>710</posY>
       <label>#P609</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -605,7 +605,7 @@
       <posX>975</posX>
       <posY>762</posY>
       <label>#P610</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -615,7 +615,7 @@
       <posX>975</posX>
       <posY>814</posY>
       <label>#P611</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -625,7 +625,7 @@
       <posX>975</posX>
       <posY>867</posY>
       <label>#P612</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -635,7 +635,7 @@
       <posX>975</posX>
       <posY>920</posY>
       <label>#P613</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -645,7 +645,7 @@
       <posX>975</posX>
       <posY>972</posY>
       <label>#P614</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -665,7 +665,7 @@
       <posX>1065</posX>
       <posY>1042</posY>
       <label>#P616</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>FFdddddd</textcolor>
     </control>
 
@@ -676,7 +676,7 @@
       <posX>1200</posX>
       <posY>290</posY>
       <label>#P621</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -686,7 +686,7 @@
       <posX>1200</posX>
       <posY>342</posY>
       <label>#P622</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -696,7 +696,7 @@
       <posX>1200</posX>
       <posY>394</posY>
       <label>#P623</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -706,7 +706,7 @@
       <posX>1200</posX>
       <posY>447</posY>
       <label>#P624</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -716,7 +716,7 @@
       <posX>1200</posX>
       <posY>500</posY>
       <label>#P625</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -726,7 +726,7 @@
       <posX>1200</posX>
       <posY>552</posY>
       <label>#P626</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
 
@@ -748,7 +748,7 @@
       <posX>1200</posX>
       <posY>657</posY>
       <label>#P628</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -758,7 +758,7 @@
       <posX>1200</posX>
       <posY>710</posY>
       <label>#P629</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -768,7 +768,7 @@
       <posX>1200</posX>
       <posY>762</posY>
       <label>#P630</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -778,7 +778,7 @@
       <posX>1200</posX>
       <posY>814</posY>
       <label>#P631</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -788,7 +788,7 @@
       <posX>1200</posX>
       <posY>867</posY>
       <label>#P632</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -798,7 +798,7 @@
       <posX>1200</posX>
       <posY>920</posY>
       <label>#P633</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -808,7 +808,7 @@
       <posX>1200</posX>
       <posY>972</posY>
       <label>#P634</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -828,7 +828,7 @@
       <posX>1290</posX>
       <posY>1042</posY>
       <label>#P636</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>FFdddddd</textcolor>
     </control>
 
@@ -839,7 +839,7 @@
       <posX>1425</posX>
       <posY>290</posY>
       <label>#P641</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -849,7 +849,7 @@
       <posX>1425</posX>
       <posY>342</posY>
       <label>#P642</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -859,7 +859,7 @@
       <posX>1425</posX>
       <posY>394</posY>
       <label>#P643</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -869,7 +869,7 @@
       <posX>1425</posX>
       <posY>447</posY>
       <label>#P644</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -879,7 +879,7 @@
       <posX>1425</posX>
       <posY>500</posY>
       <label>#P645</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -889,7 +889,7 @@
       <posX>1425</posX>
       <posY>552</posY>
       <label>#P646</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
 
@@ -911,7 +911,7 @@
       <posX>1425</posX>
       <posY>657</posY>
       <label>#P648</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -921,7 +921,7 @@
       <posX>1425</posX>
       <posY>710</posY>
       <label>#P649</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -931,7 +931,7 @@
       <posX>1425</posX>
       <posY>762</posY>
       <label>#P650</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -941,7 +941,7 @@
       <posX>1425</posX>
       <posY>814</posY>
       <label>#P651</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -951,7 +951,7 @@
       <posX>1425</posX>
       <posY>867</posY>
       <label>#P652</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -961,7 +961,7 @@
       <posX>1425</posX>
       <posY>920</posY>
       <label>#P653</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -971,7 +971,7 @@
       <posX>1425</posX>
       <posY>972</posY>
       <label>#P654</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -991,7 +991,7 @@
       <posX>1515</posX>
       <posY>1042</posY>
       <label>#P656</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>FFdddddd</textcolor>
     </control>    
 
@@ -1002,7 +1002,7 @@
       <posX>1650</posX>
       <posY>290</posY>
       <label>#P661</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1012,7 +1012,7 @@
       <posX>1650</posX>
       <posY>342</posY>
       <label>#P662</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1022,7 +1022,7 @@
       <posX>1650</posX>
       <posY>394</posY>
       <label>#P663</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1032,7 +1032,7 @@
       <posX>1650</posX>
       <posY>447</posY>
       <label>#P664</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1042,7 +1042,7 @@
       <posX>1650</posX>
       <posY>500</posY>
       <label>#P665</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1052,7 +1052,7 @@
       <posX>1650</posX>
       <posY>552</posY>
       <label>#P666</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
 
@@ -1074,7 +1074,7 @@
       <posX>1650</posX>
       <posY>657</posY>
       <label>#P668</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1084,7 +1084,7 @@
       <posX>1650</posX>
       <posY>710</posY>
       <label>#P669</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1094,7 +1094,7 @@
       <posX>1650</posX>
       <posY>762</posY>
       <label>#P670</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1104,7 +1104,7 @@
       <posX>1650</posX>
       <posY>814</posY>
       <label>#P671</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1114,7 +1114,7 @@
       <posX>1650</posX>
       <posY>867</posY>
       <label>#P672</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -1124,7 +1124,7 @@
       <posX>1650</posX>
       <posY>920</posY>
       <label>#P673</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
    <control>
@@ -1134,7 +1134,7 @@
       <posX>1650</posX>
       <posY>972</posY>
       <label>#P674</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>FFFFFFFF</textcolor>
     </control>
     <control>
@@ -1154,7 +1154,7 @@
       <posX>1740</posX>
       <posY>1042</posY>
       <label>#P676</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>FFdddddd</textcolor>
     </control>
   </controls>

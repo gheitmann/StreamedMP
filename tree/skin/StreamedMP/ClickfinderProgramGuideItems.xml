@@ -30,7 +30,7 @@
     <control>
       <description>Overlay Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1280</width>
@@ -40,7 +40,7 @@
     </control>
 
     <!--<control>
-      <id>1</id>
+      <id>0</id>
       <description>Overlay Image</description>
       <type>image</type>
       <posX>0</posX>
@@ -51,7 +51,7 @@
     </control>-->
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>TopBar Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -77,7 +77,7 @@
     <control>
       <description>TvMovie++ LastUpdate</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>25</posY>
       <label>#SettingLastUpdate</label>
@@ -89,7 +89,7 @@
     <control>
       <description>CurrentPage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>450</posX>
       <posY>30</posY>
       <width>380</width>
@@ -127,7 +127,7 @@
 
     <!-- LeftList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -139,7 +139,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>76</posY>
       <label>#ItemsLeftListLabel</label>
@@ -147,7 +147,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>20</posX>
@@ -206,7 +206,7 @@
     <control>
       <description>ItemsListImage 1</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>120</posY>
       <width>100</width>
@@ -221,7 +221,7 @@
     <control>
       <description>ItemsListRatingStar Image 1</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>146</posY>
       <width>120</width>
@@ -242,7 +242,7 @@
     <control>
       <description>ItemsListImage 2</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>218</posY>
       <width>100</width>
@@ -257,7 +257,7 @@
     <control>
       <description>ItemsListRatingStar Image 2</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>244</posY>
       <width>120</width>
@@ -278,7 +278,7 @@
     <control>
       <description>ItemsListImage 3</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>314</posY>
       <width>100</width>
@@ -293,7 +293,7 @@
     <control>
       <description>ItemsListRatingStar Image 3</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>340</posY>
       <width>120</width>
@@ -314,7 +314,7 @@
     <control>
       <description>ItemsListImage 4</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>412</posY>
       <width>100</width>
@@ -328,7 +328,7 @@
     <control>
       <description>ItemsListRatingStar Image 4</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>438</posY>
       <width>120</width>
@@ -349,7 +349,7 @@
     <control>
       <description>ItemsListImage 5</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>508</posY>
       <width>100</width>
@@ -363,7 +363,7 @@
     <control>
       <description>ItemsListRatingStar Image 5</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>534</posY>
       <width>120</width>
@@ -383,7 +383,7 @@
     <control>
       <description>ItemsListImage 6</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>40</posX>
       <posY>606</posY>
       <width>100</width>
@@ -397,7 +397,7 @@
     <control>
       <description>ItemsListRatingStar Image 6</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>496</posX>
       <posY>632</posY>
       <width>120</width>
@@ -420,7 +420,7 @@
     <control>
       <description>ItemsListTvMovieStar1</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>174</posY>
       <width>48</width>
@@ -433,7 +433,7 @@
     <control>
       <description>ItemsListTvMovieStar2</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>272</posY>
       <width>48</width>
@@ -446,7 +446,7 @@
     <control>
       <description>ItemsListTvMovieStar3</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>368</posY>
       <width>48</width>
@@ -459,7 +459,7 @@
     <control>
       <description>ItemsListTvMovieStar4</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>466</posY>
       <width>48</width>
@@ -472,7 +472,7 @@
     <control>
       <description>ItemsListTvMovieStar5</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>564</posY>
       <width>48</width>
@@ -485,7 +485,7 @@
     <control>
       <description>ItemsListTvMovieStar6</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>22</posX>
       <posY>660</posY>
       <width>48</width>
@@ -498,7 +498,7 @@
 
     <!-- rightList & Controls-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Background Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -510,7 +510,7 @@
     <control>
       <description>label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>76</posY>
       <label>#ItemsRightListLabel</label>
@@ -520,7 +520,7 @@
     <control>
       <description>Filterby label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1250</posX>
       <posY>84</posY>
       <label>#ItemsGroup</label>
@@ -529,7 +529,7 @@
       <textcolor>FFdddddd</textcolor>
     </control>
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Separator Image</description>
       <type>image</type>
       <posX>650</posX>
@@ -586,7 +586,7 @@
     <control>
       <description>ItemsListImage 7</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>120</posY>
       <width>100</width>
@@ -601,7 +601,7 @@
     <control>
       <description>ItemsListRatingStar Image 7</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <!--<posX>496</posX>-->
       <posX>1126</posX>
       <posY>146</posY>
@@ -623,7 +623,7 @@
     <control>
       <description>ItemsListImage 8</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>218</posY>
       <width>100</width>
@@ -638,7 +638,7 @@
     <control>
       <description>ItemsListRatingStar Image 8</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>244</posY>
       <width>120</width>
@@ -659,7 +659,7 @@
     <control>
       <description>ItemsListImage 9</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>314</posY>
       <width>100</width>
@@ -674,7 +674,7 @@
     <control>
       <description>ItemsListRatingStar Image 9</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>340</posY>
       <width>120</width>
@@ -695,7 +695,7 @@
     <control>
       <description>ItemsListImage 10</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>412</posY>
       <width>100</width>
@@ -710,7 +710,7 @@
     <control>
       <description>ItemsListRatingStar Image 10</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>438</posY>
       <width>120</width>
@@ -731,7 +731,7 @@
     <control>
       <description>ItemsListImage 11</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>508</posY>
       <width>100</width>
@@ -746,7 +746,7 @@
     <control>
       <description>ItemsListRatingStar Image 11</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>534</posY>
       <width>120</width>
@@ -766,7 +766,7 @@
     <control>
       <description>ItemsListImage 12</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>670</posX>
       <posY>606</posY>
       <width>100</width>
@@ -781,7 +781,7 @@
     <control>
       <description>ItemsListRatingStar Image 12</description>
       <type>imagelist</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1126</posX>
       <posY>632</posY>
       <width>120</width>
@@ -803,7 +803,7 @@
     <control>
       <description>ItemsListTvMovieStar7</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>174</posY>
       <width>48</width>
@@ -816,7 +816,7 @@
     <control>
       <description>ItemsListTvMovieStar8</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>272</posY>
       <width>48</width>
@@ -829,7 +829,7 @@
     <control>
       <description>ItemsListTvMovieStar9</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>368</posY>
       <width>48</width>
@@ -842,7 +842,7 @@
     <control>
       <description>ItemsListTvMovieStar10</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>466</posY>
       <width>48</width>
@@ -855,7 +855,7 @@
     <control>
       <description>ItemsListTvMovieStar11</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>564</posY>
       <width>48</width>
@@ -868,7 +868,7 @@
     <control>
       <description>ItemsListTvMovieStar12</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>652</posX>
       <posY>660</posY>
       <width>48</width>
@@ -883,7 +883,7 @@
     <import>ClickfinderProgramGuide.HiddenMenu.xml</import>
 
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>Time Progressbar Background Image</description>
       <type>image</type>
       <posX>460</posX>

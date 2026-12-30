@@ -175,7 +175,7 @@
                 :: Thumbnail small VIEW ::
                 ::::::::::::-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>background</description>
       <type>image</type>
       <posX>0</posX>
@@ -188,7 +188,7 @@
     <control>
       <description>Game Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>390</posX>
       <posY>990</posY>
       <width>1140</width>
@@ -198,7 +198,7 @@
       <visible>facadeview.smallicons+control.isvisible(50)</visible>
     </control>
     <control>
-      <id>46</id>
+      <id>0</id>
       <description>Game poster or flyer</description>
       <type>image</type>
       <posX>1425</posX>
@@ -226,7 +226,7 @@
                 :: Thumbnail VIEW ::
                 ::::::::::::-->
     <control>
-      <id>1</id>
+      <id>0</id>
       <description>background</description>
       <type>image</type>
       <posX>0</posX>
@@ -237,7 +237,7 @@
       <visible>facadeview.largeicons+control.isvisible(50)</visible>
     </control>
     <control>
-      <id>46</id>
+      <id>0</id>
       <description>Game poster or flyer</description>
       <type>image</type>
       <posX>1425</posX>
@@ -250,7 +250,7 @@
     <control>
       <description>Game Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>240</posX>
       <posY>982</posY>
       <width>1440</width>
@@ -265,7 +265,7 @@
     <control>
       <description>Game Title</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>982</posY>
       <width>1920</width>

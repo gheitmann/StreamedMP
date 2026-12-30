@@ -11,7 +11,7 @@
       <type>image</type>
       <width>1920</width>
       <height>1080</height>
-      <texture>blue.png</texture>
+      textureblue.pngblue.png
     </control>
     <import>common.window.xml</import>
     <import>common.time.xml</import>
@@ -44,7 +44,7 @@
         <posY>235</posY>
         <width>478</width>
         <height>759</height>
-        <texture>Backslide.png</texture>
+        textureBackslide.pngBackslide.png
         <animation effect="Slide" reversible="FALSE" start="-300,0" time="70">Visible</animation>
         <animation effect="Slide" end="-300,0" reversible="FALSE" time="70">Hidden</animation>
         <colorDiffuse>fffffffff</colorDiffuse>
@@ -162,7 +162,7 @@
       <type>label</type>
       <posX>514</posX>
       <posY>163</posY>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <label>#headershort.label</label>
     </control>
     <control>
@@ -174,7 +174,7 @@
       <posY>744</posY>
       <width>234</width>
       <height>234</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>
@@ -182,7 +182,7 @@
       <type>label</type>
       <posX>1870</posX>
       <posY>168</posY>
-      <font>font13</font>
+      <font>mediastream13</font>
       <align>RIGHT</align>
       <label>#modus.label</label>
     </control>

@@ -34,7 +34,7 @@
       <posY>78</posY>
       <width>1760</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#WorldPlaces.Status</label>
@@ -217,7 +217,7 @@
       <posY>730</posY>
       <width>1320</width>
       <height>28</height>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.TranslationLocation: #WorldPlaces.LocationItemPlace (#WorldPlaces.LocationItemCountry), #WorldPlaces.TranslationLongitude: #WorldPlaces.LocationItemLongitude, #WorldPlaces.TranslationLatitude: #WorldPlaces.LocationItemLatitude</label>
@@ -231,7 +231,7 @@
       <posY>758</posY>
       <width>1320</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.TranslationDate/#WorldPlaces.TranslationTime: #WorldPlaces.LocationItemDate #WorldPlaces.LocationItemTime (#WorldPlaces.LocationItemTimezone)</label>
@@ -245,7 +245,7 @@
       <posY>786</posY>
       <width>1320</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.TranslationRating: #WorldPlaces.LocationItemRating, #WorldPlaces.TranslationViews: #WorldPlaces.LocationItemViews</label>
@@ -346,7 +346,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#WorldPlaces.FooterText</label>

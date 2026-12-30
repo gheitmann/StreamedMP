@@ -196,7 +196,7 @@
       <visible>facadeview.list|facadeview.album</visible>
     </control>
     <control>
-      <id>47</id>
+      <id>0</id>
       <description>meta label</description>
       <type>label</type>
       <posX>30</posX>
@@ -209,7 +209,7 @@
       <visible>facadeview.list|facadeview.album</visible>
     </control>
     <control>
-      <id>47</id>
+      <id>0</id>
       <description>meta label</description>
       <type>label</type>
       <posX>30</posX>

@@ -46,7 +46,7 @@
       <posY>104</posY>
       <width>1720</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#MailTip.MailSender, #MailTip.MailDate #MailTip.MailTime, #MailTip.TranslationPriority: #MailTip.MailPriority (#MailTip.MailSize)</label>
@@ -59,7 +59,7 @@
       <posY>144</posY>
       <width>1720</width>
       <height>790</height>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>e0ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -73,7 +73,7 @@
       <posY>948</posY>
       <width>1720</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#MailTip.MailAttachment #MailTip.TranslationAttachment</label>
@@ -87,7 +87,7 @@
       <posY>948</posY>
       <width>1720</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#MailTip.TranslationNoAttachment</label>
@@ -101,7 +101,7 @@
       <posY>1010</posY>
       <width>1720</width>
       <height>36</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>BACK: zurück</label>

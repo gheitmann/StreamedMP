@@ -23,7 +23,7 @@
       <posX>375</posX>
       <posY>105</posY>
       <label>#header_label</label>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <align>right</align>
       <textcolor>ffffffff</textcolor>
       <animation effect="fade" time="150">WindowOpen</animation>

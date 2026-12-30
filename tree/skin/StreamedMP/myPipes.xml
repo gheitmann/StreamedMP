@@ -182,7 +182,7 @@
         <posX>159</posX>
         <posY>622</posY>
         <label>#pipes_time</label>
-        <font>font32</font>
+        <font>mediastream28tc</font>
         <textcolor>60ffffff</textcolor>
       </control>
     </control>
@@ -225,7 +225,7 @@
         <nextblocky>368</nextblocky>
         <texture>Pipes\background.png</texture>
         <texturefocus>Pipes\background_focus.png</texturefocus>
-        <font>font16</font>
+        <font>mediastream16c</font>
         <textcolor>ffffffff</textcolor>
         <onback>2</onback>
       </control>

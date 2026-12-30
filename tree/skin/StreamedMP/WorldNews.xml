@@ -35,7 +35,7 @@
       <posY>78</posY>
       <width>1760</width>
       <height>30</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#WorldNews.Status</label>
@@ -48,7 +48,7 @@
       <posY>110</posY>
       <width>1100</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#WorldNews.NewsDescription</label>
@@ -108,7 +108,7 @@
       <posY>150</posY>
       <width>620</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#WorldNews.NewsItemDate #WorldNews.NewsItemTime (#WorldNews.NewsItemAgo)   #WorldNews.NewsItemNumber / #WorldNews.NewsItemCount</label>
@@ -148,7 +148,7 @@
       <posY>512</posY>
       <width>620</width>
       <height>300</height>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>e0ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -183,7 +183,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Zusammenführen</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>4</onright>
@@ -232,7 +232,7 @@
       <posY>935</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#WorldNews.NewsTicker</label>
@@ -246,7 +246,7 @@
       <posY>1010</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#WorldNews.FooterText</label>

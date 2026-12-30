@@ -20,7 +20,7 @@
         <posY>296</posY>
         <width>1040</width>
         <height>679</height>
-      <texture>context_background.png</texture>
+      texturecontext_background.pngcontext_background.png
     </control>
     <control>
         <type>label</type>
@@ -30,7 +30,7 @@
         <posX>560</posX>
         <posY>386</posY>
 	<width>820</width>
-        <font>font22</font>
+        <font>font18</font>
         <textcolor>ff393939</textcolor>
     </control>
 
@@ -69,7 +69,7 @@
       <posY>480</posY>
       <label>Dit is een label!!!</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <description>subtext label</description>
@@ -79,7 +79,7 @@
       <posY>520</posY>
       <label>Dit is label 2</label>
       <textcolor>90393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <description>subtext label</description>
@@ -89,7 +89,7 @@
       <posY>560</posY>
       <label>Dit is label 3</label>
       <textcolor>90393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
     <control>
@@ -111,7 +111,7 @@
       <posY>678</posY>
       <label>comment</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
 
@@ -260,7 +260,7 @@
       <posX>930</posX>
       <posY>520</posY>
       <label>Loading image...</label>
-      <font>font13</font>
+      <font>mediastream13</font>
       <textcolor>90000000</textcolor>
       <visible>no</visible>
     </control>
@@ -299,7 +299,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>up</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>51</onleft>
@@ -323,7 +323,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>left</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>52</onleft>
@@ -347,7 +347,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>right</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>51</onleft>
@@ -371,7 +371,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>down</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>51</onleft>
@@ -395,7 +395,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>zm -</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>56</onleft>
@@ -419,7 +419,7 @@
       <textureFocus>button_music_info_focus.png</textureFocus>
       <textureNoFocus>button_music_info_nofocus.png</textureNoFocus>
       <label>zm +</label>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textalign>center</textalign>
       <textvalign>middle</textvalign>
       <onleft>55</onleft>

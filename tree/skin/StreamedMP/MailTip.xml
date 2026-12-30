@@ -46,7 +46,7 @@
       <posY>88</posY>
       <width>1700</width>
       <height>32</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#MailTip.TranslationAction #MailTip.ReceiveProgress...</label>
@@ -95,7 +95,7 @@
       <posY>140</posY>
       <width>820</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>b0ffffff</textcolor>
       <align>left</align>
       <label>#MailTip.MailSender, #MailTip.MailDate #MailTip.MailTime, #MailTip.TranslationPriority: #MailTip.MailPriority (#MailTip.MailSize)</label>
@@ -123,7 +123,7 @@
       <posY>222</posY>
       <width>820</width>
       <height>600</height>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>e0ffffff</textcolor>
       <align>left</align>
       <scrollStartDelaySec>3600</scrollStartDelaySec>
@@ -138,7 +138,7 @@
       <posY>830</posY>
       <width>820</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>ffd8963c</textcolor>
       <align>left</align>
       <label>#MailTip.MailAttachment #MailTip.TranslationAttachment</label>
@@ -152,7 +152,7 @@
       <posY>830</posY>
       <width>820</width>
       <height>28</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#MailTip.TranslationNoAttachment</label>
@@ -170,7 +170,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Postfach...</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>3</onright>
@@ -187,7 +187,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Löschen/Papierkorb</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>4</onright>
@@ -204,7 +204,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Alle löschen</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>5</onright>
@@ -221,7 +221,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Anhänge speichern</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>9</onright>
@@ -238,7 +238,7 @@
       <textureFocus>black.png</textureFocus>
       <textureNoFocus>black.png</textureNoFocus>
       <label>Synchronisieren</label>
-      <font>font11</font>
+      <font>mediastream11</font>
       <textcolor>ffffffff</textcolor>
       <textcolorNoFocus>b0ffffff</textcolorNoFocus>
       <onright>2</onright>
@@ -253,7 +253,7 @@
       <posY>430</posY>
       <width>900</width>
       <height>40</height>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#MailTip.TranslationMailboxEmpty</label>
@@ -267,7 +267,7 @@
       <posY>430</posY>
       <width>900</width>
       <height>40</height>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <textcolor>80ffffff</textcolor>
       <align>center</align>
       <label>#MailTip.TranslationMailboxUndefined</label>
@@ -282,7 +282,7 @@
       <posY>1000</posY>
       <width>1760</width>
       <height>40</height>
-      <font>font10</font>
+      <font>mediastream10</font>
       <textcolor>80ffffff</textcolor>
       <align>left</align>
       <label>#MailTip.FooterText</label>

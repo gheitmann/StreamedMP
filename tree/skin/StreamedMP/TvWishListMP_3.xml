@@ -13,7 +13,7 @@
       <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>blue.png</texture>
+      textureblue.pngblue.png
     </control>
     <import>common.window.xml</import>
     <import>common.time.xml</import>
@@ -124,7 +124,7 @@
       <type>label</type>
       <posX>564</posX>
       <posY>157</posY>
-      <font>font16</font>
+      <font>mediastream16c</font>
       <label>#headershort.label</label>
     </control>
     <control>
@@ -136,7 +136,7 @@
       <posY>750</posY>
       <width>234</width>
       <height>234</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>
@@ -144,7 +144,7 @@
       <type>label</type>
       <posX>1867</posX>
       <posY>163</posY>
-      <font>font13</font>
+      <font>mediastream13</font>
       <align>RIGHT</align>
       <label>#modus.label</label>
     </control>
