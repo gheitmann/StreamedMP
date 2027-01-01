@@ -20,8 +20,8 @@ MediaPortal plugins.
 
 | Item | Value |
 |---|---|
-| Version | 3.2.9 (port of the upstream master, last commit 2026-05-17) |
-| Package | `StreamedMP-3.2.9-MP139.mpe1`, 251.7 MB, 5,514 files |
+| Version | 3.2.19 (port of the upstream master, last commit 2026-05-17) |
+| Package | `StreamedMP-3.2.19-MP139.mpe1`, 263,958,004 bytes, 5,515 files |
 | Resolution | 1920x1080 layout (`references.xml`), 4,222 images, none above 1920 px |
 | Architecture | AnyCPU (skin only - no plugin DLLs) |
 | Verified in | MediaPortal 1.39 x86 and x64 (`Skin is StreamedMP using theme Skin default`) |
