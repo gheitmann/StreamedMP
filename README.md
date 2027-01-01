@@ -1,5 +1,13 @@
 # StreamedMP for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/damienhaynes/streamedmp
+- Original author(s): Damien Haynes (ltfearme) and the StreamedMP team
+- Licence: No licence file in the upstream repository; no licence is claimed. All rights remain with the authors.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **StreamedMP** skin (upstream `damienhaynes/streamedmp`
 master, next after release 3.2.2.0 of January 2020) to MediaPortal 1.39, x86 and
 x64.
